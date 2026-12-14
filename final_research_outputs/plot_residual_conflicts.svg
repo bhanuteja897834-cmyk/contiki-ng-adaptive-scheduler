@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 450" width="750" height="450">
+<style>
+  .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: bold; text-anchor: middle; fill: #1f2937; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; fill: #4b5563; }
+  .axis { stroke: #9ca3af; stroke-width: 1; }
+  .grid { stroke: #e5e7eb; stroke-width: 1; stroke-dasharray: 3,3; }
+  .bar-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; text-anchor: middle; fill: #374151; }
+  .legend-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #374151; }
+</style>
+<rect width="750" height="450" fill="#ffffff" />
+<text x="375.0" y="32" class="title">Residual Conflicts at Destination Node 2 by Seed</text>
+<line x1="70" y1="380.0" x2="710" y2="380.0" class="grid" />
+<text x="62" y="384.0" text-anchor="end" class="label">0</text>
+<line x1="70" y1="300.0" x2="710" y2="300.0" class="grid" />
+<text x="62" y="304.0" text-anchor="end" class="label">2</text>
+<line x1="70" y1="220.0" x2="710" y2="220.0" class="grid" />
+<text x="62" y="224.0" text-anchor="end" class="label">4</text>
+<line x1="70" y1="140.0" x2="710" y2="140.0" class="grid" />
+<text x="62" y="144.0" text-anchor="end" class="label">6</text>
+<line x1="70" y1="60.0" x2="710" y2="60.0" class="grid" />
+<text x="62" y="64.0" text-anchor="end" class="label">8</text>
+<text transform="rotate(-90)" x="-220.0" y="20" text-anchor="middle" class="label" style="font-weight: 600;">Residual Conflicts (Count)</text>
+<line x1="70" y1="380" x2="710" y2="380" class="axis" />
+<text x="134.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 123456</text>
+<rect x="86.0" y="140.0" width="29.0" height="240.0" fill="#ef4444" rx="2" />
+<text x="100.5" y="136.0" class="bar-text">6</text>
+<rect x="118.0" y="380.0" width="29.0" height="0.0" fill="#f59e0b" rx="2" />
+<rect x="150.0" y="380.0" width="29.0" height="0.0" fill="#10b981" rx="2" />
+<text x="262.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 234567</text>
+<rect x="214.0" y="140.0" width="29.0" height="240.0" fill="#ef4444" rx="2" />
+<text x="228.5" y="136.0" class="bar-text">6</text>
+<rect x="246.0" y="380.0" width="29.0" height="0.0" fill="#f59e0b" rx="2" />
+<rect x="278.0" y="380.0" width="29.0" height="0.0" fill="#10b981" rx="2" />
+<text x="390.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 345678</text>
+<rect x="342.0" y="140.0" width="29.0" height="240.0" fill="#ef4444" rx="2" />
+<text x="356.5" y="136.0" class="bar-text">6</text>
+<rect x="374.0" y="380.0" width="29.0" height="0.0" fill="#f59e0b" rx="2" />
+<rect x="406.0" y="380.0" width="29.0" height="0.0" fill="#10b981" rx="2" />
+<text x="518.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 456789</text>
+<rect x="470.0" y="140.0" width="29.0" height="240.0" fill="#ef4444" rx="2" />
+<text x="484.5" y="136.0" class="bar-text">6</text>
+<rect x="502.0" y="380.0" width="29.0" height="0.0" fill="#f59e0b" rx="2" />
+<rect x="534.0" y="380.0" width="29.0" height="0.0" fill="#10b981" rx="2" />
+<text x="646.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 567890</text>
+<rect x="598.0" y="140.0" width="29.0" height="240.0" fill="#ef4444" rx="2" />
+<text x="612.5" y="136.0" class="bar-text">6</text>
+<rect x="630.0" y="380.0" width="29.0" height="0.0" fill="#f59e0b" rx="2" />
+<rect x="662.0" y="380.0" width="29.0" height="0.0" fill="#10b981" rx="2" />
+<rect x="105.0" y="425" width="14" height="14" fill="#ef4444" rx="2" />
+<text x="125.0" y="436" class="legend-text">Baseline (TWO_HOP=0)</text>
+<rect x="285.0" y="425" width="14" height="14" fill="#f59e0b" rx="2" />
+<text x="305.0" y="436" class="legend-text">Original Treatment</text>
+<rect x="465.0" y="425" width="14" height="14" fill="#10b981" rx="2" />
+<text x="485.0" y="436" class="legend-text">Patched Treatment</text>
+</svg>

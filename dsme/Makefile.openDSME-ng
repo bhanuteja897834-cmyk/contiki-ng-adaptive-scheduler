@@ -1,0 +1,45 @@
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer
+CONTIKI_SOURCEFILES += DSMELayer.cpp DSMEEventDispatcher.cpp
+      
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer/ackLayer
+CONTIKI_SOURCEFILES += AckLayer.cpp 
+  
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer/associationManager
+CONTIKI_SOURCEFILES += AssociationManager.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer/beaconManager
+CONTIKI_SOURCEFILES += BeaconManager.cpp 
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer/capLayer
+CONTIKI_SOURCEFILES += CAPLayer.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer/gtsManager
+CONTIKI_SOURCEFILES += ACTUpdater.cpp GTSData.cpp GTSManager.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer/messages
+CONTIKI_SOURCEFILES += GTSManagement.cpp IEEE802154eMACHeader.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeLayer/messageDispatcher
+CONTIKI_SOURCEFILES += MessageDispatcher.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/mac_services/dataStructures
+CONTIKI_SOURCEFILES += BeaconBitmap.cpp BitVectorIterator.cpp DSMEAllocationCounterTable.cpp \
+  DSMEBitVector.cpp DSMEMessageElement.cpp DSMESlotAllocationBitmap.cpp DSMESuperframeSpecification.cpp \
+  GTS.cpp IEEE802154MacAddress.cpp ChannelHoppingSpecification.cpp
+  
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/mac_services/mcps_sap
+CONTIKI_SOURCEFILES += DATA.cpp MCPS_SAP.cpp PURGE.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/mac_services/mlme_sap
+CONTIKI_SOURCEFILES += ASSOCIATE.cpp DISASSOCIATE.cpp DSME_GTS.cpp \
+  MLME_SAP.cpp POLL.cpp RESET.cpp SCAN.cpp START.cpp SYNC.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/mac_services/pib
+CONTIKI_SOURCEFILES += MAC_PIB.cpp PHY_PIB.cpp PIBHelper.cpp \
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeAdaptionLayer
+CONTIKI_SOURCEFILES += AssociationHelper.cpp DSMEAdaptionLayer.cpp GTSHelper.cpp ScanHelper.cpp MessageHelper.cpp
+
+vpath %.cpp $(CONTIKI)/examples/adaptive-scheduler/dsme/openDSME/dsmeAdaptionLayer/scheduling
+CONTIKI_SOURCEFILES += PIDScheduling.cpp TPS.cpp

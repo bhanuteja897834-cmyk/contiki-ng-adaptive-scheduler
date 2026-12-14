@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 450" width="750" height="450">
+<style>
+  .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: bold; text-anchor: middle; fill: #1f2937; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; fill: #4b5563; }
+  .axis { stroke: #9ca3af; stroke-width: 1; }
+  .grid { stroke: #e5e7eb; stroke-width: 1; stroke-dasharray: 3,3; }
+  .bar-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; text-anchor: middle; fill: #374151; }
+  .legend-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #374151; }
+</style>
+<rect width="750" height="450" fill="#ffffff" />
+<text x="375.0" y="32" class="title">Aggregate Mean Comparison Across Key Metrics (N=5 Seeds)</text>
+<line x1="70" y1="380.0" x2="710" y2="380.0" class="grid" />
+<text x="62" y="384.0" text-anchor="end" class="label">0</text>
+<line x1="70" y1="316.0" x2="710" y2="316.0" class="grid" />
+<text x="62" y="320.0" text-anchor="end" class="label">5</text>
+<line x1="70" y1="252.0" x2="710" y2="252.0" class="grid" />
+<text x="62" y="256.0" text-anchor="end" class="label">10</text>
+<line x1="70" y1="188.0" x2="710" y2="188.0" class="grid" />
+<text x="62" y="192.0" text-anchor="end" class="label">15</text>
+<line x1="70" y1="124.0" x2="710" y2="124.0" class="grid" />
+<text x="62" y="128.0" text-anchor="end" class="label">20</text>
+<line x1="70" y1="60.0" x2="710" y2="60.0" class="grid" />
+<text x="62" y="64.0" text-anchor="end" class="label">25</text>
+<text transform="rotate(-90)" x="-220.0" y="20" text-anchor="middle" class="label" style="font-weight: 600;">Metric Value / Scaled Value</text>
+<line x1="70" y1="380" x2="710" y2="380" class="axis" />
+<text x="134.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Residual Conflicts</text>
+<rect x="86.0" y="303.2" width="29.0" height="76.8" fill="#ef4444" rx="2" />
+<text x="100.5" y="299.2" class="bar-text">6</text>
+<rect x="118.0" y="380.0" width="29.0" height="0.0" fill="#f59e0b" rx="2" />
+<rect x="150.0" y="380.0" width="29.0" height="0.0" fill="#10b981" rx="2" />
+<text x="262.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Delivered Packets</text>
+<rect x="214.0" y="98.39999999999998" width="29.0" height="281.6" fill="#ef4444" rx="2" />
+<text x="228.5" y="94.39999999999998" class="bar-text">22</text>
+<rect x="246.0" y="221.28" width="29.0" height="158.72" fill="#f59e0b" rx="2" />
+<text x="260.5" y="217.28" class="bar-text">12.4</text>
+<rect x="278.0" y="159.84000000000003" width="29.0" height="220.15999999999997" fill="#10b981" rx="2" />
+<text x="292.5" y="155.84000000000003" class="bar-text">17.2</text>
+<text x="390.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Jain Fairness (x10)</text>
+<rect x="342.0" y="252.0" width="29.0" height="128.0" fill="#ef4444" rx="2" />
+<text x="356.5" y="248.0" class="bar-text">10</text>
+<rect x="374.0" y="287.4304" width="29.0" height="92.5696" fill="#f59e0b" rx="2" />
+<text x="388.5" y="283.4304" class="bar-text">7.2</text>
+<rect x="406.0" y="252.0" width="29.0" height="128.0" fill="#10b981" rx="2" />
+<text x="420.5" y="248.0" class="bar-text">10</text>
+<text x="518.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Alloc C3</text>
+<rect x="470.0" y="303.2" width="29.0" height="76.8" fill="#ef4444" rx="2" />
+<text x="484.5" y="299.2" class="bar-text">6</text>
+<rect x="502.0" y="344.16" width="29.0" height="35.839999999999996" fill="#f59e0b" rx="2" />
+<text x="516.5" y="340.16" class="bar-text">2.8</text>
+<rect x="534.0" y="303.2" width="29.0" height="76.8" fill="#10b981" rx="2" />
+<text x="548.5" y="299.2" class="bar-text">6</text>
+<text x="646.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Alt Assigned</text>
+<rect x="598.0" y="380.0" width="29.0" height="0.0" fill="#ef4444" rx="2" />
+<rect x="630.0" y="318.56" width="29.0" height="61.44" fill="#f59e0b" rx="2" />
+<text x="644.5" y="314.56" class="bar-text">4.8</text>
+<rect x="662.0" y="241.76" width="29.0" height="138.24" fill="#10b981" rx="2" />
+<text x="676.5" y="237.76" class="bar-text">10.8</text>
+<rect x="105.0" y="425" width="14" height="14" fill="#ef4444" rx="2" />
+<text x="125.0" y="436" class="legend-text">Baseline</text>
+<rect x="285.0" y="425" width="14" height="14" fill="#f59e0b" rx="2" />
+<text x="305.0" y="436" class="legend-text">Original Treatment</text>
+<rect x="465.0" y="425" width="14" height="14" fill="#10b981" rx="2" />
+<text x="485.0" y="436" class="legend-text">Patched Treatment</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 450" width="750" height="450">
+<style>
+  .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: bold; text-anchor: middle; fill: #1f2937; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; fill: #4b5563; }
+  .axis { stroke: #9ca3af; stroke-width: 1; }
+  .grid { stroke: #e5e7eb; stroke-width: 1; stroke-dasharray: 3,3; }
+  .bar-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; text-anchor: middle; fill: #374151; }
+  .legend-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #374151; }
+</style>
+<rect width="750" height="450" fill="#ffffff" />
+<text x="375.0" y="32" class="title">Coordinator 3 Allocation and Deferral Comparison (Rounds 1-6)</text>
+<line x1="70" y1="380.0" x2="710" y2="380.0" class="grid" />
+<text x="62" y="384.0" text-anchor="end" class="label">0</text>
+<line x1="70" y1="300.0" x2="710" y2="300.0" class="grid" />
+<text x="62" y="304.0" text-anchor="end" class="label">2</text>
+<line x1="70" y1="220.0" x2="710" y2="220.0" class="grid" />
+<text x="62" y="224.0" text-anchor="end" class="label">4</text>
+<line x1="70" y1="140.0" x2="710" y2="140.0" class="grid" />
+<text x="62" y="144.0" text-anchor="end" class="label">6</text>
+<line x1="70" y1="60.0" x2="710" y2="60.0" class="grid" />
+<text x="62" y="64.0" text-anchor="end" class="label">8</text>
+<text transform="rotate(-90)" x="-220.0" y="20" text-anchor="middle" class="label" style="font-weight: 600;">Rounds (Count)</text>
+<line x1="70" y1="380" x2="710" y2="380" class="axis" />
+<text x="134.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 123456</text>
+<rect x="86.0" y="140.0" width="21.0" height="240.0" fill="#3b82f6" rx="2" />
+<text x="96.5" y="136.0" class="bar-text">6</text>
+<rect x="110.0" y="380.0" width="21.0" height="0.0" fill="#f87171" rx="2" />
+<rect x="134.0" y="140.0" width="21.0" height="240.0" fill="#10b981" rx="2" />
+<text x="144.5" y="136.0" class="bar-text">6</text>
+<rect x="158.0" y="380.0" width="21.0" height="0.0" fill="#9ca3af" rx="2" />
+<text x="262.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 234567</text>
+<rect x="214.0" y="140.0" width="21.0" height="240.0" fill="#3b82f6" rx="2" />
+<text x="224.5" y="136.0" class="bar-text">6</text>
+<rect x="238.0" y="380.0" width="21.0" height="0.0" fill="#f87171" rx="2" />
+<rect x="262.0" y="140.0" width="21.0" height="240.0" fill="#10b981" rx="2" />
+<text x="272.5" y="136.0" class="bar-text">6</text>
+<rect x="286.0" y="380.0" width="21.0" height="0.0" fill="#9ca3af" rx="2" />
+<text x="390.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 345678</text>
+<rect x="342.0" y="340.0" width="21.0" height="40.0" fill="#3b82f6" rx="2" />
+<text x="352.5" y="336.0" class="bar-text">1</text>
+<rect x="366.0" y="180.0" width="21.0" height="200.0" fill="#f87171" rx="2" />
+<text x="376.5" y="176.0" class="bar-text">5</text>
+<rect x="390.0" y="140.0" width="21.0" height="240.0" fill="#10b981" rx="2" />
+<text x="400.5" y="136.0" class="bar-text">6</text>
+<rect x="414.0" y="380.0" width="21.0" height="0.0" fill="#9ca3af" rx="2" />
+<text x="518.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 456789</text>
+<rect x="470.0" y="340.0" width="21.0" height="40.0" fill="#3b82f6" rx="2" />
+<text x="480.5" y="336.0" class="bar-text">1</text>
+<rect x="494.0" y="180.0" width="21.0" height="200.0" fill="#f87171" rx="2" />
+<text x="504.5" y="176.0" class="bar-text">5</text>
+<rect x="518.0" y="140.0" width="21.0" height="240.0" fill="#10b981" rx="2" />
+<text x="528.5" y="136.0" class="bar-text">6</text>
+<rect x="542.0" y="380.0" width="21.0" height="0.0" fill="#9ca3af" rx="2" />
+<text x="646.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 567890</text>
+<rect x="598.0" y="380.0" width="21.0" height="0.0" fill="#3b82f6" rx="2" />
+<rect x="622.0" y="140.0" width="21.0" height="240.0" fill="#f87171" rx="2" />
+<text x="632.5" y="136.0" class="bar-text">6</text>
+<rect x="646.0" y="140.0" width="21.0" height="240.0" fill="#10b981" rx="2" />
+<text x="656.5" y="136.0" class="bar-text">6</text>
+<rect x="670.0" y="380.0" width="21.0" height="0.0" fill="#9ca3af" rx="2" />
+<rect x="15.0" y="425" width="14" height="14" fill="#3b82f6" rx="2" />
+<text x="35.0" y="436" class="legend-text">Orig Treatment Allocations</text>
+<rect x="195.0" y="425" width="14" height="14" fill="#f87171" rx="2" />
+<text x="215.0" y="436" class="legend-text">Orig Treatment Deferrals</text>
+<rect x="375.0" y="425" width="14" height="14" fill="#10b981" rx="2" />
+<text x="395.0" y="436" class="legend-text">Patched Treatment Allocations</text>
+<rect x="555.0" y="425" width="14" height="14" fill="#9ca3af" rx="2" />
+<text x="575.0" y="436" class="legend-text">Patched Treatment Deferrals</text>
+</svg>

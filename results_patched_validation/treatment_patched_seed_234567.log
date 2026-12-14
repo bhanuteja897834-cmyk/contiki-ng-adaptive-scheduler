@@ -1,0 +1,1824 @@
+Random seed: 234567
+202000 node-1 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+202000 node-1 [INFO: Main      ] - Routing: nullrouting
+202000 node-1 [INFO: Main      ] - Net: nullnet
+202000 node-1 [INFO: Main      ] - MAC: DSME
+202000 node-1 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+202000 node-1 [INFO: Main      ] - 802.15.4 Default channel: 26
+202000 node-1 [INFO: Main      ] Node ID: 0
+202000 node-1 [INFO: Main      ] Link-layer address: 0100.0000.0000.0000
+202000 node-1 
+202000 node-1 
+202000 node-1 ================================================
+202000 node-1  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+202000 node-1  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+202000 node-1  CONTIKI-NG / COOJA
+202000 node-1 ================================================
+202000 node-1 Cooja node_id : 0
+202000 node-1 Coordinator ID: 1
+202000 node-1 CAP set S     : 1..3
+202000 node-1 HopLimit      : 2
+202000 node-1 Tprop_max     : 2 sec
+202000 node-1 Tguard        : 1 sec
+202000 node-1 Tquiet        : 3 sec
+202000 node-1 Tmax          : 5 sec
+202000 node-1 Round period  : 9 sec
+202000 node-1 Weights       : wU=5 wI=3 wW=2
+202000 node-1 ================================================
+493000 node-2 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+493000 node-2 [INFO: Main      ] - Routing: nullrouting
+493000 node-2 [INFO: Main      ] - Net: nullnet
+493000 node-2 [INFO: Main      ] - MAC: DSME
+493000 node-2 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+493000 node-2 [INFO: Main      ] - 802.15.4 Default channel: 26
+493000 node-2 [INFO: Main      ] Node ID: 0
+493000 node-2 [INFO: Main      ] Link-layer address: 0200.0000.0000.0000
+493000 node-2 
+493000 node-2 
+493000 node-2 ================================================
+493000 node-2  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+493000 node-2  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+493000 node-2  CONTIKI-NG / COOJA
+493000 node-2 ================================================
+493000 node-2 Cooja node_id : 0
+493000 node-2 Coordinator ID: 2
+493000 node-2 CAP set S     : 1..3
+493000 node-2 HopLimit      : 2
+493000 node-2 Tprop_max     : 2 sec
+493000 node-2 Tguard        : 1 sec
+493000 node-2 Tquiet        : 3 sec
+493000 node-2 Tmax          : 5 sec
+493000 node-2 Round period  : 9 sec
+493000 node-2 Weights       : wU=5 wI=3 wW=2
+493000 node-2 ================================================
+533000 node-4 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+533000 node-4 [INFO: Main      ] - Routing: nullrouting
+533000 node-4 [INFO: Main      ] - Net: nullnet
+533000 node-4 [INFO: Main      ] - MAC: DSME
+533000 node-4 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+533000 node-4 [INFO: Main      ] - 802.15.4 Default channel: 26
+533000 node-4 [INFO: Main      ] Node ID: 0
+533000 node-4 [INFO: Main      ] Link-layer address: 0400.0000.0000.0000
+533000 node-4 
+533000 node-4 
+533000 node-4 ================================================
+533000 node-4  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+533000 node-4  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+533000 node-4  CONTIKI-NG / COOJA
+533000 node-4 ================================================
+533000 node-4 Cooja node_id : 0
+533000 node-4 Coordinator ID: 4
+533000 node-4 CAP set S     : 1..3
+533000 node-4 HopLimit      : 2
+533000 node-4 Tprop_max     : 2 sec
+533000 node-4 Tguard        : 1 sec
+533000 node-4 Tquiet        : 3 sec
+533000 node-4 Tmax          : 5 sec
+533000 node-4 Round period  : 9 sec
+533000 node-4 Weights       : wU=5 wI=3 wW=2
+533000 node-4 ================================================
+816000 node-3 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+816000 node-3 [INFO: Main      ] - Routing: nullrouting
+816000 node-3 [INFO: Main      ] - Net: nullnet
+816000 node-3 [INFO: Main      ] - MAC: DSME
+816000 node-3 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+816000 node-3 [INFO: Main      ] - 802.15.4 Default channel: 26
+816000 node-3 [INFO: Main      ] Node ID: 0
+816000 node-3 [INFO: Main      ] Link-layer address: 0300.0000.0000.0000
+816000 node-3 
+816000 node-3 
+816000 node-3 ================================================
+816000 node-3  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+816000 node-3  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+816000 node-3  CONTIKI-NG / COOJA
+816000 node-3 ================================================
+816000 node-3 Cooja node_id : 0
+816000 node-3 Coordinator ID: 3
+816000 node-3 CAP set S     : 1..3
+816000 node-3 HopLimit      : 2
+816000 node-3 Tprop_max     : 2 sec
+816000 node-3 Tguard        : 1 sec
+816000 node-3 Tquiet        : 3 sec
+816000 node-3 Tmax          : 5 sec
+816000 node-3 Round period  : 9 sec
+816000 node-3 Weights       : wU=5 wI=3 wW=2
+816000 node-3 ================================================
+965000 node-5 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+965000 node-5 [INFO: Main      ] - Routing: nullrouting
+965000 node-5 [INFO: Main      ] - Net: nullnet
+965000 node-5 [INFO: Main      ] - MAC: DSME
+965000 node-5 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+965000 node-5 [INFO: Main      ] - 802.15.4 Default channel: 26
+965000 node-5 [INFO: Main      ] Node ID: 0
+965000 node-5 [INFO: Main      ] Link-layer address: 0500.0000.0000.0000
+965000 node-5 
+965000 node-5 
+965000 node-5 ================================================
+965000 node-5  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+965000 node-5  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+965000 node-5  CONTIKI-NG / COOJA
+965000 node-5 ================================================
+965000 node-5 Cooja node_id : 0
+965000 node-5 Coordinator ID: 5
+965000 node-5 CAP set S     : 1..3
+965000 node-5 HopLimit      : 2
+965000 node-5 Tprop_max     : 2 sec
+965000 node-5 Tguard        : 1 sec
+965000 node-5 Tquiet        : 3 sec
+965000 node-5 Tmax          : 5 sec
+965000 node-5 Round period  : 9 sec
+965000 node-5 Weights       : wU=5 wI=3 wW=2
+965000 node-5 ================================================
+1202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+1493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+1533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+1816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+1965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+2202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+2493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+2533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+2816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+2965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+3202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+3202000 node-1 
+3202000 node-1 
+3202000 node-1 [GTS-RELEASE] Coordinator=1 Previous round allocation released
+3202000 node-1 ################################################
+3202000 node-1 ROUND 1 START
+3202000 node-1 Coordinator=1
+3202000 node-1 ################################################
+3202000 node-1 
+3202000 node-1 [REQUEST] Coordinator=1
+3202000 node-1 [REQUEST] Candidate CAP=1
+3202000 node-1 [REQUEST] U=5 I=1 W=0
+3202000 node-1 [REQUEST] Priority=28
+3202000 node-1 [REQUEST] Intent_ID=65537
+3202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=65537 Round=1 CAP=1 P=28 Hop=0
+3202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+3202000 node-1 [QUIET-RESET] Node=1
+3202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=65537 Round=1 CAP=1 P=28 Hop=0/2
+3244504 node-2 
+3244504 node-2 [INTENT-RX] Node=2 Origin=1 Intent=65537 Round=1 CAP=1 P=28 Hop=0/2
+3244504 node-2 [DROP] Future Round_ID received=1 current=0
+3493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+3493000 node-2 
+3493000 node-2 
+3493000 node-2 [GTS-RELEASE] Coordinator=2 Previous round allocation released
+3493000 node-2 ################################################
+3493000 node-2 ROUND 1 START
+3493000 node-2 Coordinator=2
+3493000 node-2 ################################################
+3533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+3533000 node-4 
+3533000 node-4 
+3533000 node-4 [GTS-RELEASE] Coordinator=4 Previous round allocation released
+3533000 node-4 ################################################
+3533000 node-4 ROUND 1 START
+3533000 node-4 Coordinator=4
+3533000 node-4 ################################################
+3816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+3816000 node-3 
+3816000 node-3 
+3816000 node-3 [GTS-RELEASE] Coordinator=3 Previous round allocation released
+3816000 node-3 ################################################
+3816000 node-3 ROUND 1 START
+3816000 node-3 Coordinator=3
+3816000 node-3 ################################################
+3816000 node-3 
+3816000 node-3 [REQUEST] Coordinator=3
+3816000 node-3 [REQUEST] Candidate CAP=1
+3816000 node-3 [REQUEST] U=3 I=7 W=0
+3816000 node-3 [REQUEST] Priority=36
+3816000 node-3 [REQUEST] Intent_ID=65539
+3816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=0
+3816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+3816000 node-3 [QUIET-RESET] Node=3
+3816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=0/2
+3831504 node-2 
+3831504 node-2 [INTENT-RX] Node=2 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=0/2
+3831504 node-2 [ACTIVE] Node=2 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=0
+3831504 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+3831504 node-2 [QUIET-RESET] Node=2
+3831504 node-2 [FORWARD] Node=2 Intent=65539 Hop=1/2
+3831504 node-2 [INTENT-TX] Node=2 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=1/2
+3831504 node-5 
+3831504 node-5 [INTENT-RX] Node=5 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=0/2
+3831504 node-5 [DROP] Future Round_ID received=1 current=0
+3871504 node-1 
+3871504 node-1 [INTENT-RX] Node=1 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=1/2
+3871504 node-1 [ACTIVE] Node=1 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=1
+3871504 node-1 [QUIET-RESET] Node=1
+3871504 node-1 [TWO-HOP-RX] Node=1 received Intent=65539 from Origin=3 at distance 2
+3871504 node-3 
+3871504 node-3 [INTENT-RX] Node=3 Origin=3 Intent=65539 Round=1 CAP=1 P=36 Hop=1/2
+3871504 node-3 [DUPLICATE] Intent_ID=65539 discarded at Node=3
+3965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+3965000 node-5 
+3965000 node-5 
+3965000 node-5 [GTS-RELEASE] Coordinator=5 Previous round allocation released
+3965000 node-5 ################################################
+3965000 node-5 ROUND 1 START
+3965000 node-5 Coordinator=5
+3965000 node-5 ################################################
+4202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+4493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+4533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+4816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+4965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+5202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+5493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+5533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+5816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+5965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+6202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+6493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+6533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+6816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+6816000 node-3 
+6816000 node-3 [COLLECTION-END] Tquiet expired
+6816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+6816000 node-3 
+6816000 node-3 ================================================
+6816000 node-3 PROCESSING FROZEN BUFFER
+6816000 node-3 Coordinator=3 Round=1
+6816000 node-3 INTENT count=1
+6816000 node-3 ================================================
+6816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+6816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=36 Timestamp=3001
+6816000 node-3 [extCFP] Coordinator=3 CAP=1 -> extCFP Slot=1
+6816000 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+6816000 node-3 
+6816000 node-3 ================================================
+6816000 node-3 FINAL ALLOCATION
+6816000 node-3 Coordinator=3 Round=1
+6816000 node-3 ================================================
+6816000 node-3 [FINAL] Coordinator=3 CAP=1 Round=1 extCFP=1 Length=1
+6816000 node-3 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=1
+6816000 node-3 [WAITING] Coordinator=3 allocated -> waiting=0
+6816000 node-3 
+6816000 node-3 ################################################
+6816000 node-3 SCHEDULER STATISTICS
+6816000 node-3 Node=0 Coordinator=3 Round=1
+6816000 node-3 ################################################
+6816000 node-3 Intent transmissions : 1
+6816000 node-3 Intent receptions    : 1
+6816000 node-3 Intent forwarding    : 0
+6816000 node-3 Two-hop delivery     : 0
+6816000 node-3 Duplicate intents    : 1
+6816000 node-3 Intent drops         : 0
+6816000 node-3 CAP conflicts        : 0
+6816000 node-3 Final allocations    : 1
+6816000 node-3 Deferred intents     : 0
+6816000 node-3 Allocation TX        : 1
+6816000 node-3 Allocation RX        : 0
+6816000 node-3 Waiting-time priority: 0
+6816000 node-3 [METRIC] ConversionAttempts=1 DetectedConflicts=0 DetectedConflictRate=0%
+6816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+6816000 node-3 [METRIC] DataGenerated=0 DataReceived=0 InferredGaps=0
+6816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+6816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+6816000 node-3 [METRIC] TwoHopReceipts=0 TwoHopAttempts=1 TwoHopRate=0%
+6816000 node-3 [METRIC] IntentOverhead=50%
+6816000 node-3 ################################################
+6825928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=1 extCFP Slot=1 Length=1 Hop=0/2
+6825928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=1 Hop=1/2
+6825928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=1 Round=1 extCFP Slot=1 Length=1 Hop=0/2
+6825928 node-5 [ALLOCATION-FWD] Node=5 Coordinator=3 CAP=1 Hop=1/2
+6850928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=1 Round=1 extCFP Slot=1 Length=1 Hop=1/2
+6850928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=1 Hop=2/2
+6850928 node-4 [ALLOCATION-RX] Node=4 Coordinator=3 CAP=1 Round=1 extCFP Slot=1 Length=1 Hop=1/2
+6850928 node-4 [ALLOCATION-FWD] Node=4 Coordinator=3 CAP=1 Hop=2/2
+6862928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=1 Round=1 extCFP Slot=1 Length=1 Hop=1/2
+6862928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=1 Hop=2/2
+6965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+7202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+7493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+7533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+7816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+7816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+7965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+8202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+8202000 node-1 
+8202000 node-1 [COLLECTION-END] Tmax reached
+8202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+8202000 node-1 
+8202000 node-1 ================================================
+8202000 node-1 PROCESSING FROZEN BUFFER
+8202000 node-1 Coordinator=1 Round=1
+8202000 node-1 INTENT count=2
+8202000 node-1 ================================================
+8202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+8202000 node-1 [CONFLICT] CAP=1 Requests=2
+8202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=36 Timestamp=3001
+8202000 node-1 [ERROR] Winner allocation failed Coordinator=3 CAP=1
+8202000 node-1 [LOSER] Coordinator=3 CAP=1 P=36
+8202000 node-1 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+8202000 node-1 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+8202000 node-1 [GTS] Coordinator=3 Extended GTS length=1 allocated
+8202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+8202000 node-1 [LOSER] Coordinator=1 CAP=1 P=28
+8202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 3
+8202000 node-1 [extCFP] Coordinator=1 CAP=3 -> extCFP Slot=3
+8202000 node-1 [GTS] Coordinator=1 Extended GTS length=1 allocated
+8202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=3
+8202000 node-1 
+8202000 node-1 ================================================
+8202000 node-1 FINAL ALLOCATION
+8202000 node-1 Coordinator=1 Round=1
+8202000 node-1 ================================================
+8202000 node-1 [FINAL] Coordinator=3 CAP=2 Round=1 extCFP=2 Length=1
+8202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=2 Round=1
+8202000 node-1 [FINAL] Coordinator=1 CAP=3 Round=1 extCFP=3 Length=1
+8202000 node-1 [ALLOCATION-TX] Coordinator=1 CAP=3 Round=1
+8202000 node-1 [WAITING] Coordinator=1 allocated -> waiting=0
+8202000 node-1 
+8202000 node-1 ################################################
+8202000 node-1 SCHEDULER STATISTICS
+8202000 node-1 Node=0 Coordinator=1 Round=1
+8202000 node-1 ################################################
+8202000 node-1 Intent transmissions : 1
+8202000 node-1 Intent receptions    : 1
+8202000 node-1 Intent forwarding    : 0
+8202000 node-1 Two-hop delivery     : 1
+8202000 node-1 Duplicate intents    : 0
+8202000 node-1 Intent drops         : 0
+8202000 node-1 CAP conflicts        : 1
+8202000 node-1 Final allocations    : 2
+8202000 node-1 Deferred intents     : 0
+8202000 node-1 Allocation TX        : 3
+8202000 node-1 Allocation RX        : 1
+8202000 node-1 Waiting-time priority: 0
+8202000 node-1 [METRIC] ConversionAttempts=2 DetectedConflicts=1 DetectedConflictRate=50%
+8202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+8202000 node-1 [METRIC] DataGenerated=0 DataReceived=0 InferredGaps=0
+8202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+8202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+8202000 node-1 [METRIC] TwoHopReceipts=1 TwoHopAttempts=1 TwoHopRate=100%
+8202000 node-1 [METRIC] IntentOverhead=25%
+8202000 node-1 ################################################
+8220928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=1 extCFP Slot=2 Length=1 Hop=0/2
+8220928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=2 Hop=1/2
+8225928 node-2 [ALLOCATION-RX] Node=2 Coordinator=1 CAP=3 Round=1 extCFP Slot=3 Length=1 Hop=0/2
+8225928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=1 CAP=3 Hop=1/2
+8243928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=2 Round=1 extCFP Slot=2 Length=1 Hop=1/2
+8243928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=2 Hop=2/2
+8243928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=2 Round=1 extCFP Slot=2 Length=1 Hop=1/2
+8243928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=2 Hop=2/2
+8263928 node-1 [ALLOCATION-RX] Node=1 Coordinator=1 CAP=3 Round=1 extCFP Slot=3 Length=1 Hop=1/2
+8263928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=1 CAP=3 Hop=2/2
+8264856 node-3 [ALLOCATION-RX] Node=3 Coordinator=1 CAP=3 Round=1 extCFP Slot=3 Length=1 Hop=1/2
+8264856 node-3 [ALLOCATION-FWD] Node=3 Coordinator=1 CAP=3 Hop=2/2
+8264856 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=1 extCFP Slot=2 Length=1 Hop=2/2
+8274928 node-5 [ALLOCATION-RX] Node=5 Coordinator=1 CAP=3 Round=1 extCFP Slot=3 Length=1 Hop=2/2
+8493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+8533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+8816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+8816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+8965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+9202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+9202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+9493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+9533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+9816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+9816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+9816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=1 CAP=1 Round=1 Time=9001
+9837016 node-2 [DATA-RX] Src=3 Dst=2 Seq=1 CAP=1 Round=1 Time=9345
+9965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+10202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+10202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+10493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+10533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+10816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+10816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+10965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+11202000 node-1 [EXTCFP-ACTIVE] Coordinator=1 CAP=3 Start=2 End=3 Length=1
+11202000 node-1 [GTS-ALLOW] Coordinator=1 CAP=3 Slot=3 Length=1
+11202000 node-1 [DATA-TX] Src=1 Dst=2 Seq=1 CAP=3 Round=1 Time=11001
+11227016 node-2 [DATA-RX] Src=1 Dst=2 Seq=1 CAP=3 Round=1 Time=10735
+11493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+11533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+11816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+11816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+11965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+12202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+12202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+12202000 node-1 
+12202000 node-1 
+12202000 node-1 [GTS-RELEASE] Coordinator=1 Previous round allocation released
+12202000 node-1 ################################################
+12202000 node-1 ROUND 2 START
+12202000 node-1 Coordinator=1
+12202000 node-1 ################################################
+12202000 node-1 
+12202000 node-1 [REQUEST] Coordinator=1
+12202000 node-1 [REQUEST] Candidate CAP=1
+12202000 node-1 [REQUEST] U=7 I=4 W=0
+12202000 node-1 [REQUEST] Priority=47
+12202000 node-1 [REQUEST] Intent_ID=131073
+12202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=131073 Round=2 CAP=1 P=47 Hop=0
+12202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+12202000 node-1 [QUIET-RESET] Node=1
+12202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=131073 Round=2 CAP=1 P=47 Hop=0/2
+12236504 node-2 
+12236504 node-2 [INTENT-RX] Node=2 Origin=1 Intent=131073 Round=2 CAP=1 P=47 Hop=0/2
+12236504 node-2 [DROP] Future Round_ID received=2 current=1
+12493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+12493000 node-2 
+12493000 node-2 
+12493000 node-2 [GTS-RELEASE] Coordinator=2 Previous round allocation released
+12493000 node-2 ################################################
+12493000 node-2 ROUND 2 START
+12493000 node-2 Coordinator=2
+12493000 node-2 ################################################
+12533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+12533000 node-4 
+12533000 node-4 
+12533000 node-4 [GTS-RELEASE] Coordinator=4 Previous round allocation released
+12533000 node-4 ################################################
+12533000 node-4 ROUND 2 START
+12533000 node-4 Coordinator=4
+12533000 node-4 ################################################
+12816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+12816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+12816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=2 CAP=1 Round=1 Time=12001
+12816000 node-3 
+12816000 node-3 
+12816000 node-3 [GTS-RELEASE] Coordinator=3 Previous round allocation released
+12816000 node-3 ################################################
+12816000 node-3 ROUND 2 START
+12816000 node-3 Coordinator=3
+12816000 node-3 ################################################
+12816000 node-3 
+12816000 node-3 [REQUEST] Coordinator=3
+12816000 node-3 [REQUEST] Candidate CAP=1
+12816000 node-3 [REQUEST] U=8 I=8 W=0
+12816000 node-3 [REQUEST] Priority=64
+12816000 node-3 [REQUEST] Intent_ID=131075
+12816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=0
+12816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+12816000 node-3 [QUIET-RESET] Node=3
+12816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=0/2
+12855016 node-2 [DATA-RX] Src=3 Dst=2 Seq=2 CAP=1 Round=1 Time=12363
+12870504 node-2 
+12870504 node-2 [INTENT-RX] Node=2 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=0/2
+12870504 node-2 [ACTIVE] Node=2 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=0
+12870504 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+12870504 node-2 [QUIET-RESET] Node=2
+12870504 node-2 [FORWARD] Node=2 Intent=131075 Hop=1/2
+12870504 node-2 [INTENT-TX] Node=2 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=1/2
+12870504 node-5 
+12870504 node-5 [INTENT-RX] Node=5 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=0/2
+12870504 node-5 [DROP] Future Round_ID received=2 current=1
+12912504 node-1 
+12912504 node-1 [INTENT-RX] Node=1 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=1/2
+12912504 node-1 [ACTIVE] Node=1 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=1
+12912504 node-1 [QUIET-RESET] Node=1
+12912504 node-1 [TWO-HOP-RX] Node=1 received Intent=131075 from Origin=3 at distance 2
+12912504 node-3 
+12912504 node-3 [INTENT-RX] Node=3 Origin=3 Intent=131075 Round=2 CAP=1 P=64 Hop=1/2
+12912504 node-3 [DUPLICATE] Intent_ID=131075 discarded at Node=3
+12965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+12965000 node-5 
+12965000 node-5 
+12965000 node-5 [GTS-RELEASE] Coordinator=5 Previous round allocation released
+12965000 node-5 ################################################
+12965000 node-5 ROUND 2 START
+12965000 node-5 Coordinator=5
+12965000 node-5 ################################################
+13202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+13493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+13533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+13816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+13965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+14202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+14493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+14533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+14816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+14965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+15202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+15493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+15533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+15816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+15816000 node-3 
+15816000 node-3 [COLLECTION-END] Tquiet expired
+15816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+15816000 node-3 
+15816000 node-3 ================================================
+15816000 node-3 PROCESSING FROZEN BUFFER
+15816000 node-3 Coordinator=3 Round=2
+15816000 node-3 INTENT count=1
+15816000 node-3 ================================================
+15816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+15816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=64 Timestamp=12001
+15816000 node-3 [extCFP] Coordinator=3 CAP=1 -> extCFP Slot=1
+15816000 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+15816000 node-3 
+15816000 node-3 ================================================
+15816000 node-3 FINAL ALLOCATION
+15816000 node-3 Coordinator=3 Round=2
+15816000 node-3 ================================================
+15816000 node-3 [FINAL] Coordinator=3 CAP=1 Round=2 extCFP=1 Length=1
+15816000 node-3 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=2
+15816000 node-3 [WAITING] Coordinator=3 allocated -> waiting=0
+15816000 node-3 
+15816000 node-3 ################################################
+15816000 node-3 SCHEDULER STATISTICS
+15816000 node-3 Node=0 Coordinator=3 Round=2
+15816000 node-3 ################################################
+15816000 node-3 Intent transmissions : 2
+15816000 node-3 Intent receptions    : 2
+15816000 node-3 Intent forwarding    : 0
+15816000 node-3 Two-hop delivery     : 0
+15816000 node-3 Duplicate intents    : 2
+15816000 node-3 Intent drops         : 0
+15816000 node-3 CAP conflicts        : 0
+15816000 node-3 Final allocations    : 2
+15816000 node-3 Deferred intents     : 0
+15816000 node-3 Allocation TX        : 5
+15816000 node-3 Allocation RX        : 4
+15816000 node-3 Waiting-time priority: 0
+15816000 node-3 [METRIC] ConversionAttempts=2 DetectedConflicts=0 DetectedConflictRate=0%
+15816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+15816000 node-3 [METRIC] DataGenerated=2 DataReceived=0 InferredGaps=0
+15816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+15816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+15816000 node-3 [METRIC] TwoHopReceipts=0 TwoHopAttempts=2 TwoHopRate=0%
+15816000 node-3 [METRIC] IntentOverhead=22%
+15816000 node-3 ################################################
+15831928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=2 extCFP Slot=1 Length=1 Hop=0/2
+15831928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=1 Hop=1/2
+15831928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=1 Round=2 extCFP Slot=1 Length=1 Hop=0/2
+15831928 node-5 [ALLOCATION-FWD] Node=5 Coordinator=3 CAP=1 Hop=1/2
+15839928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=1 Round=2 extCFP Slot=1 Length=1 Hop=1/2
+15839928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=1 Hop=2/2
+15839928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=1 Round=2 extCFP Slot=1 Length=1 Hop=1/2
+15839928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=1 Hop=2/2
+15849928 node-4 [ALLOCATION-RX] Node=4 Coordinator=3 CAP=1 Round=2 extCFP Slot=1 Length=1 Hop=1/2
+15849928 node-4 [ALLOCATION-FWD] Node=4 Coordinator=3 CAP=1 Hop=2/2
+15965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+16202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+16493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+16533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+16816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+16816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+16965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+17202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+17202000 node-1 
+17202000 node-1 [COLLECTION-END] Tmax reached
+17202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+17202000 node-1 
+17202000 node-1 ================================================
+17202000 node-1 PROCESSING FROZEN BUFFER
+17202000 node-1 Coordinator=1 Round=2
+17202000 node-1 INTENT count=2
+17202000 node-1 ================================================
+17202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+17202000 node-1 [CONFLICT] CAP=1 Requests=2
+17202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=64 Timestamp=12001
+17202000 node-1 [ERROR] Winner allocation failed Coordinator=3 CAP=1
+17202000 node-1 [LOSER] Coordinator=3 CAP=1 P=64
+17202000 node-1 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+17202000 node-1 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+17202000 node-1 [GTS] Coordinator=3 Extended GTS length=1 allocated
+17202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+17202000 node-1 [LOSER] Coordinator=1 CAP=1 P=47
+17202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 3
+17202000 node-1 [extCFP] Coordinator=1 CAP=3 -> extCFP Slot=3
+17202000 node-1 [GTS] Coordinator=1 Extended GTS length=1 allocated
+17202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=3
+17202000 node-1 
+17202000 node-1 ================================================
+17202000 node-1 FINAL ALLOCATION
+17202000 node-1 Coordinator=1 Round=2
+17202000 node-1 ================================================
+17202000 node-1 [FINAL] Coordinator=3 CAP=2 Round=2 extCFP=2 Length=1
+17202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=2 Round=2
+17202000 node-1 [FINAL] Coordinator=1 CAP=3 Round=2 extCFP=3 Length=1
+17202000 node-1 [ALLOCATION-TX] Coordinator=1 CAP=3 Round=2
+17202000 node-1 [WAITING] Coordinator=1 allocated -> waiting=0
+17202000 node-1 
+17202000 node-1 ################################################
+17202000 node-1 SCHEDULER STATISTICS
+17202000 node-1 Node=0 Coordinator=1 Round=2
+17202000 node-1 ################################################
+17202000 node-1 Intent transmissions : 2
+17202000 node-1 Intent receptions    : 2
+17202000 node-1 Intent forwarding    : 0
+17202000 node-1 Two-hop delivery     : 2
+17202000 node-1 Duplicate intents    : 0
+17202000 node-1 Intent drops         : 0
+17202000 node-1 CAP conflicts        : 2
+17202000 node-1 Final allocations    : 4
+17202000 node-1 Deferred intents     : 0
+17202000 node-1 Allocation TX        : 8
+17202000 node-1 Allocation RX        : 4
+17202000 node-1 Waiting-time priority: 0
+17202000 node-1 [METRIC] ConversionAttempts=4 DetectedConflicts=2 DetectedConflictRate=50%
+17202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+17202000 node-1 [METRIC] DataGenerated=1 DataReceived=0 InferredGaps=0
+17202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+17202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+17202000 node-1 [METRIC] TwoHopReceipts=2 TwoHopAttempts=2 TwoHopRate=100%
+17202000 node-1 [METRIC] IntentOverhead=18%
+17202000 node-1 ################################################
+17232928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=2 extCFP Slot=2 Length=1 Hop=0/2
+17232928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=2 Hop=1/2
+17238928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=2 Round=2 extCFP Slot=2 Length=1 Hop=1/2
+17238928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=2 Hop=2/2
+17238928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=2 Round=2 extCFP Slot=2 Length=1 Hop=1/2
+17238928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=2 Hop=2/2
+17255928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=2 extCFP Slot=2 Length=1 Hop=2/2
+17268928 node-2 [ALLOCATION-RX] Node=2 Coordinator=1 CAP=3 Round=2 extCFP Slot=3 Length=1 Hop=0/2
+17268928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=1 CAP=3 Hop=1/2
+17295928 node-1 [ALLOCATION-RX] Node=1 Coordinator=1 CAP=3 Round=2 extCFP Slot=3 Length=1 Hop=1/2
+17295928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=1 CAP=3 Hop=2/2
+17295928 node-3 [ALLOCATION-RX] Node=3 Coordinator=1 CAP=3 Round=2 extCFP Slot=3 Length=1 Hop=1/2
+17295928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=1 CAP=3 Hop=2/2
+17333928 node-5 [ALLOCATION-RX] Node=5 Coordinator=1 CAP=3 Round=2 extCFP Slot=3 Length=1 Hop=2/2
+17493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+17533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+17816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+17816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+17965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+18202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+18202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+18493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+18533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+18816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+18816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+18816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=3 CAP=1 Round=2 Time=18001
+18849016 node-2 [DATA-RX] Src=3 Dst=2 Seq=3 CAP=1 Round=2 Time=18357
+18965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+19202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+19202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+19493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+19533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+19816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+19816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+19965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+20202000 node-1 [EXTCFP-ACTIVE] Coordinator=1 CAP=3 Start=2 End=3 Length=1
+20202000 node-1 [GTS-ALLOW] Coordinator=1 CAP=3 Slot=3 Length=1
+20202000 node-1 [DATA-TX] Src=1 Dst=2 Seq=2 CAP=3 Round=2 Time=20001
+20228016 node-2 [DATA-RX] Src=1 Dst=2 Seq=2 CAP=3 Round=2 Time=19736
+20493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+20533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+20816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+20816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+20965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+21202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+21202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+21202000 node-1 
+21202000 node-1 
+21202000 node-1 [GTS-RELEASE] Coordinator=1 Previous round allocation released
+21202000 node-1 ################################################
+21202000 node-1 ROUND 3 START
+21202000 node-1 Coordinator=1
+21202000 node-1 ################################################
+21202000 node-1 
+21202000 node-1 [REQUEST] Coordinator=1
+21202000 node-1 [REQUEST] Candidate CAP=1
+21202000 node-1 [REQUEST] U=7 I=6 W=0
+21202000 node-1 [REQUEST] Priority=53
+21202000 node-1 [REQUEST] Intent_ID=196609
+21202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=196609 Round=3 CAP=1 P=53 Hop=0
+21202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+21202000 node-1 [QUIET-RESET] Node=1
+21202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=196609 Round=3 CAP=1 P=53 Hop=0/2
+21208504 node-2 
+21208504 node-2 [INTENT-RX] Node=2 Origin=1 Intent=196609 Round=3 CAP=1 P=53 Hop=0/2
+21208504 node-2 [DROP] Future Round_ID received=3 current=2
+21493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+21493000 node-2 
+21493000 node-2 
+21493000 node-2 [GTS-RELEASE] Coordinator=2 Previous round allocation released
+21493000 node-2 ################################################
+21493000 node-2 ROUND 3 START
+21493000 node-2 Coordinator=2
+21493000 node-2 ################################################
+21533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+21533000 node-4 
+21533000 node-4 
+21533000 node-4 [GTS-RELEASE] Coordinator=4 Previous round allocation released
+21533000 node-4 ################################################
+21533000 node-4 ROUND 3 START
+21533000 node-4 Coordinator=4
+21533000 node-4 ################################################
+21816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+21816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+21816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=4 CAP=1 Round=2 Time=21001
+21816000 node-3 
+21816000 node-3 
+21816000 node-3 [GTS-RELEASE] Coordinator=3 Previous round allocation released
+21816000 node-3 ################################################
+21816000 node-3 ROUND 3 START
+21816000 node-3 Coordinator=3
+21816000 node-3 ################################################
+21816000 node-3 
+21816000 node-3 [REQUEST] Coordinator=3
+21816000 node-3 [REQUEST] Candidate CAP=1
+21816000 node-3 [REQUEST] U=6 I=1 W=0
+21816000 node-3 [REQUEST] Priority=33
+21816000 node-3 [REQUEST] Intent_ID=196611
+21816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=0
+21816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+21816000 node-3 [QUIET-RESET] Node=3
+21816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=0/2
+21834016 node-2 [DATA-RX] Src=3 Dst=2 Seq=4 CAP=1 Round=2 Time=21342
+21851504 node-2 
+21851504 node-2 [INTENT-RX] Node=2 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=0/2
+21851504 node-2 [ACTIVE] Node=2 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=0
+21851504 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+21851504 node-2 [QUIET-RESET] Node=2
+21851504 node-2 [FORWARD] Node=2 Intent=196611 Hop=1/2
+21851504 node-2 [INTENT-TX] Node=2 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=1/2
+21851504 node-5 
+21851504 node-5 [INTENT-RX] Node=5 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=0/2
+21851504 node-5 [DROP] Future Round_ID received=3 current=2
+21879504 node-1 
+21879504 node-1 [INTENT-RX] Node=1 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=1/2
+21879504 node-1 [ACTIVE] Node=1 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=1
+21879504 node-1 [QUIET-RESET] Node=1
+21879504 node-1 [TWO-HOP-RX] Node=1 received Intent=196611 from Origin=3 at distance 2
+21879504 node-3 
+21879504 node-3 [INTENT-RX] Node=3 Origin=3 Intent=196611 Round=3 CAP=1 P=33 Hop=1/2
+21879504 node-3 [DUPLICATE] Intent_ID=196611 discarded at Node=3
+21965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+21965000 node-5 
+21965000 node-5 
+21965000 node-5 [GTS-RELEASE] Coordinator=5 Previous round allocation released
+21965000 node-5 ################################################
+21965000 node-5 ROUND 3 START
+21965000 node-5 Coordinator=5
+21965000 node-5 ################################################
+22202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+22493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+22533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+22816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+22965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+23202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+23493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+23533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+23816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+23965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+24202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+24493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+24533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+24816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+24816000 node-3 
+24816000 node-3 [COLLECTION-END] Tquiet expired
+24816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+24816000 node-3 
+24816000 node-3 ================================================
+24816000 node-3 PROCESSING FROZEN BUFFER
+24816000 node-3 Coordinator=3 Round=3
+24816000 node-3 INTENT count=1
+24816000 node-3 ================================================
+24816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+24816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=33 Timestamp=21001
+24816000 node-3 [extCFP] Coordinator=3 CAP=1 -> extCFP Slot=1
+24816000 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+24816000 node-3 
+24816000 node-3 ================================================
+24816000 node-3 FINAL ALLOCATION
+24816000 node-3 Coordinator=3 Round=3
+24816000 node-3 ================================================
+24816000 node-3 [FINAL] Coordinator=3 CAP=1 Round=3 extCFP=1 Length=1
+24816000 node-3 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=3
+24816000 node-3 [WAITING] Coordinator=3 allocated -> waiting=0
+24816000 node-3 
+24816000 node-3 ################################################
+24816000 node-3 SCHEDULER STATISTICS
+24816000 node-3 Node=0 Coordinator=3 Round=3
+24816000 node-3 ################################################
+24816000 node-3 Intent transmissions : 3
+24816000 node-3 Intent receptions    : 3
+24816000 node-3 Intent forwarding    : 0
+24816000 node-3 Two-hop delivery     : 0
+24816000 node-3 Duplicate intents    : 3
+24816000 node-3 Intent drops         : 0
+24816000 node-3 CAP conflicts        : 0
+24816000 node-3 Final allocations    : 3
+24816000 node-3 Deferred intents     : 0
+24816000 node-3 Allocation TX        : 9
+24816000 node-3 Allocation RX        : 8
+24816000 node-3 Waiting-time priority: 0
+24816000 node-3 [METRIC] ConversionAttempts=3 DetectedConflicts=0 DetectedConflictRate=0%
+24816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+24816000 node-3 [METRIC] DataGenerated=4 DataReceived=0 InferredGaps=0
+24816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+24816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+24816000 node-3 [METRIC] TwoHopReceipts=0 TwoHopAttempts=3 TwoHopRate=0%
+24816000 node-3 [METRIC] IntentOverhead=18%
+24816000 node-3 ################################################
+24857928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=3 extCFP Slot=1 Length=1 Hop=0/2
+24857928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=1 Hop=1/2
+24857928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=1 Round=3 extCFP Slot=1 Length=1 Hop=0/2
+24857928 node-5 [ALLOCATION-FWD] Node=5 Coordinator=3 CAP=1 Hop=1/2
+24879928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=1 Round=3 extCFP Slot=1 Length=1 Hop=1/2
+24879928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=1 Hop=2/2
+24879928 node-4 [ALLOCATION-RX] Node=4 Coordinator=3 CAP=1 Round=3 extCFP Slot=1 Length=1 Hop=1/2
+24879928 node-4 [ALLOCATION-FWD] Node=4 Coordinator=3 CAP=1 Hop=2/2
+24900928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=1 Round=3 extCFP Slot=1 Length=1 Hop=1/2
+24900928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=1 Hop=2/2
+24965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+25202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+25493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+25533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+25816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+25816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+25965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+26202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+26202000 node-1 
+26202000 node-1 [COLLECTION-END] Tmax reached
+26202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+26202000 node-1 
+26202000 node-1 ================================================
+26202000 node-1 PROCESSING FROZEN BUFFER
+26202000 node-1 Coordinator=1 Round=3
+26202000 node-1 INTENT count=2
+26202000 node-1 ================================================
+26202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+26202000 node-1 [CONFLICT] CAP=1 Requests=2
+26202000 node-1 [WINNER] Coordinator=1 CAP=1 Priority=53 Timestamp=21001
+26202000 node-1 [ERROR] Winner allocation failed Coordinator=1 CAP=1
+26202000 node-1 [LOSER] Coordinator=1 CAP=1 P=53
+26202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+26202000 node-1 [extCFP] Coordinator=1 CAP=2 -> extCFP Slot=2
+26202000 node-1 [GTS] Coordinator=1 Extended GTS length=1 allocated
+26202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+26202000 node-1 [LOSER] Coordinator=3 CAP=1 P=33
+26202000 node-1 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 3
+26202000 node-1 [extCFP] Coordinator=3 CAP=3 -> extCFP Slot=3
+26202000 node-1 [GTS] Coordinator=3 Extended GTS length=1 allocated
+26202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=3
+26202000 node-1 
+26202000 node-1 ================================================
+26202000 node-1 FINAL ALLOCATION
+26202000 node-1 Coordinator=1 Round=3
+26202000 node-1 ================================================
+26202000 node-1 [FINAL] Coordinator=1 CAP=2 Round=3 extCFP=2 Length=1
+26202000 node-1 [ALLOCATION-TX] Coordinator=1 CAP=2 Round=3
+26202000 node-1 [FINAL] Coordinator=3 CAP=3 Round=3 extCFP=3 Length=1
+26202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=3 Round=3
+26202000 node-1 [WAITING] Coordinator=1 allocated -> waiting=0
+26202000 node-1 
+26202000 node-1 ################################################
+26202000 node-1 SCHEDULER STATISTICS
+26202000 node-1 Node=0 Coordinator=1 Round=3
+26202000 node-1 ################################################
+26202000 node-1 Intent transmissions : 3
+26202000 node-1 Intent receptions    : 3
+26202000 node-1 Intent forwarding    : 0
+26202000 node-1 Two-hop delivery     : 3
+26202000 node-1 Duplicate intents    : 0
+26202000 node-1 Intent drops         : 0
+26202000 node-1 CAP conflicts        : 3
+26202000 node-1 Final allocations    : 6
+26202000 node-1 Deferred intents     : 0
+26202000 node-1 Allocation TX        : 13
+26202000 node-1 Allocation RX        : 7
+26202000 node-1 Waiting-time priority: 0
+26202000 node-1 [METRIC] ConversionAttempts=6 DetectedConflicts=3 DetectedConflictRate=50%
+26202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+26202000 node-1 [METRIC] DataGenerated=2 DataReceived=0 InferredGaps=0
+26202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+26202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+26202000 node-1 [METRIC] TwoHopReceipts=3 TwoHopAttempts=3 TwoHopRate=100%
+26202000 node-1 [METRIC] IntentOverhead=16%
+26202000 node-1 ################################################
+26228928 node-2 [ALLOCATION-RX] Node=2 Coordinator=1 CAP=2 Round=3 extCFP Slot=2 Length=1 Hop=0/2
+26228928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=1 CAP=2 Hop=1/2
+26255928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=3 Round=3 extCFP Slot=3 Length=1 Hop=0/2
+26255928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=3 Hop=1/2
+26259928 node-1 [ALLOCATION-RX] Node=1 Coordinator=1 CAP=2 Round=3 extCFP Slot=2 Length=1 Hop=1/2
+26259928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=1 CAP=2 Hop=2/2
+26259928 node-3 [ALLOCATION-RX] Node=3 Coordinator=1 CAP=2 Round=3 extCFP Slot=2 Length=1 Hop=1/2
+26259928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=1 CAP=2 Hop=2/2
+26269928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=3 Round=3 extCFP Slot=3 Length=1 Hop=1/2
+26269928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=3 Hop=2/2
+26269928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=3 Round=3 extCFP Slot=3 Length=1 Hop=1/2
+26269928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=3 Hop=2/2
+26295928 node-5 [ALLOCATION-RX] Node=5 Coordinator=1 CAP=2 Round=3 extCFP Slot=2 Length=1 Hop=2/2
+26333928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=3 Round=3 extCFP Slot=3 Length=1 Hop=2/2
+26493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+26533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+26816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+26816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+26965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+27202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+27202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+27493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+27533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+27816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+27816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+27816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=5 CAP=1 Round=3 Time=27001
+27843016 node-2 [DATA-RX] Src=3 Dst=2 Seq=5 CAP=1 Round=3 Time=27351
+27965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+28202000 node-1 [EXTCFP-ACTIVE] Coordinator=1 CAP=2 Start=1 End=2 Length=1
+28202000 node-1 [GTS-ALLOW] Coordinator=1 CAP=2 Slot=2 Length=1
+28202000 node-1 [DATA-TX] Src=1 Dst=2 Seq=3 CAP=2 Round=3 Time=28001
+28225016 node-2 [DATA-RX] Src=1 Dst=2 Seq=3 CAP=2 Round=3 Time=27733
+28493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+28533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+28816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+28816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+28965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+29202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=3 AssignedCAP=2
+29202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=3 AssignedCAP=2
+29493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+29533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+29816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+29816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+29965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+30202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+30202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+30202000 node-1 
+30202000 node-1 
+30202000 node-1 [GTS-RELEASE] Coordinator=1 Previous round allocation released
+30202000 node-1 ################################################
+30202000 node-1 ROUND 4 START
+30202000 node-1 Coordinator=1
+30202000 node-1 ################################################
+30202000 node-1 
+30202000 node-1 [REQUEST] Coordinator=1
+30202000 node-1 [REQUEST] Candidate CAP=1
+30202000 node-1 [REQUEST] U=7 I=1 W=0
+30202000 node-1 [REQUEST] Priority=38
+30202000 node-1 [REQUEST] Intent_ID=262145
+30202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=262145 Round=4 CAP=1 P=38 Hop=0
+30202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+30202000 node-1 [QUIET-RESET] Node=1
+30202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=262145 Round=4 CAP=1 P=38 Hop=0/2
+30230504 node-2 
+30230504 node-2 [INTENT-RX] Node=2 Origin=1 Intent=262145 Round=4 CAP=1 P=38 Hop=0/2
+30230504 node-2 [DROP] Future Round_ID received=4 current=3
+30493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+30493000 node-2 
+30493000 node-2 
+30493000 node-2 [GTS-RELEASE] Coordinator=2 Previous round allocation released
+30493000 node-2 ################################################
+30493000 node-2 ROUND 4 START
+30493000 node-2 Coordinator=2
+30493000 node-2 ################################################
+30533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+30533000 node-4 
+30533000 node-4 
+30533000 node-4 [GTS-RELEASE] Coordinator=4 Previous round allocation released
+30533000 node-4 ################################################
+30533000 node-4 ROUND 4 START
+30533000 node-4 Coordinator=4
+30533000 node-4 ################################################
+30816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+30816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+30816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=6 CAP=1 Round=3 Time=30001
+30816000 node-3 
+30816000 node-3 
+30816000 node-3 [GTS-RELEASE] Coordinator=3 Previous round allocation released
+30816000 node-3 ################################################
+30816000 node-3 ROUND 4 START
+30816000 node-3 Coordinator=3
+30816000 node-3 ################################################
+30816000 node-3 
+30816000 node-3 [REQUEST] Coordinator=3
+30816000 node-3 [REQUEST] Candidate CAP=1
+30816000 node-3 [REQUEST] U=1 I=5 W=0
+30816000 node-3 [REQUEST] Priority=20
+30816000 node-3 [REQUEST] Intent_ID=262147
+30816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=0
+30816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+30816000 node-3 [QUIET-RESET] Node=3
+30816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=0/2
+30835016 node-2 [DATA-RX] Src=3 Dst=2 Seq=6 CAP=1 Round=3 Time=30343
+30844504 node-2 
+30844504 node-2 [INTENT-RX] Node=2 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=0/2
+30844504 node-2 [ACTIVE] Node=2 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=0
+30844504 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+30844504 node-2 [QUIET-RESET] Node=2
+30844504 node-2 [FORWARD] Node=2 Intent=262147 Hop=1/2
+30844504 node-2 [INTENT-TX] Node=2 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=1/2
+30844504 node-5 
+30844504 node-5 [INTENT-RX] Node=5 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=0/2
+30844504 node-5 [DROP] Future Round_ID received=4 current=3
+30873504 node-1 
+30873504 node-1 [INTENT-RX] Node=1 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=1/2
+30873504 node-1 [ACTIVE] Node=1 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=1
+30873504 node-1 [QUIET-RESET] Node=1
+30873504 node-1 [TWO-HOP-RX] Node=1 received Intent=262147 from Origin=3 at distance 2
+30873504 node-3 
+30873504 node-3 [INTENT-RX] Node=3 Origin=3 Intent=262147 Round=4 CAP=1 P=20 Hop=1/2
+30873504 node-3 [DUPLICATE] Intent_ID=262147 discarded at Node=3
+30965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+30965000 node-5 
+30965000 node-5 
+30965000 node-5 [GTS-RELEASE] Coordinator=5 Previous round allocation released
+30965000 node-5 ################################################
+30965000 node-5 ROUND 4 START
+30965000 node-5 Coordinator=5
+30965000 node-5 ################################################
+31202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+31493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+31533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+31816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+31965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+32202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+32493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+32533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+32816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+32965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+33202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+33493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+33533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+33816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+33816000 node-3 
+33816000 node-3 [COLLECTION-END] Tquiet expired
+33816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+33816000 node-3 
+33816000 node-3 ================================================
+33816000 node-3 PROCESSING FROZEN BUFFER
+33816000 node-3 Coordinator=3 Round=4
+33816000 node-3 INTENT count=1
+33816000 node-3 ================================================
+33816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+33816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=20 Timestamp=30001
+33816000 node-3 [extCFP] Coordinator=3 CAP=1 -> extCFP Slot=1
+33816000 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+33816000 node-3 
+33816000 node-3 ================================================
+33816000 node-3 FINAL ALLOCATION
+33816000 node-3 Coordinator=3 Round=4
+33816000 node-3 ================================================
+33816000 node-3 [FINAL] Coordinator=3 CAP=1 Round=4 extCFP=1 Length=1
+33816000 node-3 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=4
+33816000 node-3 [WAITING] Coordinator=3 allocated -> waiting=0
+33816000 node-3 
+33816000 node-3 ################################################
+33816000 node-3 SCHEDULER STATISTICS
+33816000 node-3 Node=0 Coordinator=3 Round=4
+33816000 node-3 ################################################
+33816000 node-3 Intent transmissions : 4
+33816000 node-3 Intent receptions    : 4
+33816000 node-3 Intent forwarding    : 0
+33816000 node-3 Two-hop delivery     : 0
+33816000 node-3 Duplicate intents    : 4
+33816000 node-3 Intent drops         : 0
+33816000 node-3 CAP conflicts        : 0
+33816000 node-3 Final allocations    : 4
+33816000 node-3 Deferred intents     : 0
+33816000 node-3 Allocation TX        : 13
+33816000 node-3 Allocation RX        : 12
+33816000 node-3 Waiting-time priority: 0
+33816000 node-3 [METRIC] ConversionAttempts=4 DetectedConflicts=0 DetectedConflictRate=0%
+33816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+33816000 node-3 [METRIC] DataGenerated=6 DataReceived=0 InferredGaps=0
+33816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+33816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+33816000 node-3 [METRIC] TwoHopReceipts=0 TwoHopAttempts=4 TwoHopRate=0%
+33816000 node-3 [METRIC] IntentOverhead=17%
+33816000 node-3 ################################################
+33842928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=4 extCFP Slot=1 Length=1 Hop=0/2
+33842928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=1 Hop=1/2
+33842928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=1 Round=4 extCFP Slot=1 Length=1 Hop=0/2
+33842928 node-5 [ALLOCATION-FWD] Node=5 Coordinator=3 CAP=1 Hop=1/2
+33871928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=1 Round=4 extCFP Slot=1 Length=1 Hop=1/2
+33871928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=1 Hop=2/2
+33871928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=1 Round=4 extCFP Slot=1 Length=1 Hop=1/2
+33871928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=1 Hop=2/2
+33878928 node-4 [ALLOCATION-RX] Node=4 Coordinator=3 CAP=1 Round=4 extCFP Slot=1 Length=1 Hop=1/2
+33878928 node-4 [ALLOCATION-FWD] Node=4 Coordinator=3 CAP=1 Hop=2/2
+33965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+34202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+34493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+34533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+34816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+34816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+34965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+35202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+35202000 node-1 
+35202000 node-1 [COLLECTION-END] Tmax reached
+35202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+35202000 node-1 
+35202000 node-1 ================================================
+35202000 node-1 PROCESSING FROZEN BUFFER
+35202000 node-1 Coordinator=1 Round=4
+35202000 node-1 INTENT count=2
+35202000 node-1 ================================================
+35202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+35202000 node-1 [CONFLICT] CAP=1 Requests=2
+35202000 node-1 [WINNER] Coordinator=1 CAP=1 Priority=38 Timestamp=30001
+35202000 node-1 [ERROR] Winner allocation failed Coordinator=1 CAP=1
+35202000 node-1 [LOSER] Coordinator=1 CAP=1 P=38
+35202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+35202000 node-1 [extCFP] Coordinator=1 CAP=2 -> extCFP Slot=2
+35202000 node-1 [GTS] Coordinator=1 Extended GTS length=1 allocated
+35202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+35202000 node-1 [LOSER] Coordinator=3 CAP=1 P=20
+35202000 node-1 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 3
+35202000 node-1 [extCFP] Coordinator=3 CAP=3 -> extCFP Slot=3
+35202000 node-1 [GTS] Coordinator=3 Extended GTS length=1 allocated
+35202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=3
+35202000 node-1 
+35202000 node-1 ================================================
+35202000 node-1 FINAL ALLOCATION
+35202000 node-1 Coordinator=1 Round=4
+35202000 node-1 ================================================
+35202000 node-1 [FINAL] Coordinator=1 CAP=2 Round=4 extCFP=2 Length=1
+35202000 node-1 [ALLOCATION-TX] Coordinator=1 CAP=2 Round=4
+35202000 node-1 [FINAL] Coordinator=3 CAP=3 Round=4 extCFP=3 Length=1
+35202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=3 Round=4
+35202000 node-1 [WAITING] Coordinator=1 allocated -> waiting=0
+35202000 node-1 
+35202000 node-1 ################################################
+35202000 node-1 SCHEDULER STATISTICS
+35202000 node-1 Node=0 Coordinator=1 Round=4
+35202000 node-1 ################################################
+35202000 node-1 Intent transmissions : 4
+35202000 node-1 Intent receptions    : 4
+35202000 node-1 Intent forwarding    : 0
+35202000 node-1 Two-hop delivery     : 4
+35202000 node-1 Duplicate intents    : 0
+35202000 node-1 Intent drops         : 0
+35202000 node-1 CAP conflicts        : 4
+35202000 node-1 Final allocations    : 8
+35202000 node-1 Deferred intents     : 0
+35202000 node-1 Allocation TX        : 18
+35202000 node-1 Allocation RX        : 10
+35202000 node-1 Waiting-time priority: 0
+35202000 node-1 [METRIC] ConversionAttempts=8 DetectedConflicts=4 DetectedConflictRate=50%
+35202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+35202000 node-1 [METRIC] DataGenerated=3 DataReceived=0 InferredGaps=0
+35202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+35202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+35202000 node-1 [METRIC] TwoHopReceipts=4 TwoHopAttempts=4 TwoHopRate=100%
+35202000 node-1 [METRIC] IntentOverhead=16%
+35202000 node-1 ################################################
+35235928 node-2 [ALLOCATION-RX] Node=2 Coordinator=1 CAP=2 Round=4 extCFP Slot=2 Length=1 Hop=0/2
+35235928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=1 CAP=2 Hop=1/2
+35254928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=3 Round=4 extCFP Slot=3 Length=1 Hop=0/2
+35254928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=3 Hop=1/2
+35267928 node-1 [ALLOCATION-RX] Node=1 Coordinator=1 CAP=2 Round=4 extCFP Slot=2 Length=1 Hop=1/2
+35267928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=1 CAP=2 Hop=2/2
+35267928 node-3 [ALLOCATION-RX] Node=3 Coordinator=1 CAP=2 Round=4 extCFP Slot=2 Length=1 Hop=1/2
+35267928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=1 CAP=2 Hop=2/2
+35282928 node-5 [ALLOCATION-RX] Node=5 Coordinator=1 CAP=2 Round=4 extCFP Slot=2 Length=1 Hop=2/2
+35292928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=3 Round=4 extCFP Slot=3 Length=1 Hop=1/2
+35292928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=3 Hop=2/2
+35292928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=3 Round=4 extCFP Slot=3 Length=1 Hop=1/2
+35292928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=3 Hop=2/2
+35325928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=3 Round=4 extCFP Slot=3 Length=1 Hop=2/2
+35493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+35533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+35816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+35816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+35965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+36202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+36202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+36493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+36533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+36816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+36816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+36816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=7 CAP=1 Round=4 Time=36001
+36838016 node-2 [DATA-RX] Src=3 Dst=2 Seq=7 CAP=1 Round=4 Time=36346
+36965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+37202000 node-1 [EXTCFP-ACTIVE] Coordinator=1 CAP=2 Start=1 End=2 Length=1
+37202000 node-1 [GTS-ALLOW] Coordinator=1 CAP=2 Slot=2 Length=1
+37202000 node-1 [DATA-TX] Src=1 Dst=2 Seq=4 CAP=2 Round=4 Time=37001
+37244016 node-2 [DATA-RX] Src=1 Dst=2 Seq=4 CAP=2 Round=4 Time=36752
+37493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+37533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+37816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+37816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+37965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+38202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=3 AssignedCAP=2
+38202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=3 AssignedCAP=2
+38493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+38533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+38816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+38816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+38965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+39202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+39202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=2
+39202000 node-1 
+39202000 node-1 
+39202000 node-1 [GTS-RELEASE] Coordinator=1 Previous round allocation released
+39202000 node-1 ################################################
+39202000 node-1 ROUND 5 START
+39202000 node-1 Coordinator=1
+39202000 node-1 ################################################
+39202000 node-1 
+39202000 node-1 [REQUEST] Coordinator=1
+39202000 node-1 [REQUEST] Candidate CAP=1
+39202000 node-1 [REQUEST] U=9 I=2 W=0
+39202000 node-1 [REQUEST] Priority=51
+39202000 node-1 [REQUEST] Intent_ID=327681
+39202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=327681 Round=5 CAP=1 P=51 Hop=0
+39202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+39202000 node-1 [QUIET-RESET] Node=1
+39202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=327681 Round=5 CAP=1 P=51 Hop=0/2
+39211504 node-2 
+39211504 node-2 [INTENT-RX] Node=2 Origin=1 Intent=327681 Round=5 CAP=1 P=51 Hop=0/2
+39211504 node-2 [DROP] Future Round_ID received=5 current=4
+39493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+39493000 node-2 
+39493000 node-2 
+39493000 node-2 [GTS-RELEASE] Coordinator=2 Previous round allocation released
+39493000 node-2 ################################################
+39493000 node-2 ROUND 5 START
+39493000 node-2 Coordinator=2
+39493000 node-2 ################################################
+39533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+39533000 node-4 
+39533000 node-4 
+39533000 node-4 [GTS-RELEASE] Coordinator=4 Previous round allocation released
+39533000 node-4 ################################################
+39533000 node-4 ROUND 5 START
+39533000 node-4 Coordinator=4
+39533000 node-4 ################################################
+39816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+39816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+39816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=8 CAP=1 Round=4 Time=39001
+39816000 node-3 
+39816000 node-3 
+39816000 node-3 [GTS-RELEASE] Coordinator=3 Previous round allocation released
+39816000 node-3 ################################################
+39816000 node-3 ROUND 5 START
+39816000 node-3 Coordinator=3
+39816000 node-3 ################################################
+39816000 node-3 
+39816000 node-3 [REQUEST] Coordinator=3
+39816000 node-3 [REQUEST] Candidate CAP=1
+39816000 node-3 [REQUEST] U=10 I=4 W=0
+39816000 node-3 [REQUEST] Priority=62
+39816000 node-3 [REQUEST] Intent_ID=327683
+39816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=0
+39816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+39816000 node-3 [QUIET-RESET] Node=3
+39816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=0/2
+39859016 node-2 [DATA-RX] Src=3 Dst=2 Seq=8 CAP=1 Round=4 Time=39367
+39887504 node-2 
+39887504 node-2 [INTENT-RX] Node=2 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=0/2
+39887504 node-2 [ACTIVE] Node=2 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=0
+39887504 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+39887504 node-2 [QUIET-RESET] Node=2
+39887504 node-2 [FORWARD] Node=2 Intent=327683 Hop=1/2
+39887504 node-2 [INTENT-TX] Node=2 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=1/2
+39887504 node-5 
+39887504 node-5 [INTENT-RX] Node=5 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=0/2
+39887504 node-5 [DROP] Future Round_ID received=5 current=4
+39908504 node-1 
+39908504 node-1 [INTENT-RX] Node=1 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=1/2
+39908504 node-1 [ACTIVE] Node=1 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=1
+39908504 node-1 [QUIET-RESET] Node=1
+39908504 node-1 [TWO-HOP-RX] Node=1 received Intent=327683 from Origin=3 at distance 2
+39908504 node-3 
+39908504 node-3 [INTENT-RX] Node=3 Origin=3 Intent=327683 Round=5 CAP=1 P=62 Hop=1/2
+39908504 node-3 [DUPLICATE] Intent_ID=327683 discarded at Node=3
+39965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+39965000 node-5 
+39965000 node-5 
+39965000 node-5 [GTS-RELEASE] Coordinator=5 Previous round allocation released
+39965000 node-5 ################################################
+39965000 node-5 ROUND 5 START
+39965000 node-5 Coordinator=5
+39965000 node-5 ################################################
+40202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+40493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+40533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+40816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+40965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+41202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+41493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+41533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+41816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+41965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+42202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+42493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+42533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+42816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+42816000 node-3 
+42816000 node-3 [COLLECTION-END] Tquiet expired
+42816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+42816000 node-3 
+42816000 node-3 ================================================
+42816000 node-3 PROCESSING FROZEN BUFFER
+42816000 node-3 Coordinator=3 Round=5
+42816000 node-3 INTENT count=1
+42816000 node-3 ================================================
+42816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+42816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=62 Timestamp=39001
+42816000 node-3 [extCFP] Coordinator=3 CAP=1 -> extCFP Slot=1
+42816000 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+42816000 node-3 
+42816000 node-3 ================================================
+42816000 node-3 FINAL ALLOCATION
+42816000 node-3 Coordinator=3 Round=5
+42816000 node-3 ================================================
+42816000 node-3 [FINAL] Coordinator=3 CAP=1 Round=5 extCFP=1 Length=1
+42816000 node-3 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=5
+42816000 node-3 [WAITING] Coordinator=3 allocated -> waiting=0
+42816000 node-3 
+42816000 node-3 ################################################
+42816000 node-3 SCHEDULER STATISTICS
+42816000 node-3 Node=0 Coordinator=3 Round=5
+42816000 node-3 ################################################
+42816000 node-3 Intent transmissions : 5
+42816000 node-3 Intent receptions    : 5
+42816000 node-3 Intent forwarding    : 0
+42816000 node-3 Two-hop delivery     : 0
+42816000 node-3 Duplicate intents    : 5
+42816000 node-3 Intent drops         : 0
+42816000 node-3 CAP conflicts        : 0
+42816000 node-3 Final allocations    : 5
+42816000 node-3 Deferred intents     : 0
+42816000 node-3 Allocation TX        : 17
+42816000 node-3 Allocation RX        : 16
+42816000 node-3 Waiting-time priority: 0
+42816000 node-3 [METRIC] ConversionAttempts=5 DetectedConflicts=0 DetectedConflictRate=0%
+42816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+42816000 node-3 [METRIC] DataGenerated=8 DataReceived=0 InferredGaps=0
+42816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+42816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+42816000 node-3 [METRIC] TwoHopReceipts=0 TwoHopAttempts=5 TwoHopRate=0%
+42816000 node-3 [METRIC] IntentOverhead=16%
+42816000 node-3 ################################################
+42844928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=5 extCFP Slot=1 Length=1 Hop=0/2
+42844928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=1 Hop=1/2
+42844928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=1 Round=5 extCFP Slot=1 Length=1 Hop=0/2
+42844928 node-5 [ALLOCATION-FWD] Node=5 Coordinator=3 CAP=1 Hop=1/2
+42855928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=1 Round=5 extCFP Slot=1 Length=1 Hop=1/2
+42855928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=1 Hop=2/2
+42855928 node-4 [ALLOCATION-RX] Node=4 Coordinator=3 CAP=1 Round=5 extCFP Slot=1 Length=1 Hop=1/2
+42855928 node-4 [ALLOCATION-FWD] Node=4 Coordinator=3 CAP=1 Hop=2/2
+42877928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=1 Round=5 extCFP Slot=1 Length=1 Hop=1/2
+42877928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=1 Hop=2/2
+42965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+43202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+43493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+43533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+43816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+43816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+43965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+44202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+44202000 node-1 
+44202000 node-1 [COLLECTION-END] Tmax reached
+44202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+44202000 node-1 
+44202000 node-1 ================================================
+44202000 node-1 PROCESSING FROZEN BUFFER
+44202000 node-1 Coordinator=1 Round=5
+44202000 node-1 INTENT count=2
+44202000 node-1 ================================================
+44202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+44202000 node-1 [CONFLICT] CAP=1 Requests=2
+44202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=62 Timestamp=39001
+44202000 node-1 [ERROR] Winner allocation failed Coordinator=3 CAP=1
+44202000 node-1 [LOSER] Coordinator=3 CAP=1 P=62
+44202000 node-1 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+44202000 node-1 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+44202000 node-1 [GTS] Coordinator=3 Extended GTS length=1 allocated
+44202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+44202000 node-1 [LOSER] Coordinator=1 CAP=1 P=51
+44202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 3
+44202000 node-1 [extCFP] Coordinator=1 CAP=3 -> extCFP Slot=3
+44202000 node-1 [GTS] Coordinator=1 Extended GTS length=1 allocated
+44202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=3
+44202000 node-1 
+44202000 node-1 ================================================
+44202000 node-1 FINAL ALLOCATION
+44202000 node-1 Coordinator=1 Round=5
+44202000 node-1 ================================================
+44202000 node-1 [FINAL] Coordinator=3 CAP=2 Round=5 extCFP=2 Length=1
+44202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=2 Round=5
+44202000 node-1 [FINAL] Coordinator=1 CAP=3 Round=5 extCFP=3 Length=1
+44202000 node-1 [ALLOCATION-TX] Coordinator=1 CAP=3 Round=5
+44202000 node-1 [WAITING] Coordinator=1 allocated -> waiting=0
+44202000 node-1 
+44202000 node-1 ################################################
+44202000 node-1 SCHEDULER STATISTICS
+44202000 node-1 Node=0 Coordinator=1 Round=5
+44202000 node-1 ################################################
+44202000 node-1 Intent transmissions : 5
+44202000 node-1 Intent receptions    : 5
+44202000 node-1 Intent forwarding    : 0
+44202000 node-1 Two-hop delivery     : 5
+44202000 node-1 Duplicate intents    : 0
+44202000 node-1 Intent drops         : 0
+44202000 node-1 CAP conflicts        : 5
+44202000 node-1 Final allocations    : 10
+44202000 node-1 Deferred intents     : 0
+44202000 node-1 Allocation TX        : 23
+44202000 node-1 Allocation RX        : 13
+44202000 node-1 Waiting-time priority: 0
+44202000 node-1 [METRIC] ConversionAttempts=10 DetectedConflicts=5 DetectedConflictRate=50%
+44202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+44202000 node-1 [METRIC] DataGenerated=4 DataReceived=0 InferredGaps=0
+44202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+44202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+44202000 node-1 [METRIC] TwoHopReceipts=5 TwoHopAttempts=5 TwoHopRate=100%
+44202000 node-1 [METRIC] IntentOverhead=15%
+44202000 node-1 ################################################
+44216928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=5 extCFP Slot=2 Length=1 Hop=0/2
+44216928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=2 Hop=1/2
+44243928 node-2 [ALLOCATION-RX] Node=2 Coordinator=1 CAP=3 Round=5 extCFP Slot=3 Length=1 Hop=0/2
+44243928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=1 CAP=3 Hop=1/2
+44246928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=2 Round=5 extCFP Slot=2 Length=1 Hop=1/2
+44246928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=2 Hop=2/2
+44246928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=2 Round=5 extCFP Slot=2 Length=1 Hop=1/2
+44246928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=2 Hop=2/2
+44261928 node-1 [ALLOCATION-RX] Node=1 Coordinator=1 CAP=3 Round=5 extCFP Slot=3 Length=1 Hop=1/2
+44261928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=1 CAP=3 Hop=2/2
+44261928 node-3 [ALLOCATION-RX] Node=3 Coordinator=1 CAP=3 Round=5 extCFP Slot=3 Length=1 Hop=1/2
+44261928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=1 CAP=3 Hop=2/2
+44279928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=5 extCFP Slot=2 Length=1 Hop=2/2
+44301928 node-5 [ALLOCATION-RX] Node=5 Coordinator=1 CAP=3 Round=5 extCFP Slot=3 Length=1 Hop=2/2
+44493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+44533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+44816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+44816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+44965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+45202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+45202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+45493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+45533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+45816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+45816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+45816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=9 CAP=1 Round=5 Time=45001
+45844016 node-2 [DATA-RX] Src=3 Dst=2 Seq=9 CAP=1 Round=5 Time=45352
+45965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+46202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+46202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+46493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+46533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+46816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+46816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+46965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+47202000 node-1 [EXTCFP-ACTIVE] Coordinator=1 CAP=3 Start=2 End=3 Length=1
+47202000 node-1 [GTS-ALLOW] Coordinator=1 CAP=3 Slot=3 Length=1
+47202000 node-1 [DATA-TX] Src=1 Dst=2 Seq=5 CAP=3 Round=5 Time=47001
+47244016 node-2 [DATA-RX] Src=1 Dst=2 Seq=5 CAP=3 Round=5 Time=46752
+47493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+47533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+47816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+47816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+47965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+48202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+48202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+48202000 node-1 
+48202000 node-1 
+48202000 node-1 [GTS-RELEASE] Coordinator=1 Previous round allocation released
+48202000 node-1 ################################################
+48202000 node-1 ROUND 6 START
+48202000 node-1 Coordinator=1
+48202000 node-1 ################################################
+48202000 node-1 
+48202000 node-1 [REQUEST] Coordinator=1
+48202000 node-1 [REQUEST] Candidate CAP=1
+48202000 node-1 [REQUEST] U=1 I=3 W=0
+48202000 node-1 [REQUEST] Priority=14
+48202000 node-1 [REQUEST] Intent_ID=393217
+48202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=393217 Round=6 CAP=1 P=14 Hop=0
+48202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+48202000 node-1 [QUIET-RESET] Node=1
+48202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=393217 Round=6 CAP=1 P=14 Hop=0/2
+48220504 node-2 
+48220504 node-2 [INTENT-RX] Node=2 Origin=1 Intent=393217 Round=6 CAP=1 P=14 Hop=0/2
+48220504 node-2 [DROP] Future Round_ID received=6 current=5
+48493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+48493000 node-2 
+48493000 node-2 
+48493000 node-2 [GTS-RELEASE] Coordinator=2 Previous round allocation released
+48493000 node-2 ################################################
+48493000 node-2 ROUND 6 START
+48493000 node-2 Coordinator=2
+48493000 node-2 ################################################
+48533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+48533000 node-4 
+48533000 node-4 
+48533000 node-4 [GTS-RELEASE] Coordinator=4 Previous round allocation released
+48533000 node-4 ################################################
+48533000 node-4 ROUND 6 START
+48533000 node-4 Coordinator=4
+48533000 node-4 ################################################
+48816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+48816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+48816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=10 CAP=1 Round=5 Time=48001
+48816000 node-3 
+48816000 node-3 
+48816000 node-3 [GTS-RELEASE] Coordinator=3 Previous round allocation released
+48816000 node-3 ################################################
+48816000 node-3 ROUND 6 START
+48816000 node-3 Coordinator=3
+48816000 node-3 ################################################
+48816000 node-3 
+48816000 node-3 [REQUEST] Coordinator=3
+48816000 node-3 [REQUEST] Candidate CAP=1
+48816000 node-3 [REQUEST] U=9 I=10 W=0
+48816000 node-3 [REQUEST] Priority=75
+48816000 node-3 [REQUEST] Intent_ID=393219
+48816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=0
+48816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+48816000 node-3 [QUIET-RESET] Node=3
+48816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=0/2
+48842016 node-2 [DATA-RX] Src=3 Dst=2 Seq=10 CAP=1 Round=5 Time=48350
+48854504 node-2 
+48854504 node-2 [INTENT-RX] Node=2 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=0/2
+48854504 node-2 [ACTIVE] Node=2 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=0
+48854504 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+48854504 node-2 [QUIET-RESET] Node=2
+48854504 node-2 [FORWARD] Node=2 Intent=393219 Hop=1/2
+48854504 node-2 [INTENT-TX] Node=2 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=1/2
+48854504 node-5 
+48854504 node-5 [INTENT-RX] Node=5 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=0/2
+48854504 node-5 [DROP] Future Round_ID received=6 current=5
+48895504 node-1 
+48895504 node-1 [INTENT-RX] Node=1 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=1/2
+48895504 node-1 [ACTIVE] Node=1 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=1
+48895504 node-1 [QUIET-RESET] Node=1
+48895504 node-1 [TWO-HOP-RX] Node=1 received Intent=393219 from Origin=3 at distance 2
+48895504 node-3 
+48895504 node-3 [INTENT-RX] Node=3 Origin=3 Intent=393219 Round=6 CAP=1 P=75 Hop=1/2
+48895504 node-3 [DUPLICATE] Intent_ID=393219 discarded at Node=3
+48965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+48965000 node-5 
+48965000 node-5 
+48965000 node-5 [GTS-RELEASE] Coordinator=5 Previous round allocation released
+48965000 node-5 ################################################
+48965000 node-5 ROUND 6 START
+48965000 node-5 Coordinator=5
+48965000 node-5 ################################################
+49202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+49493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+49533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+49816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+49965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+50202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+50493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+50533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+50816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+50965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+51202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+51493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+51533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+51816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+51816000 node-3 
+51816000 node-3 [COLLECTION-END] Tquiet expired
+51816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+51816000 node-3 
+51816000 node-3 ================================================
+51816000 node-3 PROCESSING FROZEN BUFFER
+51816000 node-3 Coordinator=3 Round=6
+51816000 node-3 INTENT count=1
+51816000 node-3 ================================================
+51816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+51816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=75 Timestamp=48001
+51816000 node-3 [extCFP] Coordinator=3 CAP=1 -> extCFP Slot=1
+51816000 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+51816000 node-3 
+51816000 node-3 ================================================
+51816000 node-3 FINAL ALLOCATION
+51816000 node-3 Coordinator=3 Round=6
+51816000 node-3 ================================================
+51816000 node-3 [FINAL] Coordinator=3 CAP=1 Round=6 extCFP=1 Length=1
+51816000 node-3 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=6
+51816000 node-3 [WAITING] Coordinator=3 allocated -> waiting=0
+51816000 node-3 
+51816000 node-3 ################################################
+51816000 node-3 SCHEDULER STATISTICS
+51816000 node-3 Node=0 Coordinator=3 Round=6
+51816000 node-3 ################################################
+51816000 node-3 Intent transmissions : 6
+51816000 node-3 Intent receptions    : 6
+51816000 node-3 Intent forwarding    : 0
+51816000 node-3 Two-hop delivery     : 0
+51816000 node-3 Duplicate intents    : 6
+51816000 node-3 Intent drops         : 0
+51816000 node-3 CAP conflicts        : 0
+51816000 node-3 Final allocations    : 6
+51816000 node-3 Deferred intents     : 0
+51816000 node-3 Allocation TX        : 21
+51816000 node-3 Allocation RX        : 20
+51816000 node-3 Waiting-time priority: 0
+51816000 node-3 [METRIC] ConversionAttempts=6 DetectedConflicts=0 DetectedConflictRate=0%
+51816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+51816000 node-3 [METRIC] DataGenerated=10 DataReceived=0 InferredGaps=0
+51816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+51816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+51816000 node-3 [METRIC] TwoHopReceipts=0 TwoHopAttempts=6 TwoHopRate=0%
+51816000 node-3 [METRIC] IntentOverhead=16%
+51816000 node-3 ################################################
+51824928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=6 extCFP Slot=1 Length=1 Hop=0/2
+51824928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=1 Hop=1/2
+51824928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=1 Round=6 extCFP Slot=1 Length=1 Hop=0/2
+51824928 node-5 [ALLOCATION-FWD] Node=5 Coordinator=3 CAP=1 Hop=1/2
+51827928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=1 Round=6 extCFP Slot=1 Length=1 Hop=1/2
+51827928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=1 Hop=2/2
+51827928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=1 Round=6 extCFP Slot=1 Length=1 Hop=1/2
+51827928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=1 Hop=2/2
+51850928 node-4 [ALLOCATION-RX] Node=4 Coordinator=3 CAP=1 Round=6 extCFP Slot=1 Length=1 Hop=1/2
+51850928 node-4 [ALLOCATION-FWD] Node=4 Coordinator=3 CAP=1 Hop=2/2
+51965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+52202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+52493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+52533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+52816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+52816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+52965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+53202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+53202000 node-1 
+53202000 node-1 [COLLECTION-END] Tmax reached
+53202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+53202000 node-1 
+53202000 node-1 ================================================
+53202000 node-1 PROCESSING FROZEN BUFFER
+53202000 node-1 Coordinator=1 Round=6
+53202000 node-1 INTENT count=2
+53202000 node-1 ================================================
+53202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+53202000 node-1 [CONFLICT] CAP=1 Requests=2
+53202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=75 Timestamp=48001
+53202000 node-1 [ERROR] Winner allocation failed Coordinator=3 CAP=1
+53202000 node-1 [LOSER] Coordinator=3 CAP=1 P=75
+53202000 node-1 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+53202000 node-1 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+53202000 node-1 [GTS] Coordinator=3 Extended GTS length=1 allocated
+53202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+53202000 node-1 [LOSER] Coordinator=1 CAP=1 P=14
+53202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 3
+53202000 node-1 [extCFP] Coordinator=1 CAP=3 -> extCFP Slot=3
+53202000 node-1 [GTS] Coordinator=1 Extended GTS length=1 allocated
+53202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=3
+53202000 node-1 
+53202000 node-1 ================================================
+53202000 node-1 FINAL ALLOCATION
+53202000 node-1 Coordinator=1 Round=6
+53202000 node-1 ================================================
+53202000 node-1 [FINAL] Coordinator=3 CAP=2 Round=6 extCFP=2 Length=1
+53202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=2 Round=6
+53202000 node-1 [FINAL] Coordinator=1 CAP=3 Round=6 extCFP=3 Length=1
+53202000 node-1 [ALLOCATION-TX] Coordinator=1 CAP=3 Round=6
+53202000 node-1 [WAITING] Coordinator=1 allocated -> waiting=0
+53202000 node-1 
+53202000 node-1 ################################################
+53202000 node-1 SCHEDULER STATISTICS
+53202000 node-1 Node=0 Coordinator=1 Round=6
+53202000 node-1 ################################################
+53202000 node-1 Intent transmissions : 6
+53202000 node-1 Intent receptions    : 6
+53202000 node-1 Intent forwarding    : 0
+53202000 node-1 Two-hop delivery     : 6
+53202000 node-1 Duplicate intents    : 0
+53202000 node-1 Intent drops         : 0
+53202000 node-1 CAP conflicts        : 6
+53202000 node-1 Final allocations    : 12
+53202000 node-1 Deferred intents     : 0
+53202000 node-1 Allocation TX        : 28
+53202000 node-1 Allocation RX        : 16
+53202000 node-1 Waiting-time priority: 0
+53202000 node-1 [METRIC] ConversionAttempts=12 DetectedConflicts=6 DetectedConflictRate=50%
+53202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+53202000 node-1 [METRIC] DataGenerated=5 DataReceived=0 InferredGaps=0
+53202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+53202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+53202000 node-1 [METRIC] TwoHopReceipts=6 TwoHopAttempts=6 TwoHopRate=100%
+53202000 node-1 [METRIC] IntentOverhead=15%
+53202000 node-1 ################################################
+53207928 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=6 extCFP Slot=2 Length=1 Hop=0/2
+53207928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=3 CAP=2 Hop=1/2
+53238928 node-1 [ALLOCATION-RX] Node=1 Coordinator=3 CAP=2 Round=6 extCFP Slot=2 Length=1 Hop=1/2
+53238928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=3 CAP=2 Hop=2/2
+53238928 node-3 [ALLOCATION-RX] Node=3 Coordinator=3 CAP=2 Round=6 extCFP Slot=2 Length=1 Hop=1/2
+53238928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=3 CAP=2 Hop=2/2
+53247928 node-2 [ALLOCATION-RX] Node=2 Coordinator=1 CAP=3 Round=6 extCFP Slot=3 Length=1 Hop=0/2
+53247928 node-2 [ALLOCATION-FWD] Node=2 Coordinator=1 CAP=3 Hop=1/2
+53268928 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=6 extCFP Slot=2 Length=1 Hop=2/2
+53315928 node-1 [ALLOCATION-RX] Node=1 Coordinator=1 CAP=3 Round=6 extCFP Slot=3 Length=1 Hop=1/2
+53315928 node-1 [ALLOCATION-FWD] Node=1 Coordinator=1 CAP=3 Hop=2/2
+53315928 node-3 [ALLOCATION-RX] Node=3 Coordinator=1 CAP=3 Round=6 extCFP Slot=3 Length=1 Hop=1/2
+53315928 node-3 [ALLOCATION-FWD] Node=3 Coordinator=1 CAP=3 Hop=2/2
+53322928 node-5 [ALLOCATION-RX] Node=5 Coordinator=1 CAP=3 Round=6 extCFP Slot=3 Length=1 Hop=2/2
+53493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+53533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+53816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+53816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+53965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+54202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+54202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+54493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+54533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+54816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+54816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+54816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=11 CAP=1 Round=6 Time=54001
+54844016 node-2 [DATA-RX] Src=3 Dst=2 Seq=11 CAP=1 Round=6 Time=54352
+54965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+55202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+55202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=2 AssignedCAP=3
+55493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+55533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+55816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+55816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=2 AssignedCAP=1
+55965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+56202000 node-1 [EXTCFP-ACTIVE] Coordinator=1 CAP=3 Start=2 End=3 Length=1
+56202000 node-1 [GTS-ALLOW] Coordinator=1 CAP=3 Slot=3 Length=1
+56202000 node-1 [DATA-TX] Src=1 Dst=2 Seq=6 CAP=3 Round=6 Time=56001
+56208016 node-2 [DATA-RX] Src=1 Dst=2 Seq=6 CAP=3 Round=6 Time=55716
+56493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+56533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+56816000 node-3 [EXTCFP-INACTIVE] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+56816000 node-3 [GTS-BLOCK] Coordinator=3 CurrentCAP=3 AssignedCAP=1
+56965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+57202000 node-1 [EXTCFP-INACTIVE] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+57202000 node-1 [GTS-BLOCK] Coordinator=1 CurrentCAP=1 AssignedCAP=3
+57202000 node-1 
+57202000 node-1 
+57202000 node-1 [GTS-RELEASE] Coordinator=1 Previous round allocation released
+57202000 node-1 ################################################
+57202000 node-1 ROUND 7 START
+57202000 node-1 Coordinator=1
+57202000 node-1 ################################################
+57202000 node-1 
+57202000 node-1 [REQUEST] Coordinator=1
+57202000 node-1 [REQUEST] Candidate CAP=1
+57202000 node-1 [REQUEST] U=9 I=10 W=0
+57202000 node-1 [REQUEST] Priority=75
+57202000 node-1 [REQUEST] Intent_ID=458753
+57202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=458753 Round=7 CAP=1 P=75 Hop=0
+57202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+57202000 node-1 [QUIET-RESET] Node=1
+57202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=458753 Round=7 CAP=1 P=75 Hop=0/2
+57235504 node-2 
+57235504 node-2 [INTENT-RX] Node=2 Origin=1 Intent=458753 Round=7 CAP=1 P=75 Hop=0/2
+57235504 node-2 [DROP] Future Round_ID received=7 current=6
+57493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+57493000 node-2 
+57493000 node-2 
+57493000 node-2 [GTS-RELEASE] Coordinator=2 Previous round allocation released
+57493000 node-2 ################################################
+57493000 node-2 ROUND 7 START
+57493000 node-2 Coordinator=2
+57493000 node-2 ################################################
+57533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+57533000 node-4 
+57533000 node-4 
+57533000 node-4 [GTS-RELEASE] Coordinator=4 Previous round allocation released
+57533000 node-4 ################################################
+57533000 node-4 ROUND 7 START
+57533000 node-4 Coordinator=4
+57533000 node-4 ################################################
+57816000 node-3 [EXTCFP-ACTIVE] Coordinator=3 CAP=1 Start=0 End=1 Length=1
+57816000 node-3 [GTS-ALLOW] Coordinator=3 CAP=1 Slot=1 Length=1
+57816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=12 CAP=1 Round=6 Time=57001
+57816000 node-3 
+57816000 node-3 
+57816000 node-3 [GTS-RELEASE] Coordinator=3 Previous round allocation released
+57816000 node-3 ################################################
+57816000 node-3 ROUND 7 START
+57816000 node-3 Coordinator=3
+57816000 node-3 ################################################
+57816000 node-3 
+57816000 node-3 [REQUEST] Coordinator=3
+57816000 node-3 [REQUEST] Candidate CAP=1
+57816000 node-3 [REQUEST] U=2 I=5 W=0
+57816000 node-3 [REQUEST] Priority=25
+57816000 node-3 [REQUEST] Intent_ID=458755
+57816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=0
+57816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+57816000 node-3 [QUIET-RESET] Node=3
+57816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=0/2
+57823016 node-2 [DATA-RX] Src=3 Dst=2 Seq=12 CAP=1 Round=6 Time=57331
+57830504 node-2 
+57830504 node-2 [INTENT-RX] Node=2 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=0/2
+57830504 node-2 [ACTIVE] Node=2 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=0
+57830504 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+57830504 node-2 [QUIET-RESET] Node=2
+57830504 node-2 [FORWARD] Node=2 Intent=458755 Hop=1/2
+57830504 node-2 [INTENT-TX] Node=2 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=1/2
+57830504 node-5 
+57830504 node-5 [INTENT-RX] Node=5 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=0/2
+57830504 node-5 [DROP] Future Round_ID received=7 current=6
+57835504 node-1 
+57835504 node-1 [INTENT-RX] Node=1 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=1/2
+57835504 node-1 [ACTIVE] Node=1 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=1
+57835504 node-1 [QUIET-RESET] Node=1
+57835504 node-1 [TWO-HOP-RX] Node=1 received Intent=458755 from Origin=3 at distance 2
+57835504 node-3 
+57835504 node-3 [INTENT-RX] Node=3 Origin=3 Intent=458755 Round=7 CAP=1 P=25 Hop=1/2
+57835504 node-3 [DUPLICATE] Intent_ID=458755 discarded at Node=3
+57965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+57965000 node-5 
+57965000 node-5 
+57965000 node-5 [GTS-RELEASE] Coordinator=5 Previous round allocation released
+57965000 node-5 ################################################
+57965000 node-5 ROUND 7 START
+57965000 node-5 Coordinator=5
+57965000 node-5 ################################################
+58202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+58493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+58533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+58816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+58965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+59202000 node-1 [EXTCFP-BLOCK] Coordinator=1 No allocation
+59493000 node-2 [EXTCFP-BLOCK] Coordinator=2 No allocation
+59533000 node-4 [EXTCFP-BLOCK] Coordinator=4 No allocation
+59816000 node-3 [EXTCFP-BLOCK] Coordinator=3 No allocation
+59965000 node-5 [EXTCFP-BLOCK] Coordinator=5 No allocation
+TEST OK
+Test ended at simulation time: 60000000

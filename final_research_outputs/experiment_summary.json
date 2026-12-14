@@ -1,0 +1,1143 @@
+{
+  "metadata": {
+    "seeds": [
+      123456,
+      234567,
+      345678,
+      456789,
+      567890
+    ],
+    "evaluation_window": {
+      "tx_cutoff_us": 55000000,
+      "rx_cutoff_us": 60000000
+    },
+    "firmware_sha256": {
+      "baseline": "7f0a413ef1bfd85879a89b0f7046959a481800cf82064aca7081ca14afe1eaad",
+      "treatment_orig": "4b1d9d3a89b8e62d154c7a2ddc78e18cb64c141febe8ab83a6da091775905feb",
+      "treatment_patched": "ff797c5d15647e4bd2e878b4997080dc443ce5f95eac23824d15cf4cbce51a86"
+    },
+    "source_sha256": {
+      "pre_patch_backup": "f24d497a119fce4fc7c2fff28b0a8e58d5dbe17e06aaaed88bb0df42cfc0fb97",
+      "active_patched": "f40ffab0a519b4eadc1481ee2d6a83a00cdeb5bb2a56299aae5386d6e2e5cb78"
+    },
+    "control_metrics_explanation": {
+      "coord_ctrl_tx": "Coordinator-only control send attempts from scheduler summary (rounds 1-6 completed)",
+      "net_ctrl_attempts_r6": "Network-wide total control send attempts (nullnet_send) across all 5 nodes for completed rounds 1-6",
+      "net_ctrl_attempts_60s": "Network-wide total control send attempts (nullnet_send) across all 5 nodes over full 60s simulation"
+    }
+  },
+  "summary_metrics": {
+    "baseline": {
+      "residual_conflicts": {
+        "mean": 6.0,
+        "std": 0.0,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "local_conflicts": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "forward_events": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "two_hop_rx": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "alt_assigned": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "admitted_tx": {
+        "mean": 22.0,
+        "std": 0.0,
+        "min": 22,
+        "max": 22,
+        "values": [
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      },
+      "delivered_rx": {
+        "mean": 22.0,
+        "std": 0.0,
+        "min": 22,
+        "max": 22,
+        "values": [
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      },
+      "pdr": {
+        "mean": 100.0,
+        "std": 0.0,
+        "min": 100.0,
+        "max": 100.0,
+        "values": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "alloc_c1": {
+        "mean": 6.0,
+        "std": 0.0,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "alloc_c3": {
+        "mean": 6.0,
+        "std": 0.0,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "deferred_c1": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "deferred_c3": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "jain_fairness": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "coord_ctrl_tx": {
+        "mean": 24.0,
+        "std": 0.0,
+        "min": 24,
+        "max": 24,
+        "values": [
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "net_ctrl_attempts_r6": {
+        "mean": 24.0,
+        "std": 0.0,
+        "min": 24,
+        "max": 24,
+        "values": [
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "net_ctrl_attempts_60s": {
+        "mean": 26.0,
+        "std": 0.0,
+        "min": 26,
+        "max": 26,
+        "values": [
+          26,
+          26,
+          26,
+          26,
+          26
+        ]
+      }
+    },
+    "treatment_orig": {
+      "residual_conflicts": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local_conflicts": {
+        "mean": 4.8,
+        "std": 2.6833,
+        "min": 0,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          0
+        ]
+      },
+      "forward_events": {
+        "mean": 12.6,
+        "std": 7.6681,
+        "min": 7,
+        "max": 21,
+        "values": [
+          21,
+          7,
+          7,
+          21,
+          7
+        ]
+      },
+      "two_hop_rx": {
+        "mean": 8.4,
+        "std": 3.1305,
+        "min": 7,
+        "max": 14,
+        "values": [
+          14,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "alt_assigned": {
+        "mean": 4.8,
+        "std": 2.6833,
+        "min": 0,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          0
+        ]
+      },
+      "admitted_tx": {
+        "mean": 12.4,
+        "std": 2.0736,
+        "min": 11,
+        "max": 16,
+        "values": [
+          12,
+          16,
+          12,
+          11,
+          11
+        ]
+      },
+      "delivered_rx": {
+        "mean": 12.4,
+        "std": 2.0736,
+        "min": 11,
+        "max": 16,
+        "values": [
+          12,
+          16,
+          12,
+          11,
+          11
+        ]
+      },
+      "pdr": {
+        "mean": 100.0,
+        "std": 0.0,
+        "min": 100.0,
+        "max": 100.0,
+        "values": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "alloc_c1": {
+        "mean": 5.0,
+        "std": 1.7321,
+        "min": 2,
+        "max": 6,
+        "values": [
+          2,
+          5,
+          6,
+          6,
+          6
+        ]
+      },
+      "alloc_c3": {
+        "mean": 2.8,
+        "std": 2.9496,
+        "min": 0,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          1,
+          1,
+          0
+        ]
+      },
+      "deferred_c1": {
+        "mean": 1.0,
+        "std": 1.7321,
+        "min": 0,
+        "max": 4,
+        "values": [
+          4,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "deferred_c3": {
+        "mean": 3.2,
+        "std": 2.9496,
+        "min": 0,
+        "max": 6,
+        "values": [
+          0,
+          0,
+          5,
+          5,
+          6
+        ]
+      },
+      "jain_fairness": {
+        "mean": 0.7232,
+        "std": 0.1839,
+        "min": 0.5,
+        "max": 0.9918032786885246,
+        "values": [
+          0.8,
+          0.9918032786885246,
+          0.6621621621621622,
+          0.6621621621621622,
+          0.5
+        ]
+      },
+      "coord_ctrl_tx": {
+        "mean": 41.8,
+        "std": 7.1554,
+        "min": 29,
+        "max": 45,
+        "values": [
+          45,
+          45,
+          45,
+          45,
+          29
+        ]
+      },
+      "net_ctrl_attempts_r6": {
+        "mean": 75.6,
+        "std": 19.718,
+        "min": 42,
+        "max": 90,
+        "values": [
+          90,
+          78,
+          78,
+          90,
+          42
+        ]
+      },
+      "net_ctrl_attempts_60s": {
+        "mean": 79.4,
+        "std": 20.4646,
+        "min": 45,
+        "max": 95,
+        "values": [
+          95,
+          81,
+          81,
+          95,
+          45
+        ]
+      }
+    },
+    "treatment_patched": {
+      "residual_conflicts": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local_conflicts": {
+        "mean": 4.8,
+        "std": 2.6833,
+        "min": 0,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          0
+        ]
+      },
+      "forward_events": {
+        "mean": 12.6,
+        "std": 7.6681,
+        "min": 7,
+        "max": 21,
+        "values": [
+          21,
+          7,
+          7,
+          21,
+          7
+        ]
+      },
+      "two_hop_rx": {
+        "mean": 8.4,
+        "std": 3.1305,
+        "min": 7,
+        "max": 14,
+        "values": [
+          14,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "alt_assigned": {
+        "mean": 10.8,
+        "std": 2.6833,
+        "min": 6,
+        "max": 12,
+        "values": [
+          12,
+          12,
+          12,
+          12,
+          6
+        ]
+      },
+      "admitted_tx": {
+        "mean": 17.2,
+        "std": 2.6833,
+        "min": 16,
+        "max": 22,
+        "values": [
+          16,
+          16,
+          16,
+          16,
+          22
+        ]
+      },
+      "delivered_rx": {
+        "mean": 17.2,
+        "std": 2.6833,
+        "min": 16,
+        "max": 22,
+        "values": [
+          16,
+          16,
+          16,
+          16,
+          22
+        ]
+      },
+      "pdr": {
+        "mean": 100.0,
+        "std": 0.0,
+        "min": 100.0,
+        "max": 100.0,
+        "values": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "alloc_c1": {
+        "mean": 6.0,
+        "std": 0.0,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "alloc_c3": {
+        "mean": 6.0,
+        "std": 0.0,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "deferred_c1": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "deferred_c3": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "jain_fairness": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "coord_ctrl_tx": {
+        "mean": 57.8,
+        "std": 7.1554,
+        "min": 45,
+        "max": 61,
+        "values": [
+          61,
+          61,
+          61,
+          61,
+          45
+        ]
+      },
+      "net_ctrl_attempts_r6": {
+        "mean": 106.6,
+        "std": 18.1052,
+        "min": 78,
+        "max": 126,
+        "values": [
+          113,
+          102,
+          114,
+          126,
+          78
+        ]
+      },
+      "net_ctrl_attempts_60s": {
+        "mean": 110.4,
+        "std": 18.8361,
+        "min": 81,
+        "max": 131,
+        "values": [
+          118,
+          105,
+          117,
+          131,
+          81
+        ]
+      }
+    }
+  },
+  "per_seed_runs": [
+    {
+      "seed": 123456,
+      "variant_code": "baseline",
+      "variant_name": "Baseline (TWO_HOP=0)",
+      "residual_conflicts": 6,
+      "local_conflicts": 0,
+      "forward_events": 0,
+      "two_hop_rx": 0,
+      "alt_assigned": 0,
+      "total_tx": 24,
+      "admitted_tx": 22,
+      "delivered_rx": 22,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 12,
+      "coord_ctrl_tx": 24,
+      "net_itx_60s": 14,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 0,
+      "net_ctrl_attempts_60s": 26,
+      "net_ctrl_attempts_r6": 24
+    },
+    {
+      "seed": 123456,
+      "variant_code": "treatment_orig",
+      "variant_name": "Original Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 21,
+      "two_hop_rx": 14,
+      "alt_assigned": 6,
+      "total_tx": 14,
+      "admitted_tx": 12,
+      "delivered_rx": 12,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 2,
+      "alloc_c3": 6,
+      "deferred_c1": 4,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 4,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 0.8,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 33,
+      "coord_ctrl_tx": 45,
+      "net_itx_60s": 35,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 48,
+      "net_ctrl_attempts_60s": 95,
+      "net_ctrl_attempts_r6": 90
+    },
+    {
+      "seed": 123456,
+      "variant_code": "treatment_patched",
+      "variant_name": "Patched Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 21,
+      "two_hop_rx": 14,
+      "alt_assigned": 12,
+      "total_tx": 18,
+      "admitted_tx": 16,
+      "delivered_rx": 16,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 49,
+      "coord_ctrl_tx": 61,
+      "net_itx_60s": 35,
+      "net_atx_60s": 18,
+      "net_afwd_60s": 65,
+      "net_ctrl_attempts_60s": 118,
+      "net_ctrl_attempts_r6": 113
+    },
+    {
+      "seed": 234567,
+      "variant_code": "baseline",
+      "variant_name": "Baseline (TWO_HOP=0)",
+      "residual_conflicts": 6,
+      "local_conflicts": 0,
+      "forward_events": 0,
+      "two_hop_rx": 0,
+      "alt_assigned": 0,
+      "total_tx": 24,
+      "admitted_tx": 22,
+      "delivered_rx": 22,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 12,
+      "coord_ctrl_tx": 24,
+      "net_itx_60s": 14,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 0,
+      "net_ctrl_attempts_60s": 26,
+      "net_ctrl_attempts_r6": 24
+    },
+    {
+      "seed": 234567,
+      "variant_code": "treatment_orig",
+      "variant_name": "Original Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 7,
+      "two_hop_rx": 7,
+      "alt_assigned": 6,
+      "total_tx": 17,
+      "admitted_tx": 16,
+      "delivered_rx": 16,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 5,
+      "alloc_c3": 6,
+      "deferred_c1": 1,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 1,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 0.9918032786885246,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 33,
+      "coord_ctrl_tx": 45,
+      "net_itx_60s": 21,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 48,
+      "net_ctrl_attempts_60s": 81,
+      "net_ctrl_attempts_r6": 78
+    },
+    {
+      "seed": 234567,
+      "variant_code": "treatment_patched",
+      "variant_name": "Patched Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 7,
+      "two_hop_rx": 7,
+      "alt_assigned": 12,
+      "total_tx": 18,
+      "admitted_tx": 16,
+      "delivered_rx": 16,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 49,
+      "coord_ctrl_tx": 61,
+      "net_itx_60s": 21,
+      "net_atx_60s": 18,
+      "net_afwd_60s": 66,
+      "net_ctrl_attempts_60s": 105,
+      "net_ctrl_attempts_r6": 102
+    },
+    {
+      "seed": 345678,
+      "variant_code": "baseline",
+      "variant_name": "Baseline (TWO_HOP=0)",
+      "residual_conflicts": 6,
+      "local_conflicts": 0,
+      "forward_events": 0,
+      "two_hop_rx": 0,
+      "alt_assigned": 0,
+      "total_tx": 24,
+      "admitted_tx": 22,
+      "delivered_rx": 22,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 12,
+      "coord_ctrl_tx": 24,
+      "net_itx_60s": 14,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 0,
+      "net_ctrl_attempts_60s": 26,
+      "net_ctrl_attempts_r6": 24
+    },
+    {
+      "seed": 345678,
+      "variant_code": "treatment_orig",
+      "variant_name": "Original Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 7,
+      "two_hop_rx": 7,
+      "alt_assigned": 6,
+      "total_tx": 13,
+      "admitted_tx": 12,
+      "delivered_rx": 12,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 1,
+      "deferred_c1": 0,
+      "deferred_c3": 5,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 4,
+      "jain_fairness": 0.6621621621621622,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 33,
+      "coord_ctrl_tx": 45,
+      "net_itx_60s": 21,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 48,
+      "net_ctrl_attempts_60s": 81,
+      "net_ctrl_attempts_r6": 78
+    },
+    {
+      "seed": 345678,
+      "variant_code": "treatment_patched",
+      "variant_name": "Patched Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 7,
+      "two_hop_rx": 7,
+      "alt_assigned": 12,
+      "total_tx": 18,
+      "admitted_tx": 16,
+      "delivered_rx": 16,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 49,
+      "coord_ctrl_tx": 61,
+      "net_itx_60s": 21,
+      "net_atx_60s": 18,
+      "net_afwd_60s": 78,
+      "net_ctrl_attempts_60s": 117,
+      "net_ctrl_attempts_r6": 114
+    },
+    {
+      "seed": 456789,
+      "variant_code": "baseline",
+      "variant_name": "Baseline (TWO_HOP=0)",
+      "residual_conflicts": 6,
+      "local_conflicts": 0,
+      "forward_events": 0,
+      "two_hop_rx": 0,
+      "alt_assigned": 0,
+      "total_tx": 24,
+      "admitted_tx": 22,
+      "delivered_rx": 22,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 12,
+      "coord_ctrl_tx": 24,
+      "net_itx_60s": 14,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 0,
+      "net_ctrl_attempts_60s": 26,
+      "net_ctrl_attempts_r6": 24
+    },
+    {
+      "seed": 456789,
+      "variant_code": "treatment_orig",
+      "variant_name": "Original Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 21,
+      "two_hop_rx": 7,
+      "alt_assigned": 6,
+      "total_tx": 13,
+      "admitted_tx": 11,
+      "delivered_rx": 11,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 1,
+      "deferred_c1": 0,
+      "deferred_c3": 5,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 5,
+      "jain_fairness": 0.6621621621621622,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 33,
+      "coord_ctrl_tx": 45,
+      "net_itx_60s": 35,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 48,
+      "net_ctrl_attempts_60s": 95,
+      "net_ctrl_attempts_r6": 90
+    },
+    {
+      "seed": 456789,
+      "variant_code": "treatment_patched",
+      "variant_name": "Patched Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 6,
+      "forward_events": 21,
+      "two_hop_rx": 7,
+      "alt_assigned": 12,
+      "total_tx": 18,
+      "admitted_tx": 16,
+      "delivered_rx": 16,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 49,
+      "coord_ctrl_tx": 61,
+      "net_itx_60s": 35,
+      "net_atx_60s": 18,
+      "net_afwd_60s": 78,
+      "net_ctrl_attempts_60s": 131,
+      "net_ctrl_attempts_r6": 126
+    },
+    {
+      "seed": 567890,
+      "variant_code": "baseline",
+      "variant_name": "Baseline (TWO_HOP=0)",
+      "residual_conflicts": 6,
+      "local_conflicts": 0,
+      "forward_events": 0,
+      "two_hop_rx": 0,
+      "alt_assigned": 0,
+      "total_tx": 24,
+      "admitted_tx": 22,
+      "delivered_rx": 22,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 12,
+      "coord_ctrl_tx": 24,
+      "net_itx_60s": 14,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 0,
+      "net_ctrl_attempts_60s": 26,
+      "net_ctrl_attempts_r6": 24
+    },
+    {
+      "seed": 567890,
+      "variant_code": "treatment_orig",
+      "variant_name": "Original Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 0,
+      "forward_events": 7,
+      "two_hop_rx": 7,
+      "alt_assigned": 0,
+      "total_tx": 12,
+      "admitted_tx": 11,
+      "delivered_rx": 11,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 0,
+      "deferred_c1": 0,
+      "deferred_c3": 6,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 6,
+      "jain_fairness": 0.5,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 17,
+      "coord_ctrl_tx": 29,
+      "net_itx_60s": 21,
+      "net_atx_60s": 6,
+      "net_afwd_60s": 18,
+      "net_ctrl_attempts_60s": 45,
+      "net_ctrl_attempts_r6": 42
+    },
+    {
+      "seed": 567890,
+      "variant_code": "treatment_patched",
+      "variant_name": "Patched Treatment (TWO_HOP=1)",
+      "residual_conflicts": 0,
+      "local_conflicts": 0,
+      "forward_events": 7,
+      "two_hop_rx": 7,
+      "alt_assigned": 6,
+      "total_tx": 24,
+      "admitted_tx": 22,
+      "delivered_rx": 22,
+      "pdr": 100.0,
+      "gaps": 0,
+      "dups": 0,
+      "stale": 0,
+      "alloc_c1": 6,
+      "alloc_c3": 6,
+      "deferred_c1": 0,
+      "deferred_c3": 0,
+      "peak_waiting_c1": 0,
+      "peak_waiting_c3": 0,
+      "jain_fairness": 1.0,
+      "coord_intent_tx": 12,
+      "coord_alloc_tx": 33,
+      "coord_ctrl_tx": 45,
+      "net_itx_60s": 21,
+      "net_atx_60s": 12,
+      "net_afwd_60s": 48,
+      "net_ctrl_attempts_60s": 81,
+      "net_ctrl_attempts_r6": 78
+    }
+  ]
+}

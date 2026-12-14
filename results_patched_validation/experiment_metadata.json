@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 123456,
+    "variant": "baseline",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/baseline_seed_123456.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/baseline_seed_123456.log",
+    "log_size_bytes": 85051,
+    "total_lines": 1607,
+    "exit_code": 0,
+    "wall_duration_sec": 4.909295320510864,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "7f0a413ef1bfd85879a89b0f7046959a481800cf82064aca7081ca14afe1eaad"
+  },
+  {
+    "seed": 123456,
+    "variant": "treatment_patched",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/treatment_patched_seed_123456.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/treatment_patched_seed_123456.log",
+    "log_size_bytes": 109454,
+    "total_lines": 1976,
+    "exit_code": 0,
+    "wall_duration_sec": 3.034022808074951,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "ff797c5d15647e4bd2e878b4997080dc443ce5f95eac23824d15cf4cbce51a86"
+  },
+  {
+    "seed": 234567,
+    "variant": "baseline",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/baseline_seed_234567.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/baseline_seed_234567.log",
+    "log_size_bytes": 83851,
+    "total_lines": 1586,
+    "exit_code": 0,
+    "wall_duration_sec": 2.9855763912200928,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "7f0a413ef1bfd85879a89b0f7046959a481800cf82064aca7081ca14afe1eaad"
+  },
+  {
+    "seed": 234567,
+    "variant": "treatment_patched",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/treatment_patched_seed_234567.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/treatment_patched_seed_234567.log",
+    "log_size_bytes": 100464,
+    "total_lines": 1824,
+    "exit_code": 0,
+    "wall_duration_sec": 3.4663052558898926,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "ff797c5d15647e4bd2e878b4997080dc443ce5f95eac23824d15cf4cbce51a86"
+  },
+  {
+    "seed": 345678,
+    "variant": "baseline",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/baseline_seed_345678.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/baseline_seed_345678.log",
+    "log_size_bytes": 83854,
+    "total_lines": 1586,
+    "exit_code": 0,
+    "wall_duration_sec": 3.288755178451538,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "7f0a413ef1bfd85879a89b0f7046959a481800cf82064aca7081ca14afe1eaad"
+  },
+  {
+    "seed": 345678,
+    "variant": "treatment_patched",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/treatment_patched_seed_345678.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/treatment_patched_seed_345678.log",
+    "log_size_bytes": 101864,
+    "total_lines": 1842,
+    "exit_code": 0,
+    "wall_duration_sec": 3.034564971923828,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "ff797c5d15647e4bd2e878b4997080dc443ce5f95eac23824d15cf4cbce51a86"
+  },
+  {
+    "seed": 456789,
+    "variant": "baseline",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/baseline_seed_456789.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/baseline_seed_456789.log",
+    "log_size_bytes": 85054,
+    "total_lines": 1607,
+    "exit_code": 0,
+    "wall_duration_sec": 2.6645357608795166,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "7f0a413ef1bfd85879a89b0f7046959a481800cf82064aca7081ca14afe1eaad"
+  },
+  {
+    "seed": 456789,
+    "variant": "treatment_patched",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/treatment_patched_seed_456789.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/treatment_patched_seed_456789.log",
+    "log_size_bytes": 109281,
+    "total_lines": 1969,
+    "exit_code": 0,
+    "wall_duration_sec": 4.41278076171875,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "ff797c5d15647e4bd2e878b4997080dc443ce5f95eac23824d15cf4cbce51a86"
+  },
+  {
+    "seed": 567890,
+    "variant": "baseline",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/baseline_seed_567890.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/baseline_seed_567890.log",
+    "log_size_bytes": 83825,
+    "total_lines": 1586,
+    "exit_code": 0,
+    "wall_duration_sec": 4.722456216812134,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "7f0a413ef1bfd85879a89b0f7046959a481800cf82064aca7081ca14afe1eaad"
+  },
+  {
+    "seed": 567890,
+    "variant": "treatment_patched",
+    "config_file": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/configs_patched/treatment_patched_seed_567890.csc",
+    "log_path": "/home/bhanuteja/contiki-ng/examples/adaptive-scheduler/results_patched_validation/treatment_patched_seed_567890.log",
+    "log_size_bytes": 96259,
+    "total_lines": 1765,
+    "exit_code": 0,
+    "wall_duration_sec": 3.924870491027832,
+    "final_simulated_time_us": 60000000,
+    "firmware_sha256": "ff797c5d15647e4bd2e878b4997080dc443ce5f95eac23824d15cf4cbce51a86"
+  }
+]

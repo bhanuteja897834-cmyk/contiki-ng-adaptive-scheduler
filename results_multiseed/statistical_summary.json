@@ -1,0 +1,74 @@
+{
+  "residual_conflicts": {
+    "base_mean": 6.0,
+    "base_std": 0.0,
+    "treat_mean": 0.0,
+    "treat_std": 0.0
+  },
+  "forward_events": {
+    "base_mean": 0.0,
+    "base_std": 0.0,
+    "treat_mean": 12.6,
+    "treat_std": 7.6681158050723255
+  },
+  "two_hop_rx": {
+    "base_mean": 0.0,
+    "base_std": 0.0,
+    "treat_mean": 8.4,
+    "treat_std": 3.1304951684997055
+  },
+  "alt_assigned": {
+    "base_mean": 0.0,
+    "base_std": 0.0,
+    "treat_mean": 4.8,
+    "treat_std": 2.6832815729997477
+  },
+  "admitted_tx": {
+    "base_mean": 22.0,
+    "base_std": 0.0,
+    "treat_mean": 12.4,
+    "treat_std": 2.073644135332772
+  },
+  "delivered_rx": {
+    "base_mean": 22.0,
+    "base_std": 0.0,
+    "treat_mean": 12.4,
+    "treat_std": 2.073644135332772
+  },
+  "pdr": {
+    "base_mean": 100.0,
+    "base_std": 0.0,
+    "treat_mean": 100.0,
+    "treat_std": 0.0
+  },
+  "alloc_c1": {
+    "base_mean": 6.0,
+    "base_std": 0.0,
+    "treat_mean": 5.0,
+    "treat_std": 1.7320508075688772
+  },
+  "alloc_c3": {
+    "base_mean": 6.0,
+    "base_std": 0.0,
+    "treat_mean": 2.8,
+    "treat_std": 2.9495762407505253
+  },
+  "deferred_c1": {
+    "base_mean": 0.0,
+    "base_std": 0.0,
+    "treat_mean": 1.0,
+    "treat_std": 1.7320508075688772
+  },
+  "jain_fairness": {
+    "base_mean": 1.0,
+    "base_std": 0.0,
+    "treat_mean": 0.7232255206025698,
+    "treat_std": 0.18392623070239045
+  },
+  "control_tx_total": {
+    "base_mean": 24.0,
+    "base_std": 0.0,
+    "treat_mean": 41.8,
+    "treat_std": 7.155417527999327
+  }
+}

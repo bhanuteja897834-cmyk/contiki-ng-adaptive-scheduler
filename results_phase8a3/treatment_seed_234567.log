@@ -1,0 +1,1500 @@
+Random seed: 234567
+202000 node-1 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+202000 node-1 [INFO: Main      ] - Routing: nullrouting
+202000 node-1 [INFO: Main      ] - Net: nullnet
+202000 node-1 [INFO: Main      ] - MAC: DSME
+202000 node-1 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+202000 node-1 [INFO: Main      ] - 802.15.4 Default channel: 26
+202000 node-1 [INFO: Main      ] Node ID: 0
+202000 node-1 [INFO: Main      ] Link-layer address: 0100.0000.0000.0000
+202000 node-1 [NV-EPOCH] Initialized virgin persistent storage: BootGeneration=1
+202000 node-1 [IDENTITY-REGISTER] Coord_ID=1 bound to LLADDR=0100.0000
+202000 node-1 
+202000 node-1 
+202000 node-1 ================================================
+202000 node-1  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+202000 node-1  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+202000 node-1  CONTIKI-NG / COOJA
+202000 node-1 ================================================
+202000 node-1 Cooja node_id : 0
+202000 node-1 Coordinator ID: 1
+202000 node-1 CAP set S     : 1..3
+202000 node-1 HopLimit      : 2
+202000 node-1 Tprop_max     : 2 sec
+202000 node-1 Tguard        : 1 sec
+202000 node-1 Tquiet        : 3 sec
+202000 node-1 Tmax          : 5 sec
+202000 node-1 Weights       : wU=5 wI=3 wW=2
+202000 node-1 ================================================
+493000 node-2 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+493000 node-2 [INFO: Main      ] - Routing: nullrouting
+493000 node-2 [INFO: Main      ] - Net: nullnet
+493000 node-2 [INFO: Main      ] - MAC: DSME
+493000 node-2 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+493000 node-2 [INFO: Main      ] - 802.15.4 Default channel: 26
+493000 node-2 [INFO: Main      ] Node ID: 0
+493000 node-2 [INFO: Main      ] Link-layer address: 0200.0000.0000.0000
+493000 node-2 [NV-EPOCH] Initialized virgin persistent storage: BootGeneration=1
+493000 node-2 [IDENTITY-REGISTER] Coord_ID=2 bound to LLADDR=0200.0000
+493000 node-2 
+493000 node-2 
+493000 node-2 ================================================
+493000 node-2  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+493000 node-2  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+493000 node-2  CONTIKI-NG / COOJA
+493000 node-2 ================================================
+493000 node-2 Cooja node_id : 0
+493000 node-2 Coordinator ID: 2
+493000 node-2 CAP set S     : 1..3
+493000 node-2 HopLimit      : 2
+493000 node-2 Tprop_max     : 2 sec
+493000 node-2 Tguard        : 1 sec
+493000 node-2 Tquiet        : 3 sec
+493000 node-2 Tmax          : 5 sec
+493000 node-2 Weights       : wU=5 wI=3 wW=2
+493000 node-2 ================================================
+533000 node-4 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+533000 node-4 [INFO: Main      ] - Routing: nullrouting
+533000 node-4 [INFO: Main      ] - Net: nullnet
+533000 node-4 [INFO: Main      ] - MAC: DSME
+533000 node-4 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+533000 node-4 [INFO: Main      ] - 802.15.4 Default channel: 26
+533000 node-4 [INFO: Main      ] Node ID: 0
+533000 node-4 [INFO: Main      ] Link-layer address: 0400.0000.0000.0000
+533000 node-4 [NV-EPOCH] Initialized virgin persistent storage: BootGeneration=1
+533000 node-4 [IDENTITY-REGISTER] Coord_ID=4 bound to LLADDR=0400.0000
+533000 node-4 
+533000 node-4 
+533000 node-4 ================================================
+533000 node-4  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+533000 node-4  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+533000 node-4  CONTIKI-NG / COOJA
+533000 node-4 ================================================
+533000 node-4 Cooja node_id : 0
+533000 node-4 Coordinator ID: 4
+533000 node-4 CAP set S     : 1..3
+533000 node-4 HopLimit      : 2
+533000 node-4 Tprop_max     : 2 sec
+533000 node-4 Tguard        : 1 sec
+533000 node-4 Tquiet        : 3 sec
+533000 node-4 Tmax          : 5 sec
+533000 node-4 Weights       : wU=5 wI=3 wW=2
+533000 node-4 ================================================
+816000 node-3 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+816000 node-3 [INFO: Main      ] - Routing: nullrouting
+816000 node-3 [INFO: Main      ] - Net: nullnet
+816000 node-3 [INFO: Main      ] - MAC: DSME
+816000 node-3 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+816000 node-3 [INFO: Main      ] - 802.15.4 Default channel: 26
+816000 node-3 [INFO: Main      ] Node ID: 0
+816000 node-3 [INFO: Main      ] Link-layer address: 0300.0000.0000.0000
+816000 node-3 [NV-EPOCH] Initialized virgin persistent storage: BootGeneration=1
+816000 node-3 [IDENTITY-REGISTER] Coord_ID=3 bound to LLADDR=0300.0000
+816000 node-3 
+816000 node-3 
+816000 node-3 ================================================
+816000 node-3  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+816000 node-3  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+816000 node-3  CONTIKI-NG / COOJA
+816000 node-3 ================================================
+816000 node-3 Cooja node_id : 0
+816000 node-3 Coordinator ID: 3
+816000 node-3 CAP set S     : 1..3
+816000 node-3 HopLimit      : 2
+816000 node-3 Tprop_max     : 2 sec
+816000 node-3 Tguard        : 1 sec
+816000 node-3 Tquiet        : 3 sec
+816000 node-3 Tmax          : 5 sec
+816000 node-3 Weights       : wU=5 wI=3 wW=2
+816000 node-3 ================================================
+965000 node-5 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-23-g813b19f9e
+965000 node-5 [INFO: Main      ] - Routing: nullrouting
+965000 node-5 [INFO: Main      ] - Net: nullnet
+965000 node-5 [INFO: Main      ] - MAC: DSME
+965000 node-5 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+965000 node-5 [INFO: Main      ] - 802.15.4 Default channel: 26
+965000 node-5 [INFO: Main      ] Node ID: 0
+965000 node-5 [INFO: Main      ] Link-layer address: 0500.0000.0000.0000
+965000 node-5 [NV-EPOCH] Initialized virgin persistent storage: BootGeneration=1
+965000 node-5 [IDENTITY-REGISTER] Coord_ID=5 bound to LLADDR=0500.0000
+965000 node-5 
+965000 node-5 
+965000 node-5 ================================================
+965000 node-5  ADAPTIVE DOUBLE-BUFFERED PRIORITY SCHEDULER
+965000 node-5  TWO-HOP CONFLICT-FREE CAP-to-extCFP
+965000 node-5  CONTIKI-NG / COOJA
+965000 node-5 ================================================
+965000 node-5 Cooja node_id : 0
+965000 node-5 Coordinator ID: 5
+965000 node-5 CAP set S     : 1..3
+965000 node-5 HopLimit      : 2
+965000 node-5 Tprop_max     : 2 sec
+965000 node-5 Tguard        : 1 sec
+965000 node-5 Tquiet        : 3 sec
+965000 node-5 Tmax          : 5 sec
+965000 node-5 Weights       : wU=5 wI=3 wW=2
+965000 node-5 ================================================
+3202000 node-1 
+3202000 node-1 
+3202000 node-1 ################################################
+3202000 node-1 ROUND 1 START
+3202000 node-1 Coordinator=1
+3202000 node-1 ################################################
+3202000 node-1 
+3202000 node-1 [REQUEST] Coordinator=1
+3202000 node-1 [REQUEST] Candidate CAP=1
+3202000 node-1 [REQUEST] U=4 I=6 W=0
+3202000 node-1 [REQUEST] Priority=38
+3202000 node-1 [REQUEST] Intent_ID=1048833
+3202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=1048833 Round=1 CAP=1 P=38 Hop=0
+3202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+3202000 node-1 [QUIET-RESET] Node=1
+3202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=1048833 Round=1 CAP=1 P=38 Hop=0/2
+3206016 node-2 [IDENTITY-REGISTER] Coord_ID=1 bound to LLADDR=0100.0000
+3206016 node-2 
+3206016 node-2 [INTENT-RX] Node=2 Origin=1 Intent=1048833 Round=1 CAP=1 P=38 Hop=0/2
+3206016 node-2 [DROP] Future Round_ID received=1 current=0
+3493000 node-2 
+3493000 node-2 
+3493000 node-2 ################################################
+3493000 node-2 ROUND 1 START
+3493000 node-2 Coordinator=2
+3493000 node-2 ################################################
+3533000 node-4 
+3533000 node-4 
+3533000 node-4 ################################################
+3533000 node-4 ROUND 1 START
+3533000 node-4 Coordinator=4
+3533000 node-4 ################################################
+3816000 node-3 
+3816000 node-3 
+3816000 node-3 ################################################
+3816000 node-3 ROUND 1 START
+3816000 node-3 Coordinator=3
+3816000 node-3 ################################################
+3816000 node-3 
+3816000 node-3 [REQUEST] Coordinator=3
+3816000 node-3 [REQUEST] Candidate CAP=1
+3816000 node-3 [REQUEST] U=10 I=6 W=0
+3816000 node-3 [REQUEST] Priority=68
+3816000 node-3 [REQUEST] Intent_ID=1049345
+3816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=0
+3816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+3816000 node-3 [QUIET-RESET] Node=3
+3816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=0/2
+3836016 node-2 [IDENTITY-REGISTER] Coord_ID=3 bound to LLADDR=0300.0000
+3836016 node-2 
+3836016 node-2 [INTENT-RX] Node=2 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=0/2
+3836016 node-2 [ACTIVE] Node=2 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=0
+3836016 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+3836016 node-2 [QUIET-RESET] Node=2
+3836016 node-2 [FORWARD] Node=2 Intent=1049345 Hop=1/2
+3836016 node-2 [INTENT-TX] Node=2 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=1/2
+3836016 node-5 [IDENTITY-REGISTER] Coord_ID=3 bound to LLADDR=0300.0000
+3836016 node-5 
+3836016 node-5 [INTENT-RX] Node=5 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=0/2
+3836016 node-5 [DROP] Future Round_ID received=1 current=0
+3877016 node-1 [IDENTITY-REGISTER] Coord_ID=2 bound to LLADDR=0200.0000
+3877016 node-1 
+3877016 node-1 [INTENT-RX] Node=1 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=1/2
+3877016 node-1 [ACTIVE] Node=1 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=1
+3877016 node-1 [QUIET-RESET] Node=1
+3877016 node-1 [TWO-HOP-RX] Node=1 received Intent=1049345 from Origin=3 at distance 2
+3877016 node-3 [IDENTITY-REGISTER] Coord_ID=2 bound to LLADDR=0200.0000
+3877016 node-3 
+3877016 node-3 [INTENT-RX] Node=3 Origin=3 Intent=1049345 Round=1 CAP=1 P=68 Hop=1/2
+3877016 node-3 [DUPLICATE] Intent_ID=1049345 discarded at Node=3
+3965000 node-5 
+3965000 node-5 
+3965000 node-5 ################################################
+3965000 node-5 ROUND 1 START
+3965000 node-5 Coordinator=5
+3965000 node-5 ################################################
+6816000 node-3 
+6816000 node-3 [COLLECTION-END] Tquiet expired
+6816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+6816000 node-3 
+6816000 node-3 ================================================
+6816000 node-3 PROCESSING FROZEN BUFFER
+6816000 node-3 Coordinator=3 Round=1
+6816000 node-3 INTENT count=1
+6816000 node-3 ================================================
+6816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+6816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=68 Timestamp=3001
+6816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=1 (PropID=1, P=68)
+6816000 node-3 [LOSER] Coordinator=3 CAP=1 P=68
+6816000 node-3 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+6816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=2 (PropID=2, P=68)
+6816000 node-3 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+6816000 node-3 
+6816000 node-3 ================================================
+6816000 node-3 FINAL ALLOCATION
+6816000 node-3 Coordinator=3 Round=1
+6816000 node-3 ================================================
+6816000 node-3 [WAITING] Coordinator=3 deferred -> waiting=1
+6816000 node-3 
+6816000 node-3 ################################################
+6816000 node-3 SCHEDULER STATISTICS
+6816000 node-3 Node=0 Coordinator=3 Round=1
+6816000 node-3 ################################################
+6816000 node-3 Intent transmissions : 1
+6816000 node-3 Intent receptions    : 1
+6816000 node-3 Intent forwarding    : 0
+6816000 node-3 Two-hop delivery     : 0
+6816000 node-3 Duplicate intents    : 1
+6816000 node-3 Intent drops         : 0
+6816000 node-3 CAP conflicts        : 0
+6816000 node-3 Final allocations    : 0
+6816000 node-3 Deferred intents     : 0
+6816000 node-3 Allocation TX        : 0
+6816000 node-3 Allocation RX        : 0
+6816000 node-3 Waiting-time priority: 1
+6816000 node-3 [METRIC] ConversionAttempts=1 DetectedConflicts=0 DetectedConflictRate=0%
+6816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+6816000 node-3 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+6816000 node-3 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+6816000 node-3 [METRIC-EXT] DuplicateControlMsgs=0 RejectedStaleMsgs=0 SuccessfulConversions=0
+6816000 node-3 [METRIC] DataGenerated=0 DataReceived=0 DataDropped=0 DropRate=0%
+6816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+6816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+6816000 node-3 [METRIC] TwoHopAttempts=1 TwoHopReceived=0 TwoHopRate=0%
+6816000 node-3 [METRIC] IntentOverhead=100%
+6816000 node-3 ################################################
+6851888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=1 (P=68, Ts=3001)
+6851888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=1 to Coord=3
+6851888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=1 (P=68, Ts=3001)
+6851888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=1 to Coord=3
+6866888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=2 (P=68, Ts=3001)
+6866888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=2 to Coord=3
+6866888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=2 (P=68, Ts=3001)
+6866888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=2 to Coord=3
+6877632 node-3 [IDENTITY-REGISTER] Coord_ID=5 bound to LLADDR=0500.0000
+6877632 node-4 [IDENTITY-REGISTER] Coord_ID=5 bound to LLADDR=0500.0000
+6896632 node-3 [AGREE-ACK-RX] Coord=3 received grant for CAP=2 from Relay=5
+6896632 node-3 [AGREE-COMMIT-TX] Coord=3 commits CAP=2 (extCFP=2)
+6906632 node-2 [AGREE-COMMIT-RX] Relay=2 locks CAP=2 for Coord=3
+6906632 node-2 [AGREE-CONFIRM-TX] Relay=2 confirms slot=2 for Coord=3
+6906632 node-5 [AGREE-COMMIT-RX] Relay=5 locks CAP=2 for Coord=3
+6906632 node-5 [AGREE-CONFIRM-TX] Relay=5 confirms slot=2 for Coord=3
+6929632 node-3 [AGREE-CONFIRM-RX] Coord=3 confirmed slot=2 by Relay=5
+6929632 node-3 [STEP-21.5-CONFIRM] Two-hop agreement reached on CAP=2 for Coord 3
+6929632 node-3 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+6929632 node-3 [FINAL] Coordinator=3 CAP=2 Round=1 Epoch=1 MSF=0 extCFP=2 Length=1
+6929632 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+7023376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=1 extCFP Slot=2 Length=1
+7023376 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=1 extCFP Slot=2 Length=1
+7816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=1 CAP=2 Round=1
+7828528 node-2 [DATA-RX] Src=3 Dst=2 Seq=1 Round=1
+8202000 node-1 
+8202000 node-1 [COLLECTION-END] Tmax reached
+8202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+8202000 node-1 
+8202000 node-1 ================================================
+8202000 node-1 PROCESSING FROZEN BUFFER
+8202000 node-1 Coordinator=1 Round=1
+8202000 node-1 INTENT count=2
+8202000 node-1 ================================================
+8202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+8202000 node-1 [CONFLICT] CAP=1 Requests=2
+8202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=68 Timestamp=3001
+8202000 node-1 [STEP-21.5-CONFIRM] Two-hop collision on CAP=1: Coord 3 wins tie-break
+8202000 node-1 [LOSER] Coordinator=1 CAP=1 P=38
+8202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+8202000 node-1 [AGREE-PROPOSE-TX] Coord=1 proposes CAP=2 (PropID=1, P=38)
+8202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+8202000 node-1 
+8202000 node-1 ================================================
+8202000 node-1 FINAL ALLOCATION
+8202000 node-1 Coordinator=1 Round=1
+8202000 node-1 ================================================
+8202000 node-1 [FINAL] Coordinator=3 CAP=1 Round=1 Epoch=1 MSF=0 extCFP=1 Length=1
+8202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=1
+8202000 node-1 [WAITING] Coordinator=1 deferred -> waiting=1
+8202000 node-1 
+8202000 node-1 ################################################
+8202000 node-1 SCHEDULER STATISTICS
+8202000 node-1 Node=0 Coordinator=1 Round=1
+8202000 node-1 ################################################
+8202000 node-1 Intent transmissions : 1
+8202000 node-1 Intent receptions    : 1
+8202000 node-1 Intent forwarding    : 0
+8202000 node-1 Two-hop delivery     : 1
+8202000 node-1 Duplicate intents    : 0
+8202000 node-1 Intent drops         : 0
+8202000 node-1 CAP conflicts        : 1
+8202000 node-1 Final allocations    : 1
+8202000 node-1 Deferred intents     : 0
+8202000 node-1 Allocation TX        : 1
+8202000 node-1 Allocation RX        : 0
+8202000 node-1 Waiting-time priority: 1
+8202000 node-1 [METRIC] ConversionAttempts=2 DetectedConflicts=1 DetectedConflictRate=50%
+8202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+8202000 node-1 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+8202000 node-1 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+8202000 node-1 [METRIC-EXT] DuplicateControlMsgs=0 RejectedStaleMsgs=0 SuccessfulConversions=0
+8202000 node-1 [METRIC] DataGenerated=0 DataReceived=0 DataDropped=0 DropRate=0%
+8202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+8202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+8202000 node-1 [METRIC] TwoHopAttempts=1 TwoHopReceived=1 TwoHopRate=100%
+8202000 node-1 [METRIC] IntentOverhead=50%
+8202000 node-1 ################################################
+8241888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=1 for CAP=2 (P=38, Ts=3001)
+8241888 node-2 [AGREE-ABORT-TX] Relay=2 rejects CAP=2 for Coord=1 (Collision with Coord=3)
+8283376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=1 extCFP Slot=1 Length=1
+8345632 node-1 [AGREE-ABORT-RX] Coord=1 aborted on CAP=2 by Relay=2
+8345632 node-1 [AGREE-REVOKE-ACK-TX] Coord=1 acknowledges revocation of CAP=2 to Relay=2
+8345632 node-1 [ALTERNATIVE] Coordinator=1 CAP 2 -> CAP 3
+8365632 node-2 [AGREE-REVOKE-ACK-RX] Relay=2 received revocation ACK for CAP=2 from Coord=1
+8816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=2 CAP=2 Round=1
+8837528 node-2 [DATA-RX] Src=3 Dst=2 Seq=2 Round=1
+9816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=3 CAP=2 Round=1
+9855528 node-2 [DATA-RX] Src=3 Dst=2 Seq=3 Round=1
+10816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=4 CAP=2 Round=1
+10825528 node-2 [DATA-RX] Src=3 Dst=2 Seq=4 Round=1
+11816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=5 CAP=2 Round=1
+11847528 node-2 [DATA-RX] Src=3 Dst=2 Seq=5 Round=1
+12202000 node-1 
+12202000 node-1 
+12202000 node-1 ################################################
+12202000 node-1 ROUND 2 START
+12202000 node-1 Coordinator=1
+12202000 node-1 ################################################
+12202000 node-1 
+12202000 node-1 [REQUEST] Coordinator=1
+12202000 node-1 [REQUEST] Candidate CAP=1
+12202000 node-1 [REQUEST] U=4 I=6 W=1
+12202000 node-1 [REQUEST] Priority=40
+12202000 node-1 [REQUEST] Intent_ID=2097410
+12202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=2097410 Round=2 CAP=1 P=40 Hop=0
+12202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+12202000 node-1 [QUIET-RESET] Node=1
+12202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=2097410 Round=2 CAP=1 P=40 Hop=0/2
+12222016 node-2 
+12222016 node-2 [INTENT-RX] Node=2 Origin=1 Intent=2097410 Round=2 CAP=1 P=40 Hop=0/2
+12222016 node-2 [DROP] Future Round_ID received=2 current=1
+12493000 node-2 
+12493000 node-2 
+12493000 node-2 ################################################
+12493000 node-2 ROUND 2 START
+12493000 node-2 Coordinator=2
+12493000 node-2 ################################################
+12533000 node-4 
+12533000 node-4 
+12533000 node-4 ################################################
+12533000 node-4 ROUND 2 START
+12533000 node-4 Coordinator=4
+12533000 node-4 ################################################
+12816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=6 CAP=2 Round=1
+12816000 node-3 
+12816000 node-3 
+12816000 node-3 ################################################
+12816000 node-3 ROUND 2 START
+12816000 node-3 Coordinator=3
+12816000 node-3 ################################################
+12816000 node-3 
+12816000 node-3 [REQUEST] Coordinator=3
+12816000 node-3 [REQUEST] Candidate CAP=1
+12816000 node-3 [REQUEST] U=10 I=6 W=1
+12816000 node-3 [REQUEST] Priority=70
+12816000 node-3 [REQUEST] Intent_ID=2097922
+12816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=0
+12816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+12816000 node-3 [QUIET-RESET] Node=3
+12816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=0/2
+12832528 node-2 [DATA-RX] Src=3 Dst=2 Seq=6 Round=1
+12849016 node-2 
+12849016 node-2 [INTENT-RX] Node=2 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=0/2
+12849016 node-2 [ACTIVE] Node=2 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=0
+12849016 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+12849016 node-2 [QUIET-RESET] Node=2
+12849016 node-2 [FORWARD] Node=2 Intent=2097922 Hop=1/2
+12849016 node-2 [INTENT-TX] Node=2 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=1/2
+12849016 node-5 
+12849016 node-5 [INTENT-RX] Node=5 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=0/2
+12849016 node-5 [DROP] Future Round_ID received=2 current=1
+12857016 node-1 
+12857016 node-1 [INTENT-RX] Node=1 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=1/2
+12857016 node-1 [ACTIVE] Node=1 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=1
+12857016 node-1 [QUIET-RESET] Node=1
+12857016 node-1 [TWO-HOP-RX] Node=1 received Intent=2097922 from Origin=3 at distance 2
+12857016 node-3 
+12857016 node-3 [INTENT-RX] Node=3 Origin=3 Intent=2097922 Round=2 CAP=1 P=70 Hop=1/2
+12857016 node-3 [DUPLICATE] Intent_ID=2097922 discarded at Node=3
+12965000 node-5 
+12965000 node-5 
+12965000 node-5 ################################################
+12965000 node-5 ROUND 2 START
+12965000 node-5 Coordinator=5
+12965000 node-5 ################################################
+15816000 node-3 
+15816000 node-3 [COLLECTION-END] Tquiet expired
+15816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+15816000 node-3 
+15816000 node-3 ================================================
+15816000 node-3 PROCESSING FROZEN BUFFER
+15816000 node-3 Coordinator=3 Round=2
+15816000 node-3 INTENT count=1
+15816000 node-3 ================================================
+15816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+15816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=70 Timestamp=12001
+15816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=1 (PropID=3, P=70)
+15816000 node-3 [LOSER] Coordinator=3 CAP=1 P=70
+15816000 node-3 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+15816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=2 (PropID=4, P=70)
+15816000 node-3 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+15816000 node-3 
+15816000 node-3 ================================================
+15816000 node-3 FINAL ALLOCATION
+15816000 node-3 Coordinator=3 Round=2
+15816000 node-3 ================================================
+15816000 node-3 [WAITING] Coordinator=3 deferred -> waiting=2
+15816000 node-3 
+15816000 node-3 ################################################
+15816000 node-3 SCHEDULER STATISTICS
+15816000 node-3 Node=0 Coordinator=3 Round=2
+15816000 node-3 ################################################
+15816000 node-3 Intent transmissions : 2
+15816000 node-3 Intent receptions    : 2
+15816000 node-3 Intent forwarding    : 0
+15816000 node-3 Two-hop delivery     : 0
+15816000 node-3 Duplicate intents    : 2
+15816000 node-3 Intent drops         : 0
+15816000 node-3 CAP conflicts        : 0
+15816000 node-3 Final allocations    : 1
+15816000 node-3 Deferred intents     : 0
+15816000 node-3 Allocation TX        : 0
+15816000 node-3 Allocation RX        : 0
+15816000 node-3 Waiting-time priority: 2
+15816000 node-3 [METRIC] ConversionAttempts=2 DetectedConflicts=0 DetectedConflictRate=0%
+15816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+15816000 node-3 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+15816000 node-3 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+15816000 node-3 [METRIC-EXT] DuplicateControlMsgs=1 RejectedStaleMsgs=0 SuccessfulConversions=1
+15816000 node-3 [METRIC] DataGenerated=6 DataReceived=0 DataDropped=6 DropRate=100%
+15816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+15816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+15816000 node-3 [METRIC] TwoHopAttempts=2 TwoHopReceived=0 TwoHopRate=0%
+15816000 node-3 [METRIC] IntentOverhead=25%
+15816000 node-3 ################################################
+15835888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=1 (P=70, Ts=12001)
+15835888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=1 to Coord=3
+15835888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=1 (P=70, Ts=12001)
+15835888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=1 to Coord=3
+15853888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=2 (P=70, Ts=12001)
+15853888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=2 to Coord=3
+15853888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=2 (P=70, Ts=12001)
+15853888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=2 to Coord=3
+15884632 node-3 [AGREE-ACK-RX] Coord=3 received grant for CAP=2 from Relay=5
+15884632 node-3 [AGREE-COMMIT-TX] Coord=3 commits CAP=2 (extCFP=2)
+15923632 node-2 [AGREE-COMMIT-RX] Relay=2 locks CAP=2 for Coord=3
+15923632 node-2 [AGREE-CONFIRM-TX] Relay=2 confirms slot=2 for Coord=3
+15923632 node-5 [AGREE-COMMIT-RX] Relay=5 locks CAP=2 for Coord=3
+15923632 node-5 [AGREE-CONFIRM-TX] Relay=5 confirms slot=2 for Coord=3
+15950632 node-3 [AGREE-CONFIRM-RX] Coord=3 confirmed slot=2 by Relay=5
+15950632 node-3 [STEP-21.5-CONFIRM] Two-hop agreement reached on CAP=2 for Coord 3
+15950632 node-3 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+15950632 node-3 [FINAL] Coordinator=3 CAP=2 Round=2 Epoch=1 MSF=0 extCFP=2 Length=1
+15950632 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+15982376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=2 extCFP Slot=2 Length=1
+15982376 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=2 extCFP Slot=2 Length=1
+16816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=7 CAP=2 Round=2
+16834528 node-2 [DATA-RX] Src=3 Dst=2 Seq=7 Round=2
+17202000 node-1 
+17202000 node-1 [COLLECTION-END] Tmax reached
+17202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+17202000 node-1 
+17202000 node-1 ================================================
+17202000 node-1 PROCESSING FROZEN BUFFER
+17202000 node-1 Coordinator=1 Round=2
+17202000 node-1 INTENT count=2
+17202000 node-1 ================================================
+17202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+17202000 node-1 [CONFLICT] CAP=1 Requests=2
+17202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=70 Timestamp=12001
+17202000 node-1 [STEP-21.5-CONFIRM] Two-hop collision on CAP=1: Coord 3 wins tie-break
+17202000 node-1 [LOSER] Coordinator=1 CAP=1 P=40
+17202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+17202000 node-1 [AGREE-PROPOSE-TX] Coord=1 proposes CAP=2 (PropID=2, P=40)
+17202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+17202000 node-1 
+17202000 node-1 ================================================
+17202000 node-1 FINAL ALLOCATION
+17202000 node-1 Coordinator=1 Round=2
+17202000 node-1 ================================================
+17202000 node-1 [FINAL] Coordinator=3 CAP=1 Round=2 Epoch=1 MSF=0 extCFP=1 Length=1
+17202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=2
+17202000 node-1 [WAITING] Coordinator=1 deferred -> waiting=2
+17202000 node-1 
+17202000 node-1 ################################################
+17202000 node-1 SCHEDULER STATISTICS
+17202000 node-1 Node=0 Coordinator=1 Round=2
+17202000 node-1 ################################################
+17202000 node-1 Intent transmissions : 2
+17202000 node-1 Intent receptions    : 2
+17202000 node-1 Intent forwarding    : 0
+17202000 node-1 Two-hop delivery     : 2
+17202000 node-1 Duplicate intents    : 0
+17202000 node-1 Intent drops         : 0
+17202000 node-1 CAP conflicts        : 2
+17202000 node-1 Final allocations    : 2
+17202000 node-1 Deferred intents     : 0
+17202000 node-1 Allocation TX        : 2
+17202000 node-1 Allocation RX        : 0
+17202000 node-1 Waiting-time priority: 2
+17202000 node-1 [METRIC] ConversionAttempts=4 DetectedConflicts=2 DetectedConflictRate=50%
+17202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+17202000 node-1 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+17202000 node-1 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+17202000 node-1 [METRIC-EXT] DuplicateControlMsgs=0 RejectedStaleMsgs=0 SuccessfulConversions=0
+17202000 node-1 [METRIC] DataGenerated=0 DataReceived=0 DataDropped=0 DropRate=0%
+17202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+17202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+17202000 node-1 [METRIC] TwoHopAttempts=2 TwoHopReceived=2 TwoHopRate=100%
+17202000 node-1 [METRIC] IntentOverhead=50%
+17202000 node-1 ################################################
+17208888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=1 for CAP=2 (P=40, Ts=12001)
+17208888 node-2 [AGREE-ABORT-TX] Relay=2 rejects CAP=2 for Coord=1 (Collision with Coord=3)
+17240632 node-1 [AGREE-ABORT-RX] Coord=1 aborted on CAP=2 by Relay=2
+17240632 node-1 [AGREE-REVOKE-ACK-TX] Coord=1 acknowledges revocation of CAP=2 to Relay=2
+17240632 node-1 [ALTERNATIVE] Coordinator=1 CAP 2 -> CAP 3
+17250376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=2 extCFP Slot=1 Length=1
+17258632 node-2 [AGREE-REVOKE-ACK-RX] Relay=2 received revocation ACK for CAP=2 from Coord=1
+17816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=8 CAP=2 Round=2
+17821528 node-2 [DATA-RX] Src=3 Dst=2 Seq=8 Round=2
+18816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=9 CAP=2 Round=2
+18826528 node-2 [DATA-RX] Src=3 Dst=2 Seq=9 Round=2
+19816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=10 CAP=2 Round=2
+19834528 node-2 [DATA-RX] Src=3 Dst=2 Seq=10 Round=2
+20816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=11 CAP=2 Round=2
+20859528 node-2 [DATA-RX] Src=3 Dst=2 Seq=11 Round=2
+21202000 node-1 
+21202000 node-1 
+21202000 node-1 ################################################
+21202000 node-1 ROUND 3 START
+21202000 node-1 Coordinator=1
+21202000 node-1 ################################################
+21202000 node-1 
+21202000 node-1 [REQUEST] Coordinator=1
+21202000 node-1 [REQUEST] Candidate CAP=1
+21202000 node-1 [REQUEST] U=4 I=6 W=2
+21202000 node-1 [REQUEST] Priority=42
+21202000 node-1 [REQUEST] Intent_ID=3145987
+21202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=3145987 Round=3 CAP=1 P=42 Hop=0
+21202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+21202000 node-1 [QUIET-RESET] Node=1
+21202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=3145987 Round=3 CAP=1 P=42 Hop=0/2
+21227016 node-2 
+21227016 node-2 [INTENT-RX] Node=2 Origin=1 Intent=3145987 Round=3 CAP=1 P=42 Hop=0/2
+21227016 node-2 [DROP] Future Round_ID received=3 current=2
+21493000 node-2 
+21493000 node-2 
+21493000 node-2 ################################################
+21493000 node-2 ROUND 3 START
+21493000 node-2 Coordinator=2
+21493000 node-2 ################################################
+21533000 node-4 
+21533000 node-4 
+21533000 node-4 ################################################
+21533000 node-4 ROUND 3 START
+21533000 node-4 Coordinator=4
+21533000 node-4 ################################################
+21816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=12 CAP=2 Round=2
+21816000 node-3 
+21816000 node-3 
+21816000 node-3 ################################################
+21816000 node-3 ROUND 3 START
+21816000 node-3 Coordinator=3
+21816000 node-3 ################################################
+21816000 node-3 
+21816000 node-3 [REQUEST] Coordinator=3
+21816000 node-3 [REQUEST] Candidate CAP=1
+21816000 node-3 [REQUEST] U=10 I=6 W=2
+21816000 node-3 [REQUEST] Priority=72
+21816000 node-3 [REQUEST] Intent_ID=3146499
+21816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=0
+21816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+21816000 node-3 [QUIET-RESET] Node=3
+21816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=0/2
+21821528 node-2 [DATA-RX] Src=3 Dst=2 Seq=12 Round=2
+21859016 node-2 
+21859016 node-2 [INTENT-RX] Node=2 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=0/2
+21859016 node-2 [ACTIVE] Node=2 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=0
+21859016 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+21859016 node-2 [QUIET-RESET] Node=2
+21859016 node-2 [FORWARD] Node=2 Intent=3146499 Hop=1/2
+21859016 node-2 [INTENT-TX] Node=2 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=1/2
+21859016 node-5 
+21859016 node-5 [INTENT-RX] Node=5 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=0/2
+21859016 node-5 [DROP] Future Round_ID received=3 current=2
+21871016 node-1 
+21871016 node-1 [INTENT-RX] Node=1 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=1/2
+21871016 node-1 [ACTIVE] Node=1 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=1
+21871016 node-1 [QUIET-RESET] Node=1
+21871016 node-1 [TWO-HOP-RX] Node=1 received Intent=3146499 from Origin=3 at distance 2
+21871016 node-3 
+21871016 node-3 [INTENT-RX] Node=3 Origin=3 Intent=3146499 Round=3 CAP=1 P=72 Hop=1/2
+21871016 node-3 [DUPLICATE] Intent_ID=3146499 discarded at Node=3
+21965000 node-5 
+21965000 node-5 
+21965000 node-5 ################################################
+21965000 node-5 ROUND 3 START
+21965000 node-5 Coordinator=5
+21965000 node-5 ################################################
+24816000 node-3 
+24816000 node-3 [COLLECTION-END] Tquiet expired
+24816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+24816000 node-3 
+24816000 node-3 ================================================
+24816000 node-3 PROCESSING FROZEN BUFFER
+24816000 node-3 Coordinator=3 Round=3
+24816000 node-3 INTENT count=1
+24816000 node-3 ================================================
+24816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+24816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=72 Timestamp=21001
+24816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=1 (PropID=5, P=72)
+24816000 node-3 [LOSER] Coordinator=3 CAP=1 P=72
+24816000 node-3 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+24816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=2 (PropID=6, P=72)
+24816000 node-3 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+24816000 node-3 
+24816000 node-3 ================================================
+24816000 node-3 FINAL ALLOCATION
+24816000 node-3 Coordinator=3 Round=3
+24816000 node-3 ================================================
+24816000 node-3 [WAITING] Coordinator=3 deferred -> waiting=3
+24816000 node-3 
+24816000 node-3 ################################################
+24816000 node-3 SCHEDULER STATISTICS
+24816000 node-3 Node=0 Coordinator=3 Round=3
+24816000 node-3 ################################################
+24816000 node-3 Intent transmissions : 3
+24816000 node-3 Intent receptions    : 3
+24816000 node-3 Intent forwarding    : 0
+24816000 node-3 Two-hop delivery     : 0
+24816000 node-3 Duplicate intents    : 3
+24816000 node-3 Intent drops         : 0
+24816000 node-3 CAP conflicts        : 0
+24816000 node-3 Final allocations    : 2
+24816000 node-3 Deferred intents     : 0
+24816000 node-3 Allocation TX        : 0
+24816000 node-3 Allocation RX        : 0
+24816000 node-3 Waiting-time priority: 3
+24816000 node-3 [METRIC] ConversionAttempts=3 DetectedConflicts=0 DetectedConflictRate=0%
+24816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+24816000 node-3 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+24816000 node-3 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+24816000 node-3 [METRIC-EXT] DuplicateControlMsgs=2 RejectedStaleMsgs=0 SuccessfulConversions=2
+24816000 node-3 [METRIC] DataGenerated=12 DataReceived=0 DataDropped=12 DropRate=100%
+24816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+24816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+24816000 node-3 [METRIC] TwoHopAttempts=3 TwoHopReceived=0 TwoHopRate=0%
+24816000 node-3 [METRIC] IntentOverhead=20%
+24816000 node-3 ################################################
+24855888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=1 (P=72, Ts=21001)
+24855888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=1 to Coord=3
+24855888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=1 (P=72, Ts=21001)
+24855888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=1 to Coord=3
+24881888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=2 (P=72, Ts=21001)
+24881888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=2 to Coord=3
+24881888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=2 (P=72, Ts=21001)
+24881888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=2 to Coord=3
+24925264 node-3 [AGREE-ACK-RX] Coord=3 received grant for CAP=2 from Relay=5
+24925264 node-3 [AGREE-COMMIT-TX] Coord=3 commits CAP=2 (extCFP=2)
+24943632 node-2 [AGREE-COMMIT-RX] Relay=2 locks CAP=2 for Coord=3
+24943632 node-2 [AGREE-CONFIRM-TX] Relay=2 confirms slot=2 for Coord=3
+24943632 node-5 [AGREE-COMMIT-RX] Relay=5 locks CAP=2 for Coord=3
+24943632 node-5 [AGREE-CONFIRM-TX] Relay=5 confirms slot=2 for Coord=3
+24968632 node-3 [AGREE-CONFIRM-RX] Coord=3 confirmed slot=2 by Relay=5
+24968632 node-3 [STEP-21.5-CONFIRM] Two-hop agreement reached on CAP=2 for Coord 3
+24968632 node-3 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+24968632 node-3 [FINAL] Coordinator=3 CAP=2 Round=3 Epoch=1 MSF=0 extCFP=2 Length=1
+24968632 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+25009376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=3 extCFP Slot=2 Length=1
+25009376 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=3 extCFP Slot=2 Length=1
+25816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=13 CAP=2 Round=3
+25826528 node-2 [DATA-RX] Src=3 Dst=2 Seq=13 Round=3
+26202000 node-1 
+26202000 node-1 [COLLECTION-END] Tmax reached
+26202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+26202000 node-1 
+26202000 node-1 ================================================
+26202000 node-1 PROCESSING FROZEN BUFFER
+26202000 node-1 Coordinator=1 Round=3
+26202000 node-1 INTENT count=2
+26202000 node-1 ================================================
+26202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+26202000 node-1 [CONFLICT] CAP=1 Requests=2
+26202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=72 Timestamp=21001
+26202000 node-1 [STEP-21.5-CONFIRM] Two-hop collision on CAP=1: Coord 3 wins tie-break
+26202000 node-1 [LOSER] Coordinator=1 CAP=1 P=42
+26202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+26202000 node-1 [AGREE-PROPOSE-TX] Coord=1 proposes CAP=2 (PropID=3, P=42)
+26202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+26202000 node-1 
+26202000 node-1 ================================================
+26202000 node-1 FINAL ALLOCATION
+26202000 node-1 Coordinator=1 Round=3
+26202000 node-1 ================================================
+26202000 node-1 [FINAL] Coordinator=3 CAP=1 Round=3 Epoch=1 MSF=0 extCFP=1 Length=1
+26202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=3
+26202000 node-1 [WAITING] Coordinator=1 deferred -> waiting=3
+26202000 node-1 
+26202000 node-1 ################################################
+26202000 node-1 SCHEDULER STATISTICS
+26202000 node-1 Node=0 Coordinator=1 Round=3
+26202000 node-1 ################################################
+26202000 node-1 Intent transmissions : 3
+26202000 node-1 Intent receptions    : 3
+26202000 node-1 Intent forwarding    : 0
+26202000 node-1 Two-hop delivery     : 3
+26202000 node-1 Duplicate intents    : 0
+26202000 node-1 Intent drops         : 0
+26202000 node-1 CAP conflicts        : 3
+26202000 node-1 Final allocations    : 3
+26202000 node-1 Deferred intents     : 0
+26202000 node-1 Allocation TX        : 3
+26202000 node-1 Allocation RX        : 0
+26202000 node-1 Waiting-time priority: 3
+26202000 node-1 [METRIC] ConversionAttempts=6 DetectedConflicts=3 DetectedConflictRate=50%
+26202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+26202000 node-1 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+26202000 node-1 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+26202000 node-1 [METRIC-EXT] DuplicateControlMsgs=0 RejectedStaleMsgs=0 SuccessfulConversions=0
+26202000 node-1 [METRIC] DataGenerated=0 DataReceived=0 DataDropped=0 DropRate=0%
+26202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+26202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+26202000 node-1 [METRIC] TwoHopAttempts=3 TwoHopReceived=3 TwoHopRate=100%
+26202000 node-1 [METRIC] IntentOverhead=50%
+26202000 node-1 ################################################
+26219888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=1 for CAP=2 (P=42, Ts=21001)
+26219888 node-2 [AGREE-ABORT-TX] Relay=2 rejects CAP=2 for Coord=1 (Collision with Coord=3)
+26233376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=3 extCFP Slot=1 Length=1
+26240632 node-1 [AGREE-ABORT-RX] Coord=1 aborted on CAP=2 by Relay=2
+26240632 node-1 [AGREE-REVOKE-ACK-TX] Coord=1 acknowledges revocation of CAP=2 to Relay=2
+26240632 node-1 [ALTERNATIVE] Coordinator=1 CAP 2 -> CAP 3
+26274632 node-2 [AGREE-REVOKE-ACK-RX] Relay=2 received revocation ACK for CAP=2 from Coord=1
+26816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=14 CAP=2 Round=3
+26844528 node-2 [DATA-RX] Src=3 Dst=2 Seq=14 Round=3
+27816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=15 CAP=2 Round=3
+27850528 node-2 [DATA-RX] Src=3 Dst=2 Seq=15 Round=3
+28816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=16 CAP=2 Round=3
+28833528 node-2 [DATA-RX] Src=3 Dst=2 Seq=16 Round=3
+29816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=17 CAP=2 Round=3
+29851528 node-2 [DATA-RX] Src=3 Dst=2 Seq=17 Round=3
+30202000 node-1 
+30202000 node-1 
+30202000 node-1 ################################################
+30202000 node-1 ROUND 4 START
+30202000 node-1 Coordinator=1
+30202000 node-1 ################################################
+30202000 node-1 
+30202000 node-1 [REQUEST] Coordinator=1
+30202000 node-1 [REQUEST] Candidate CAP=1
+30202000 node-1 [REQUEST] U=4 I=6 W=3
+30202000 node-1 [REQUEST] Priority=44
+30202000 node-1 [REQUEST] Intent_ID=4194564
+30202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=4194564 Round=4 CAP=1 P=44 Hop=0
+30202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+30202000 node-1 [QUIET-RESET] Node=1
+30202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=4194564 Round=4 CAP=1 P=44 Hop=0/2
+30227016 node-2 
+30227016 node-2 [INTENT-RX] Node=2 Origin=1 Intent=4194564 Round=4 CAP=1 P=44 Hop=0/2
+30227016 node-2 [DROP] Future Round_ID received=4 current=3
+30493000 node-2 
+30493000 node-2 
+30493000 node-2 ################################################
+30493000 node-2 ROUND 4 START
+30493000 node-2 Coordinator=2
+30493000 node-2 ################################################
+30533000 node-4 
+30533000 node-4 
+30533000 node-4 ################################################
+30533000 node-4 ROUND 4 START
+30533000 node-4 Coordinator=4
+30533000 node-4 ################################################
+30816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=18 CAP=2 Round=3
+30816000 node-3 
+30816000 node-3 
+30816000 node-3 ################################################
+30816000 node-3 ROUND 4 START
+30816000 node-3 Coordinator=3
+30816000 node-3 ################################################
+30816000 node-3 
+30816000 node-3 [REQUEST] Coordinator=3
+30816000 node-3 [REQUEST] Candidate CAP=1
+30816000 node-3 [REQUEST] U=10 I=6 W=3
+30816000 node-3 [REQUEST] Priority=74
+30816000 node-3 [REQUEST] Intent_ID=4195076
+30816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=0
+30816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+30816000 node-3 [QUIET-RESET] Node=3
+30816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=0/2
+30838528 node-2 [DATA-RX] Src=3 Dst=2 Seq=18 Round=3
+30881016 node-2 
+30881016 node-2 [INTENT-RX] Node=2 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=0/2
+30881016 node-2 [ACTIVE] Node=2 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=0
+30881016 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+30881016 node-2 [QUIET-RESET] Node=2
+30881016 node-2 [FORWARD] Node=2 Intent=4195076 Hop=1/2
+30881016 node-2 [INTENT-TX] Node=2 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=1/2
+30881016 node-5 
+30881016 node-5 [INTENT-RX] Node=5 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=0/2
+30881016 node-5 [DROP] Future Round_ID received=4 current=3
+30916016 node-1 
+30916016 node-1 [INTENT-RX] Node=1 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=1/2
+30916016 node-1 [ACTIVE] Node=1 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=1
+30916016 node-1 [QUIET-RESET] Node=1
+30916016 node-1 [TWO-HOP-RX] Node=1 received Intent=4195076 from Origin=3 at distance 2
+30916016 node-3 
+30916016 node-3 [INTENT-RX] Node=3 Origin=3 Intent=4195076 Round=4 CAP=1 P=74 Hop=1/2
+30916016 node-3 [DUPLICATE] Intent_ID=4195076 discarded at Node=3
+30965000 node-5 
+30965000 node-5 
+30965000 node-5 ################################################
+30965000 node-5 ROUND 4 START
+30965000 node-5 Coordinator=5
+30965000 node-5 ################################################
+33816000 node-3 
+33816000 node-3 [COLLECTION-END] Tquiet expired
+33816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+33816000 node-3 
+33816000 node-3 ================================================
+33816000 node-3 PROCESSING FROZEN BUFFER
+33816000 node-3 Coordinator=3 Round=4
+33816000 node-3 INTENT count=1
+33816000 node-3 ================================================
+33816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+33816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=74 Timestamp=30001
+33816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=1 (PropID=7, P=74)
+33816000 node-3 [LOSER] Coordinator=3 CAP=1 P=74
+33816000 node-3 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+33816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=2 (PropID=8, P=74)
+33816000 node-3 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+33816000 node-3 
+33816000 node-3 ================================================
+33816000 node-3 FINAL ALLOCATION
+33816000 node-3 Coordinator=3 Round=4
+33816000 node-3 ================================================
+33816000 node-3 [WAITING] Coordinator=3 deferred -> waiting=4
+33816000 node-3 
+33816000 node-3 ################################################
+33816000 node-3 SCHEDULER STATISTICS
+33816000 node-3 Node=0 Coordinator=3 Round=4
+33816000 node-3 ################################################
+33816000 node-3 Intent transmissions : 4
+33816000 node-3 Intent receptions    : 4
+33816000 node-3 Intent forwarding    : 0
+33816000 node-3 Two-hop delivery     : 0
+33816000 node-3 Duplicate intents    : 4
+33816000 node-3 Intent drops         : 0
+33816000 node-3 CAP conflicts        : 0
+33816000 node-3 Final allocations    : 3
+33816000 node-3 Deferred intents     : 0
+33816000 node-3 Allocation TX        : 0
+33816000 node-3 Allocation RX        : 0
+33816000 node-3 Waiting-time priority: 4
+33816000 node-3 [METRIC] ConversionAttempts=4 DetectedConflicts=0 DetectedConflictRate=0%
+33816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+33816000 node-3 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+33816000 node-3 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+33816000 node-3 [METRIC-EXT] DuplicateControlMsgs=3 RejectedStaleMsgs=0 SuccessfulConversions=3
+33816000 node-3 [METRIC] DataGenerated=18 DataReceived=0 DataDropped=18 DropRate=100%
+33816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+33816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+33816000 node-3 [METRIC] TwoHopAttempts=4 TwoHopReceived=0 TwoHopRate=0%
+33816000 node-3 [METRIC] IntentOverhead=18%
+33816000 node-3 ################################################
+33822888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=1 (P=74, Ts=30001)
+33822888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=1 to Coord=3
+33822888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=1 (P=74, Ts=30001)
+33822888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=1 to Coord=3
+33840888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=2 (P=74, Ts=30001)
+33840888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=2 to Coord=3
+33840888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=2 (P=74, Ts=30001)
+33840888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=2 to Coord=3
+33869632 node-3 [AGREE-ACK-RX] Coord=3 received grant for CAP=2 from Relay=2
+33869632 node-3 [AGREE-COMMIT-TX] Coord=3 commits CAP=2 (extCFP=2)
+33897632 node-2 [AGREE-COMMIT-RX] Relay=2 locks CAP=2 for Coord=3
+33897632 node-2 [AGREE-CONFIRM-TX] Relay=2 confirms slot=2 for Coord=3
+33897632 node-5 [AGREE-COMMIT-RX] Relay=5 locks CAP=2 for Coord=3
+33897632 node-5 [AGREE-CONFIRM-TX] Relay=5 confirms slot=2 for Coord=3
+33915632 node-3 [AGREE-CONFIRM-RX] Coord=3 confirmed slot=2 by Relay=5
+33915632 node-3 [STEP-21.5-CONFIRM] Two-hop agreement reached on CAP=2 for Coord 3
+33915632 node-3 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+33915632 node-3 [FINAL] Coordinator=3 CAP=2 Round=4 Epoch=1 MSF=0 extCFP=2 Length=1
+33915632 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+33944376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=4 extCFP Slot=2 Length=1
+33944376 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=4 extCFP Slot=2 Length=1
+34816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=19 CAP=2 Round=4
+34857528 node-2 [DATA-RX] Src=3 Dst=2 Seq=19 Round=4
+35202000 node-1 
+35202000 node-1 [COLLECTION-END] Tmax reached
+35202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+35202000 node-1 
+35202000 node-1 ================================================
+35202000 node-1 PROCESSING FROZEN BUFFER
+35202000 node-1 Coordinator=1 Round=4
+35202000 node-1 INTENT count=2
+35202000 node-1 ================================================
+35202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+35202000 node-1 [CONFLICT] CAP=1 Requests=2
+35202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=74 Timestamp=30001
+35202000 node-1 [STEP-21.5-CONFIRM] Two-hop collision on CAP=1: Coord 3 wins tie-break
+35202000 node-1 [LOSER] Coordinator=1 CAP=1 P=44
+35202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+35202000 node-1 [AGREE-PROPOSE-TX] Coord=1 proposes CAP=2 (PropID=4, P=44)
+35202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+35202000 node-1 
+35202000 node-1 ================================================
+35202000 node-1 FINAL ALLOCATION
+35202000 node-1 Coordinator=1 Round=4
+35202000 node-1 ================================================
+35202000 node-1 [FINAL] Coordinator=3 CAP=1 Round=4 Epoch=1 MSF=0 extCFP=1 Length=1
+35202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=4
+35202000 node-1 [WAITING] Coordinator=1 deferred -> waiting=4
+35202000 node-1 
+35202000 node-1 ################################################
+35202000 node-1 SCHEDULER STATISTICS
+35202000 node-1 Node=0 Coordinator=1 Round=4
+35202000 node-1 ################################################
+35202000 node-1 Intent transmissions : 4
+35202000 node-1 Intent receptions    : 4
+35202000 node-1 Intent forwarding    : 0
+35202000 node-1 Two-hop delivery     : 4
+35202000 node-1 Duplicate intents    : 0
+35202000 node-1 Intent drops         : 0
+35202000 node-1 CAP conflicts        : 4
+35202000 node-1 Final allocations    : 4
+35202000 node-1 Deferred intents     : 0
+35202000 node-1 Allocation TX        : 4
+35202000 node-1 Allocation RX        : 0
+35202000 node-1 Waiting-time priority: 4
+35202000 node-1 [METRIC] ConversionAttempts=8 DetectedConflicts=4 DetectedConflictRate=50%
+35202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+35202000 node-1 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+35202000 node-1 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+35202000 node-1 [METRIC-EXT] DuplicateControlMsgs=0 RejectedStaleMsgs=0 SuccessfulConversions=0
+35202000 node-1 [METRIC] DataGenerated=0 DataReceived=0 DataDropped=0 DropRate=0%
+35202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+35202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+35202000 node-1 [METRIC] TwoHopAttempts=4 TwoHopReceived=4 TwoHopRate=100%
+35202000 node-1 [METRIC] IntentOverhead=50%
+35202000 node-1 ################################################
+35233888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=1 for CAP=2 (P=44, Ts=30001)
+35233888 node-2 [AGREE-ABORT-TX] Relay=2 rejects CAP=2 for Coord=1 (Collision with Coord=3)
+35237632 node-1 [AGREE-ABORT-RX] Coord=1 aborted on CAP=2 by Relay=2
+35237632 node-1 [AGREE-REVOKE-ACK-TX] Coord=1 acknowledges revocation of CAP=2 to Relay=2
+35237632 node-1 [ALTERNATIVE] Coordinator=1 CAP 2 -> CAP 3
+35270376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=4 extCFP Slot=1 Length=1
+35304632 node-2 [AGREE-REVOKE-ACK-RX] Relay=2 received revocation ACK for CAP=2 from Coord=1
+35816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=20 CAP=2 Round=4
+35851528 node-2 [DATA-RX] Src=3 Dst=2 Seq=20 Round=4
+36816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=21 CAP=2 Round=4
+36840528 node-2 [DATA-RX] Src=3 Dst=2 Seq=21 Round=4
+37816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=22 CAP=2 Round=4
+37844528 node-2 [DATA-RX] Src=3 Dst=2 Seq=22 Round=4
+38816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=23 CAP=2 Round=4
+38842528 node-2 [DATA-RX] Src=3 Dst=2 Seq=23 Round=4
+39202000 node-1 
+39202000 node-1 
+39202000 node-1 ################################################
+39202000 node-1 ROUND 5 START
+39202000 node-1 Coordinator=1
+39202000 node-1 ################################################
+39202000 node-1 
+39202000 node-1 [REQUEST] Coordinator=1
+39202000 node-1 [REQUEST] Candidate CAP=1
+39202000 node-1 [REQUEST] U=4 I=6 W=4
+39202000 node-1 [REQUEST] Priority=46
+39202000 node-1 [REQUEST] Intent_ID=5243141
+39202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=5243141 Round=5 CAP=1 P=46 Hop=0
+39202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+39202000 node-1 [QUIET-RESET] Node=1
+39202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=5243141 Round=5 CAP=1 P=46 Hop=0/2
+39246016 node-2 
+39246016 node-2 [INTENT-RX] Node=2 Origin=1 Intent=5243141 Round=5 CAP=1 P=46 Hop=0/2
+39246016 node-2 [DROP] Future Round_ID received=5 current=4
+39493000 node-2 
+39493000 node-2 
+39493000 node-2 ################################################
+39493000 node-2 ROUND 5 START
+39493000 node-2 Coordinator=2
+39493000 node-2 ################################################
+39533000 node-4 
+39533000 node-4 
+39533000 node-4 ################################################
+39533000 node-4 ROUND 5 START
+39533000 node-4 Coordinator=4
+39533000 node-4 ################################################
+39816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=24 CAP=2 Round=4
+39816000 node-3 
+39816000 node-3 
+39816000 node-3 ################################################
+39816000 node-3 ROUND 5 START
+39816000 node-3 Coordinator=3
+39816000 node-3 ################################################
+39816000 node-3 
+39816000 node-3 [REQUEST] Coordinator=3
+39816000 node-3 [REQUEST] Candidate CAP=1
+39816000 node-3 [REQUEST] U=10 I=6 W=4
+39816000 node-3 [REQUEST] Priority=76
+39816000 node-3 [REQUEST] Intent_ID=5243653
+39816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=0
+39816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+39816000 node-3 [QUIET-RESET] Node=3
+39816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=0/2
+39826528 node-2 [DATA-RX] Src=3 Dst=2 Seq=24 Round=4
+39841016 node-2 
+39841016 node-2 [INTENT-RX] Node=2 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=0/2
+39841016 node-2 [ACTIVE] Node=2 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=0
+39841016 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+39841016 node-2 [QUIET-RESET] Node=2
+39841016 node-2 [FORWARD] Node=2 Intent=5243653 Hop=1/2
+39841016 node-2 [INTENT-TX] Node=2 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=1/2
+39841016 node-5 
+39841016 node-5 [INTENT-RX] Node=5 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=0/2
+39841016 node-5 [DROP] Future Round_ID received=5 current=4
+39874016 node-1 
+39874016 node-1 [INTENT-RX] Node=1 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=1/2
+39874016 node-1 [ACTIVE] Node=1 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=1
+39874016 node-1 [QUIET-RESET] Node=1
+39874016 node-1 [TWO-HOP-RX] Node=1 received Intent=5243653 from Origin=3 at distance 2
+39874016 node-3 
+39874016 node-3 [INTENT-RX] Node=3 Origin=3 Intent=5243653 Round=5 CAP=1 P=76 Hop=1/2
+39874016 node-3 [DUPLICATE] Intent_ID=5243653 discarded at Node=3
+39965000 node-5 
+39965000 node-5 
+39965000 node-5 ################################################
+39965000 node-5 ROUND 5 START
+39965000 node-5 Coordinator=5
+39965000 node-5 ################################################
+42816000 node-3 
+42816000 node-3 [COLLECTION-END] Tquiet expired
+42816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+42816000 node-3 
+42816000 node-3 ================================================
+42816000 node-3 PROCESSING FROZEN BUFFER
+42816000 node-3 Coordinator=3 Round=5
+42816000 node-3 INTENT count=1
+42816000 node-3 ================================================
+42816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+42816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=76 Timestamp=39001
+42816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=1 (PropID=9, P=76)
+42816000 node-3 [LOSER] Coordinator=3 CAP=1 P=76
+42816000 node-3 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+42816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=2 (PropID=10, P=76)
+42816000 node-3 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+42816000 node-3 
+42816000 node-3 ================================================
+42816000 node-3 FINAL ALLOCATION
+42816000 node-3 Coordinator=3 Round=5
+42816000 node-3 ================================================
+42816000 node-3 [WAITING] Coordinator=3 deferred -> waiting=5
+42816000 node-3 
+42816000 node-3 ################################################
+42816000 node-3 SCHEDULER STATISTICS
+42816000 node-3 Node=0 Coordinator=3 Round=5
+42816000 node-3 ################################################
+42816000 node-3 Intent transmissions : 5
+42816000 node-3 Intent receptions    : 5
+42816000 node-3 Intent forwarding    : 0
+42816000 node-3 Two-hop delivery     : 0
+42816000 node-3 Duplicate intents    : 5
+42816000 node-3 Intent drops         : 0
+42816000 node-3 CAP conflicts        : 0
+42816000 node-3 Final allocations    : 4
+42816000 node-3 Deferred intents     : 0
+42816000 node-3 Allocation TX        : 0
+42816000 node-3 Allocation RX        : 0
+42816000 node-3 Waiting-time priority: 5
+42816000 node-3 [METRIC] ConversionAttempts=5 DetectedConflicts=0 DetectedConflictRate=0%
+42816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+42816000 node-3 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+42816000 node-3 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+42816000 node-3 [METRIC-EXT] DuplicateControlMsgs=4 RejectedStaleMsgs=0 SuccessfulConversions=4
+42816000 node-3 [METRIC] DataGenerated=24 DataReceived=0 DataDropped=24 DropRate=100%
+42816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+42816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+42816000 node-3 [METRIC] TwoHopAttempts=5 TwoHopReceived=0 TwoHopRate=0%
+42816000 node-3 [METRIC] IntentOverhead=17%
+42816000 node-3 ################################################
+42828888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=1 (P=76, Ts=39001)
+42828888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=1 to Coord=3
+42828888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=1 (P=76, Ts=39001)
+42828888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=1 to Coord=3
+42837888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=2 (P=76, Ts=39001)
+42837888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=2 to Coord=3
+42837888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=2 (P=76, Ts=39001)
+42837888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=2 to Coord=3
+42866632 node-3 [AGREE-ACK-RX] Coord=3 received grant for CAP=2 from Relay=5
+42866632 node-3 [AGREE-COMMIT-TX] Coord=3 commits CAP=2 (extCFP=2)
+42881632 node-2 [AGREE-COMMIT-RX] Relay=2 locks CAP=2 for Coord=3
+42881632 node-2 [AGREE-CONFIRM-TX] Relay=2 confirms slot=2 for Coord=3
+42881632 node-5 [AGREE-COMMIT-RX] Relay=5 locks CAP=2 for Coord=3
+42881632 node-5 [AGREE-CONFIRM-TX] Relay=5 confirms slot=2 for Coord=3
+42886632 node-3 [AGREE-CONFIRM-RX] Coord=3 confirmed slot=2 by Relay=2
+42886632 node-3 [STEP-21.5-CONFIRM] Two-hop agreement reached on CAP=2 for Coord 3
+42886632 node-3 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+42886632 node-3 [FINAL] Coordinator=3 CAP=2 Round=5 Epoch=1 MSF=0 extCFP=2 Length=1
+42886632 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+42917376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=5 extCFP Slot=2 Length=1
+42917376 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=5 extCFP Slot=2 Length=1
+43816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=25 CAP=2 Round=5
+43825528 node-2 [DATA-RX] Src=3 Dst=2 Seq=25 Round=5
+44202000 node-1 
+44202000 node-1 [COLLECTION-END] Tmax reached
+44202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+44202000 node-1 
+44202000 node-1 ================================================
+44202000 node-1 PROCESSING FROZEN BUFFER
+44202000 node-1 Coordinator=1 Round=5
+44202000 node-1 INTENT count=2
+44202000 node-1 ================================================
+44202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+44202000 node-1 [CONFLICT] CAP=1 Requests=2
+44202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=76 Timestamp=39001
+44202000 node-1 [STEP-21.5-CONFIRM] Two-hop collision on CAP=1: Coord 3 wins tie-break
+44202000 node-1 [LOSER] Coordinator=1 CAP=1 P=46
+44202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+44202000 node-1 [AGREE-PROPOSE-TX] Coord=1 proposes CAP=2 (PropID=5, P=46)
+44202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+44202000 node-1 
+44202000 node-1 ================================================
+44202000 node-1 FINAL ALLOCATION
+44202000 node-1 Coordinator=1 Round=5
+44202000 node-1 ================================================
+44202000 node-1 [FINAL] Coordinator=3 CAP=1 Round=5 Epoch=1 MSF=0 extCFP=1 Length=1
+44202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=5
+44202000 node-1 [WAITING] Coordinator=1 deferred -> waiting=5
+44202000 node-1 
+44202000 node-1 ################################################
+44202000 node-1 SCHEDULER STATISTICS
+44202000 node-1 Node=0 Coordinator=1 Round=5
+44202000 node-1 ################################################
+44202000 node-1 Intent transmissions : 5
+44202000 node-1 Intent receptions    : 5
+44202000 node-1 Intent forwarding    : 0
+44202000 node-1 Two-hop delivery     : 5
+44202000 node-1 Duplicate intents    : 0
+44202000 node-1 Intent drops         : 0
+44202000 node-1 CAP conflicts        : 5
+44202000 node-1 Final allocations    : 5
+44202000 node-1 Deferred intents     : 0
+44202000 node-1 Allocation TX        : 5
+44202000 node-1 Allocation RX        : 0
+44202000 node-1 Waiting-time priority: 5
+44202000 node-1 [METRIC] ConversionAttempts=10 DetectedConflicts=5 DetectedConflictRate=50%
+44202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+44202000 node-1 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+44202000 node-1 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+44202000 node-1 [METRIC-EXT] DuplicateControlMsgs=0 RejectedStaleMsgs=0 SuccessfulConversions=0
+44202000 node-1 [METRIC] DataGenerated=0 DataReceived=0 DataDropped=0 DropRate=0%
+44202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+44202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+44202000 node-1 [METRIC] TwoHopAttempts=5 TwoHopReceived=5 TwoHopRate=100%
+44202000 node-1 [METRIC] IntentOverhead=50%
+44202000 node-1 ################################################
+44227888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=1 for CAP=2 (P=46, Ts=39001)
+44227888 node-2 [AGREE-ABORT-TX] Relay=2 rejects CAP=2 for Coord=1 (Collision with Coord=3)
+44232376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=5 extCFP Slot=1 Length=1
+44269632 node-1 [AGREE-ABORT-RX] Coord=1 aborted on CAP=2 by Relay=2
+44269632 node-1 [AGREE-REVOKE-ACK-TX] Coord=1 acknowledges revocation of CAP=2 to Relay=2
+44269632 node-1 [ALTERNATIVE] Coordinator=1 CAP 2 -> CAP 3
+44289632 node-2 [AGREE-REVOKE-ACK-RX] Relay=2 received revocation ACK for CAP=2 from Coord=1
+44816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=26 CAP=2 Round=5
+44844528 node-2 [DATA-RX] Src=3 Dst=2 Seq=26 Round=5
+45816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=27 CAP=2 Round=5
+45823528 node-2 [DATA-RX] Src=3 Dst=2 Seq=27 Round=5
+46816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=28 CAP=2 Round=5
+46859528 node-2 [DATA-RX] Src=3 Dst=2 Seq=28 Round=5
+47816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=29 CAP=2 Round=5
+47838528 node-2 [DATA-RX] Src=3 Dst=2 Seq=29 Round=5
+48202000 node-1 
+48202000 node-1 
+48202000 node-1 ################################################
+48202000 node-1 ROUND 6 START
+48202000 node-1 Coordinator=1
+48202000 node-1 ################################################
+48202000 node-1 
+48202000 node-1 [REQUEST] Coordinator=1
+48202000 node-1 [REQUEST] Candidate CAP=1
+48202000 node-1 [REQUEST] U=4 I=6 W=5
+48202000 node-1 [REQUEST] Priority=48
+48202000 node-1 [REQUEST] Intent_ID=6291718
+48202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=6291718 Round=6 CAP=1 P=48 Hop=0
+48202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+48202000 node-1 [QUIET-RESET] Node=1
+48202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=6291718 Round=6 CAP=1 P=48 Hop=0/2
+48209016 node-2 
+48209016 node-2 [INTENT-RX] Node=2 Origin=1 Intent=6291718 Round=6 CAP=1 P=48 Hop=0/2
+48209016 node-2 [DROP] Future Round_ID received=6 current=5
+48493000 node-2 
+48493000 node-2 
+48493000 node-2 ################################################
+48493000 node-2 ROUND 6 START
+48493000 node-2 Coordinator=2
+48493000 node-2 ################################################
+48533000 node-4 
+48533000 node-4 
+48533000 node-4 ################################################
+48533000 node-4 ROUND 6 START
+48533000 node-4 Coordinator=4
+48533000 node-4 ################################################
+48816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=30 CAP=2 Round=5
+48816000 node-3 
+48816000 node-3 
+48816000 node-3 ################################################
+48816000 node-3 ROUND 6 START
+48816000 node-3 Coordinator=3
+48816000 node-3 ################################################
+48816000 node-3 
+48816000 node-3 [REQUEST] Coordinator=3
+48816000 node-3 [REQUEST] Candidate CAP=1
+48816000 node-3 [REQUEST] U=10 I=6 W=5
+48816000 node-3 [REQUEST] Priority=78
+48816000 node-3 [REQUEST] Intent_ID=6292230
+48816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=0
+48816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+48816000 node-3 [QUIET-RESET] Node=3
+48816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=0/2
+48824528 node-2 [DATA-RX] Src=3 Dst=2 Seq=30 Round=5
+48849016 node-2 
+48849016 node-2 [INTENT-RX] Node=2 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=0/2
+48849016 node-2 [ACTIVE] Node=2 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=0
+48849016 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+48849016 node-2 [QUIET-RESET] Node=2
+48849016 node-2 [FORWARD] Node=2 Intent=6292230 Hop=1/2
+48849016 node-2 [INTENT-TX] Node=2 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=1/2
+48849016 node-5 
+48849016 node-5 [INTENT-RX] Node=5 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=0/2
+48849016 node-5 [DROP] Future Round_ID received=6 current=5
+48877016 node-1 
+48877016 node-1 [INTENT-RX] Node=1 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=1/2
+48877016 node-1 [ACTIVE] Node=1 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=1
+48877016 node-1 [QUIET-RESET] Node=1
+48877016 node-1 [TWO-HOP-RX] Node=1 received Intent=6292230 from Origin=3 at distance 2
+48877016 node-3 
+48877016 node-3 [INTENT-RX] Node=3 Origin=3 Intent=6292230 Round=6 CAP=1 P=78 Hop=1/2
+48877016 node-3 [DUPLICATE] Intent_ID=6292230 discarded at Node=3
+48965000 node-5 
+48965000 node-5 
+48965000 node-5 ################################################
+48965000 node-5 ROUND 6 START
+48965000 node-5 Coordinator=5
+48965000 node-5 ################################################
+51816000 node-3 
+51816000 node-3 [COLLECTION-END] Tquiet expired
+51816000 node-3 [BUFFER-SWAP] Node=3 Frozen=1 NewActive=empty
+51816000 node-3 
+51816000 node-3 ================================================
+51816000 node-3 PROCESSING FROZEN BUFFER
+51816000 node-3 Coordinator=3 Round=6
+51816000 node-3 INTENT count=1
+51816000 node-3 ================================================
+51816000 node-3 [CAP-GROUP] CAP=1 Requests=1
+51816000 node-3 [WINNER] Coordinator=3 CAP=1 Priority=78 Timestamp=48001
+51816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=1 (PropID=11, P=78)
+51816000 node-3 [LOSER] Coordinator=3 CAP=1 P=78
+51816000 node-3 [ALTERNATIVE] Coordinator=3 CAP 1 -> CAP 2
+51816000 node-3 [AGREE-PROPOSE-TX] Coord=3 proposes CAP=2 (PropID=12, P=78)
+51816000 node-3 [ALTERNATIVE-ASSIGNED] Coordinator=3 CAP=2
+51816000 node-3 
+51816000 node-3 ================================================
+51816000 node-3 FINAL ALLOCATION
+51816000 node-3 Coordinator=3 Round=6
+51816000 node-3 ================================================
+51816000 node-3 [WAITING] Coordinator=3 deferred -> waiting=6
+51816000 node-3 
+51816000 node-3 ################################################
+51816000 node-3 SCHEDULER STATISTICS
+51816000 node-3 Node=0 Coordinator=3 Round=6
+51816000 node-3 ################################################
+51816000 node-3 Intent transmissions : 6
+51816000 node-3 Intent receptions    : 6
+51816000 node-3 Intent forwarding    : 0
+51816000 node-3 Two-hop delivery     : 0
+51816000 node-3 Duplicate intents    : 6
+51816000 node-3 Intent drops         : 0
+51816000 node-3 CAP conflicts        : 0
+51816000 node-3 Final allocations    : 5
+51816000 node-3 Deferred intents     : 0
+51816000 node-3 Allocation TX        : 0
+51816000 node-3 Allocation RX        : 0
+51816000 node-3 Waiting-time priority: 6
+51816000 node-3 [METRIC] ConversionAttempts=6 DetectedConflicts=0 DetectedConflictRate=0%
+51816000 node-3 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+51816000 node-3 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+51816000 node-3 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+51816000 node-3 [METRIC-EXT] DuplicateControlMsgs=5 RejectedStaleMsgs=0 SuccessfulConversions=5
+51816000 node-3 [METRIC] DataGenerated=30 DataReceived=0 DataDropped=30 DropRate=100%
+51816000 node-3 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+51816000 node-3 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+51816000 node-3 [METRIC] TwoHopAttempts=6 TwoHopReceived=0 TwoHopRate=0%
+51816000 node-3 [METRIC] IntentOverhead=16%
+51816000 node-3 ################################################
+51860888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=1 (P=78, Ts=48001)
+51860888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=1 to Coord=3
+51860888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=1 (P=78, Ts=48001)
+51860888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=1 to Coord=3
+51874888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=3 for CAP=2 (P=78, Ts=48001)
+51874888 node-2 [AGREE-ACK-TX] Relay=2 grants CAP=2 to Coord=3
+51874888 node-5 [AGREE-PROPOSAL-RX] Relay=5 from Coord=3 for CAP=2 (P=78, Ts=48001)
+51874888 node-5 [AGREE-ACK-TX] Relay=5 grants CAP=2 to Coord=3
+51927632 node-3 [AGREE-ACK-RX] Coord=3 received grant for CAP=2 from Relay=2
+51927632 node-3 [AGREE-COMMIT-TX] Coord=3 commits CAP=2 (extCFP=2)
+51952632 node-2 [AGREE-COMMIT-RX] Relay=2 locks CAP=2 for Coord=3
+51952632 node-2 [AGREE-CONFIRM-TX] Relay=2 confirms slot=2 for Coord=3
+51952632 node-5 [AGREE-COMMIT-RX] Relay=5 locks CAP=2 for Coord=3
+51952632 node-5 [AGREE-CONFIRM-TX] Relay=5 confirms slot=2 for Coord=3
+51986632 node-3 [AGREE-CONFIRM-RX] Coord=3 confirmed slot=2 by Relay=5
+51986632 node-3 [STEP-21.5-CONFIRM] Two-hop agreement reached on CAP=2 for Coord 3
+51986632 node-3 [extCFP] Coordinator=3 CAP=2 -> extCFP Slot=2
+51986632 node-3 [FINAL] Coordinator=3 CAP=2 Round=6 Epoch=1 MSF=0 extCFP=2 Length=1
+51986632 node-3 [GTS] Coordinator=3 Extended GTS length=1 allocated
+52014376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=2 Round=6 extCFP Slot=2 Length=1
+52014376 node-5 [ALLOCATION-RX] Node=5 Coordinator=3 CAP=2 Round=6 extCFP Slot=2 Length=1
+52816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=31 CAP=2 Round=6
+52824528 node-2 [DATA-RX] Src=3 Dst=2 Seq=31 Round=6
+53202000 node-1 
+53202000 node-1 [COLLECTION-END] Tmax reached
+53202000 node-1 [BUFFER-SWAP] Node=1 Frozen=2 NewActive=empty
+53202000 node-1 
+53202000 node-1 ================================================
+53202000 node-1 PROCESSING FROZEN BUFFER
+53202000 node-1 Coordinator=1 Round=6
+53202000 node-1 INTENT count=2
+53202000 node-1 ================================================
+53202000 node-1 [CAP-GROUP] CAP=1 Requests=2
+53202000 node-1 [CONFLICT] CAP=1 Requests=2
+53202000 node-1 [WINNER] Coordinator=3 CAP=1 Priority=78 Timestamp=48001
+53202000 node-1 [STEP-21.5-CONFIRM] Two-hop collision on CAP=1: Coord 3 wins tie-break
+53202000 node-1 [LOSER] Coordinator=1 CAP=1 P=48
+53202000 node-1 [ALTERNATIVE] Coordinator=1 CAP 1 -> CAP 2
+53202000 node-1 [AGREE-PROPOSE-TX] Coord=1 proposes CAP=2 (PropID=6, P=48)
+53202000 node-1 [ALTERNATIVE-ASSIGNED] Coordinator=1 CAP=2
+53202000 node-1 
+53202000 node-1 ================================================
+53202000 node-1 FINAL ALLOCATION
+53202000 node-1 Coordinator=1 Round=6
+53202000 node-1 ================================================
+53202000 node-1 [FINAL] Coordinator=3 CAP=1 Round=6 Epoch=1 MSF=0 extCFP=1 Length=1
+53202000 node-1 [ALLOCATION-TX] Coordinator=3 CAP=1 Round=6
+53202000 node-1 [WAITING] Coordinator=1 deferred -> waiting=6
+53202000 node-1 
+53202000 node-1 ################################################
+53202000 node-1 SCHEDULER STATISTICS
+53202000 node-1 Node=0 Coordinator=1 Round=6
+53202000 node-1 ################################################
+53202000 node-1 Intent transmissions : 6
+53202000 node-1 Intent receptions    : 6
+53202000 node-1 Intent forwarding    : 0
+53202000 node-1 Two-hop delivery     : 6
+53202000 node-1 Duplicate intents    : 0
+53202000 node-1 Intent drops         : 0
+53202000 node-1 CAP conflicts        : 6
+53202000 node-1 Final allocations    : 6
+53202000 node-1 Deferred intents     : 0
+53202000 node-1 Allocation TX        : 6
+53202000 node-1 Allocation RX        : 0
+53202000 node-1 Waiting-time priority: 6
+53202000 node-1 [METRIC] ConversionAttempts=12 DetectedConflicts=6 DetectedConflictRate=50%
+53202000 node-1 [METRIC] ResidualConflicts=0 ResidualConflictRate=0%
+53202000 node-1 [METRIC-EXT] GenuineConflicts=0 TempOverlaps=0 StaleDetections=0
+53202000 node-1 [METRIC-EXT] SuccessfulRevocations=0 FailedRevocations=0 RevocationTimeouts=0
+53202000 node-1 [METRIC-EXT] DuplicateControlMsgs=0 RejectedStaleMsgs=0 SuccessfulConversions=0
+53202000 node-1 [METRIC] DataGenerated=0 DataReceived=0 DataDropped=0 DropRate=0%
+53202000 node-1 [METRIC] ReceivedBytes=0 ThroughputBitsPerSec=0
+53202000 node-1 [METRIC] TotalDelayTicks=0 AverageDelayTicks=0
+53202000 node-1 [METRIC] TwoHopAttempts=6 TwoHopReceived=6 TwoHopRate=100%
+53202000 node-1 [METRIC] IntentOverhead=50%
+53202000 node-1 ################################################
+53232888 node-2 [AGREE-PROPOSAL-RX] Relay=2 from Coord=1 for CAP=2 (P=48, Ts=48001)
+53232888 node-2 [AGREE-ABORT-TX] Relay=2 rejects CAP=2 for Coord=1 (Collision with Coord=3)
+53236520 node-1 [AGREE-ABORT-RX] Coord=1 aborted on CAP=2 by Relay=2
+53236520 node-1 [AGREE-REVOKE-ACK-TX] Coord=1 acknowledges revocation of CAP=2 to Relay=2
+53236520 node-1 [ALTERNATIVE] Coordinator=1 CAP 2 -> CAP 3
+53259376 node-2 [ALLOCATION-RX] Node=2 Coordinator=3 CAP=1 Round=6 extCFP Slot=1 Length=1
+53287632 node-2 [AGREE-REVOKE-ACK-RX] Relay=2 received revocation ACK for CAP=2 from Coord=1
+53816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=32 CAP=2 Round=6
+53825528 node-2 [DATA-RX] Src=3 Dst=2 Seq=32 Round=6
+54816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=33 CAP=2 Round=6
+54836528 node-2 [DATA-RX] Src=3 Dst=2 Seq=33 Round=6
+55816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=34 CAP=2 Round=6
+55839528 node-2 [DATA-RX] Src=3 Dst=2 Seq=34 Round=6
+56816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=35 CAP=2 Round=6
+56860528 node-2 [DATA-RX] Src=3 Dst=2 Seq=35 Round=6
+57202000 node-1 
+57202000 node-1 
+57202000 node-1 ################################################
+57202000 node-1 ROUND 7 START
+57202000 node-1 Coordinator=1
+57202000 node-1 ################################################
+57202000 node-1 
+57202000 node-1 [REQUEST] Coordinator=1
+57202000 node-1 [REQUEST] Candidate CAP=1
+57202000 node-1 [REQUEST] U=4 I=6 W=6
+57202000 node-1 [REQUEST] Priority=50
+57202000 node-1 [REQUEST] Intent_ID=7340295
+57202000 node-1 [ACTIVE] Node=1 Origin=1 Intent=7340295 Round=7 CAP=1 P=50 Hop=0
+57202000 node-1 [COLLECTION-START] Node=1 Tquiet=3 Tmax=5
+57202000 node-1 [QUIET-RESET] Node=1
+57202000 node-1 [INTENT-TX] Node=1 Origin=1 Intent=7340295 Round=7 CAP=1 P=50 Hop=0/2
+57235016 node-2 
+57235016 node-2 [INTENT-RX] Node=2 Origin=1 Intent=7340295 Round=7 CAP=1 P=50 Hop=0/2
+57235016 node-2 [DROP] Future Round_ID received=7 current=6
+57493000 node-2 
+57493000 node-2 
+57493000 node-2 ################################################
+57493000 node-2 ROUND 7 START
+57493000 node-2 Coordinator=2
+57493000 node-2 ################################################
+57533000 node-4 
+57533000 node-4 
+57533000 node-4 ################################################
+57533000 node-4 ROUND 7 START
+57533000 node-4 Coordinator=4
+57533000 node-4 ################################################
+57816000 node-3 [DATA-TX] Src=3 Dst=2 Seq=36 CAP=2 Round=6
+57816000 node-3 
+57816000 node-3 
+57816000 node-3 ################################################
+57816000 node-3 ROUND 7 START
+57816000 node-3 Coordinator=3
+57816000 node-3 ################################################
+57816000 node-3 
+57816000 node-3 [REQUEST] Coordinator=3
+57816000 node-3 [REQUEST] Candidate CAP=1
+57816000 node-3 [REQUEST] U=10 I=6 W=6
+57816000 node-3 [REQUEST] Priority=80
+57816000 node-3 [REQUEST] Intent_ID=7340807
+57816000 node-3 [ACTIVE] Node=3 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=0
+57816000 node-3 [COLLECTION-START] Node=3 Tquiet=3 Tmax=5
+57816000 node-3 [QUIET-RESET] Node=3
+57816000 node-3 [INTENT-TX] Node=3 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=0/2
+57824528 node-2 [DATA-RX] Src=3 Dst=2 Seq=36 Round=6
+57847016 node-2 
+57847016 node-2 [INTENT-RX] Node=2 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=0/2
+57847016 node-2 [ACTIVE] Node=2 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=0
+57847016 node-2 [COLLECTION-START] Node=2 Tquiet=3 Tmax=5
+57847016 node-2 [QUIET-RESET] Node=2
+57847016 node-2 [FORWARD] Node=2 Intent=7340807 Hop=1/2
+57847016 node-2 [INTENT-TX] Node=2 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=1/2
+57847016 node-5 
+57847016 node-5 [INTENT-RX] Node=5 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=0/2
+57847016 node-5 [DROP] Future Round_ID received=7 current=6
+57854016 node-1 
+57854016 node-1 [INTENT-RX] Node=1 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=1/2
+57854016 node-1 [ACTIVE] Node=1 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=1
+57854016 node-1 [QUIET-RESET] Node=1
+57854016 node-1 [TWO-HOP-RX] Node=1 received Intent=7340807 from Origin=3 at distance 2
+57854016 node-3 
+57854016 node-3 [INTENT-RX] Node=3 Origin=3 Intent=7340807 Round=7 CAP=1 P=80 Hop=1/2
+57854016 node-3 [DUPLICATE] Intent_ID=7340807 discarded at Node=3
+57965000 node-5 
+57965000 node-5 
+57965000 node-5 ################################################
+57965000 node-5 ROUND 7 START
+57965000 node-5 Coordinator=5
+57965000 node-5 ################################################
+TEST OK
+Test ended at simulation time: 60000000

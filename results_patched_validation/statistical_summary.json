@@ -1,0 +1,184 @@
+{
+  "residual_conflicts": {
+    "baseline": {
+      "mean": 6.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "treatment_patched": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "forward_events": {
+    "baseline": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 12.6,
+      "std": 7.6681158050723255
+    },
+    "treatment_patched": {
+      "mean": 12.6,
+      "std": 7.6681158050723255
+    }
+  },
+  "two_hop_rx": {
+    "baseline": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 8.4,
+      "std": 3.1304951684997055
+    },
+    "treatment_patched": {
+      "mean": 8.4,
+      "std": 3.1304951684997055
+    }
+  },
+  "alt_assigned": {
+    "baseline": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 4.8,
+      "std": 2.6832815729997477
+    },
+    "treatment_patched": {
+      "mean": 10.8,
+      "std": 2.6832815729997477
+    }
+  },
+  "admitted_tx": {
+    "baseline": {
+      "mean": 22.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 12.4,
+      "std": 2.073644135332772
+    },
+    "treatment_patched": {
+      "mean": 17.2,
+      "std": 2.6832815729997477
+    }
+  },
+  "delivered_rx": {
+    "baseline": {
+      "mean": 22.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 12.4,
+      "std": 2.073644135332772
+    },
+    "treatment_patched": {
+      "mean": 17.2,
+      "std": 2.6832815729997477
+    }
+  },
+  "pdr": {
+    "baseline": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "treatment_patched": {
+      "mean": 100.0,
+      "std": 0.0
+    }
+  },
+  "alloc_c1": {
+    "baseline": {
+      "mean": 6.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 5.0,
+      "std": 1.7320508075688772
+    },
+    "treatment_patched": {
+      "mean": 6.0,
+      "std": 0.0
+    }
+  },
+  "alloc_c3": {
+    "baseline": {
+      "mean": 6.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 2.8,
+      "std": 2.9495762407505253
+    },
+    "treatment_patched": {
+      "mean": 6.0,
+      "std": 0.0
+    }
+  },
+  "deferred_c1": {
+    "baseline": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 1.0,
+      "std": 1.7320508075688772
+    },
+    "treatment_patched": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "deferred_c3": {
+    "baseline": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 3.2,
+      "std": 2.9495762407505253
+    },
+    "treatment_patched": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "jain_fairness": {
+    "baseline": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 0.7232255206025698,
+      "std": 0.18392623070239045
+    },
+    "treatment_patched": {
+      "mean": 1.0,
+      "std": 0.0
+    }
+  },
+  "control_tx_total": {
+    "baseline": {
+      "mean": 24.0,
+      "std": 0.0
+    },
+    "treatment_orig": {
+      "mean": 41.8,
+      "std": 7.155417527999327
+    },
+    "treatment_patched": {
+      "mean": 57.8,
+      "std": 7.155417527999327
+    }
+  }
+}

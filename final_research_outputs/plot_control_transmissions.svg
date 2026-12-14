@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 450" width="750" height="450">
+<style>
+  .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: bold; text-anchor: middle; fill: #1f2937; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; fill: #4b5563; }
+  .axis { stroke: #9ca3af; stroke-width: 1; }
+  .grid { stroke: #e5e7eb; stroke-width: 1; stroke-dasharray: 3,3; }
+  .bar-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; text-anchor: middle; fill: #374151; }
+  .legend-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #374151; }
+</style>
+<rect width="750" height="450" fill="#ffffff" />
+<text x="375.0" y="32" class="title">Network-Wide Total Control Send Attempts (All 5 Nodes, 60s)</text>
+<line x1="70" y1="380.0" x2="710" y2="380.0" class="grid" />
+<text x="62" y="384.0" text-anchor="end" class="label">0</text>
+<line x1="70" y1="316.0" x2="710" y2="316.0" class="grid" />
+<text x="62" y="320.0" text-anchor="end" class="label">30</text>
+<line x1="70" y1="252.0" x2="710" y2="252.0" class="grid" />
+<text x="62" y="256.0" text-anchor="end" class="label">60</text>
+<line x1="70" y1="188.0" x2="710" y2="188.0" class="grid" />
+<text x="62" y="192.0" text-anchor="end" class="label">90</text>
+<line x1="70" y1="124.0" x2="710" y2="124.0" class="grid" />
+<text x="62" y="128.0" text-anchor="end" class="label">120</text>
+<line x1="70" y1="60.0" x2="710" y2="60.0" class="grid" />
+<text x="62" y="64.0" text-anchor="end" class="label">150</text>
+<text transform="rotate(-90)" x="-220.0" y="20" text-anchor="middle" class="label" style="font-weight: 600;">Control Send Attempts (Count)</text>
+<line x1="70" y1="380" x2="710" y2="380" class="axis" />
+<text x="134.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 123456</text>
+<rect x="86.0" y="324.5333333333333" width="29.0" height="55.46666666666667" fill="#ef4444" rx="2" />
+<text x="100.5" y="320.5333333333333" class="bar-text">26</text>
+<rect x="118.0" y="177.33333333333334" width="29.0" height="202.66666666666666" fill="#f59e0b" rx="2" />
+<text x="132.5" y="173.33333333333334" class="bar-text">95</text>
+<rect x="150.0" y="128.26666666666668" width="29.0" height="251.73333333333332" fill="#10b981" rx="2" />
+<text x="164.5" y="124.26666666666668" class="bar-text">118</text>
+<text x="262.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 234567</text>
+<rect x="214.0" y="324.5333333333333" width="29.0" height="55.46666666666667" fill="#ef4444" rx="2" />
+<text x="228.5" y="320.5333333333333" class="bar-text">26</text>
+<rect x="246.0" y="207.2" width="29.0" height="172.8" fill="#f59e0b" rx="2" />
+<text x="260.5" y="203.2" class="bar-text">81</text>
+<rect x="278.0" y="156.0" width="29.0" height="224.0" fill="#10b981" rx="2" />
+<text x="292.5" y="152.0" class="bar-text">105</text>
+<text x="390.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 345678</text>
+<rect x="342.0" y="324.5333333333333" width="29.0" height="55.46666666666667" fill="#ef4444" rx="2" />
+<text x="356.5" y="320.5333333333333" class="bar-text">26</text>
+<rect x="374.0" y="207.2" width="29.0" height="172.8" fill="#f59e0b" rx="2" />
+<text x="388.5" y="203.2" class="bar-text">81</text>
+<rect x="406.0" y="130.39999999999998" width="29.0" height="249.60000000000002" fill="#10b981" rx="2" />
+<text x="420.5" y="126.39999999999998" class="bar-text">117</text>
+<text x="518.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 456789</text>
+<rect x="470.0" y="324.5333333333333" width="29.0" height="55.46666666666667" fill="#ef4444" rx="2" />
+<text x="484.5" y="320.5333333333333" class="bar-text">26</text>
+<rect x="502.0" y="177.33333333333334" width="29.0" height="202.66666666666666" fill="#f59e0b" rx="2" />
+<text x="516.5" y="173.33333333333334" class="bar-text">95</text>
+<rect x="534.0" y="100.53333333333336" width="29.0" height="279.46666666666664" fill="#10b981" rx="2" />
+<text x="548.5" y="96.53333333333336" class="bar-text">131</text>
+<text x="646.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 567890</text>
+<rect x="598.0" y="324.5333333333333" width="29.0" height="55.46666666666667" fill="#ef4444" rx="2" />
+<text x="612.5" y="320.5333333333333" class="bar-text">26</text>
+<rect x="630.0" y="284.0" width="29.0" height="96.0" fill="#f59e0b" rx="2" />
+<text x="644.5" y="280.0" class="bar-text">45</text>
+<rect x="662.0" y="207.2" width="29.0" height="172.8" fill="#10b981" rx="2" />
+<text x="676.5" y="203.2" class="bar-text">81</text>
+<rect x="105.0" y="425" width="14" height="14" fill="#ef4444" rx="2" />
+<text x="125.0" y="436" class="legend-text">Baseline (TWO_HOP=0)</text>
+<rect x="285.0" y="425" width="14" height="14" fill="#f59e0b" rx="2" />
+<text x="305.0" y="436" class="legend-text">Original Treatment</text>
+<rect x="465.0" y="425" width="14" height="14" fill="#10b981" rx="2" />
+<text x="485.0" y="436" class="legend-text">Patched Treatment</text>
+</svg>

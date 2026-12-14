@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 450" width="750" height="450">
+<style>
+  .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: bold; text-anchor: middle; fill: #1f2937; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; fill: #4b5563; }
+  .axis { stroke: #9ca3af; stroke-width: 1; }
+  .grid { stroke: #e5e7eb; stroke-width: 1; stroke-dasharray: 3,3; }
+  .bar-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; text-anchor: middle; fill: #374151; }
+  .legend-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #374151; }
+</style>
+<rect width="750" height="450" fill="#ffffff" />
+<text x="375.0" y="32" class="title">Jain&#x27;s Allocation Fairness Index Between Coordinators 1 &amp; 3</text>
+<line x1="70" y1="380.0" x2="710" y2="380.0" class="grid" />
+<text x="62" y="384.0" text-anchor="end" class="label">0.0</text>
+<line x1="70" y1="326.66666666666663" x2="710" y2="326.66666666666663" class="grid" />
+<text x="62" y="330.66666666666663" text-anchor="end" class="label">0.2</text>
+<line x1="70" y1="273.3333333333333" x2="710" y2="273.3333333333333" class="grid" />
+<text x="62" y="277.3333333333333" text-anchor="end" class="label">0.4</text>
+<line x1="70" y1="219.99999999999997" x2="710" y2="219.99999999999997" class="grid" />
+<text x="62" y="223.99999999999997" text-anchor="end" class="label">0.6</text>
+<line x1="70" y1="166.66666666666663" x2="710" y2="166.66666666666663" class="grid" />
+<text x="62" y="170.66666666666663" text-anchor="end" class="label">0.8</text>
+<line x1="70" y1="113.33333333333331" x2="710" y2="113.33333333333331" class="grid" />
+<text x="62" y="117.33333333333331" text-anchor="end" class="label">1.0</text>
+<line x1="70" y1="59.99999999999994" x2="710" y2="59.99999999999994" class="grid" />
+<text x="62" y="63.99999999999994" text-anchor="end" class="label">1.2</text>
+<text transform="rotate(-90)" x="-220.0" y="20" text-anchor="middle" class="label" style="font-weight: 600;">Jain&#x27;s Fairness Index</text>
+<line x1="70" y1="380" x2="710" y2="380" class="axis" />
+<text x="134.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 123456</text>
+<rect x="86.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#ef4444" rx="2" />
+<text x="100.5" y="109.33333333333331" class="bar-text">1</text>
+<rect x="118.0" y="166.66666666666663" width="29.0" height="213.33333333333337" fill="#f59e0b" rx="2" />
+<text x="132.5" y="162.66666666666663" class="bar-text">0.80</text>
+<rect x="150.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#10b981" rx="2" />
+<text x="164.5" y="109.33333333333331" class="bar-text">1</text>
+<text x="262.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 234567</text>
+<rect x="214.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#ef4444" rx="2" />
+<text x="228.5" y="109.33333333333331" class="bar-text">1</text>
+<rect x="246.0" y="115.51912568306011" width="29.0" height="264.4808743169399" fill="#f59e0b" rx="2" />
+<text x="260.5" y="111.51912568306011" class="bar-text">0.99</text>
+<rect x="278.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#10b981" rx="2" />
+<text x="292.5" y="109.33333333333331" class="bar-text">1</text>
+<text x="390.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 345678</text>
+<rect x="342.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#ef4444" rx="2" />
+<text x="356.5" y="109.33333333333331" class="bar-text">1</text>
+<rect x="374.0" y="203.4234234234234" width="29.0" height="176.5765765765766" fill="#f59e0b" rx="2" />
+<text x="388.5" y="199.4234234234234" class="bar-text">0.66</text>
+<rect x="406.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#10b981" rx="2" />
+<text x="420.5" y="109.33333333333331" class="bar-text">1</text>
+<text x="518.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 456789</text>
+<rect x="470.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#ef4444" rx="2" />
+<text x="484.5" y="109.33333333333331" class="bar-text">1</text>
+<rect x="502.0" y="203.4234234234234" width="29.0" height="176.5765765765766" fill="#f59e0b" rx="2" />
+<text x="516.5" y="199.4234234234234" class="bar-text">0.66</text>
+<rect x="534.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#10b981" rx="2" />
+<text x="548.5" y="109.33333333333331" class="bar-text">1</text>
+<text x="646.0" y="400" text-anchor="middle" class="label" style="font-weight: 500;">Seed 567890</text>
+<rect x="598.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#ef4444" rx="2" />
+<text x="612.5" y="109.33333333333331" class="bar-text">1</text>
+<rect x="630.0" y="246.66666666666666" width="29.0" height="133.33333333333334" fill="#f59e0b" rx="2" />
+<text x="644.5" y="242.66666666666666" class="bar-text">0.50</text>
+<rect x="662.0" y="113.33333333333331" width="29.0" height="266.6666666666667" fill="#10b981" rx="2" />
+<text x="676.5" y="109.33333333333331" class="bar-text">1</text>
+<rect x="105.0" y="425" width="14" height="14" fill="#ef4444" rx="2" />
+<text x="125.0" y="436" class="legend-text">Baseline (TWO_HOP=0)</text>
+<rect x="285.0" y="425" width="14" height="14" fill="#f59e0b" rx="2" />
+<text x="305.0" y="436" class="legend-text">Original Treatment</text>
+<rect x="465.0" y="425" width="14" height="14" fill="#10b981" rx="2" />
+<text x="485.0" y="436" class="legend-text">Patched Treatment</text>
+</svg>

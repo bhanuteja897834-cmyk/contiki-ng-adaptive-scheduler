@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+
+# Compiled simulation binaries
+*.cooja
+
+# Backup files
+*.bak
+*.bak_*
+*.backup_*
+*.before-*
+*.orig
+*.broken
+*.pre-*
+*.working
+*.test
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archived project backups
+dsme-backup/
+Makefile.before-*
+Makefile.current-backup
+Makefile.scheduler-*
+Makefile.test
+Makefile.working
+adaptive-scheduler-*-broken.c
+adaptive-scheduler-broken.c
+adaptive-scheduler-backup-*.c
+0-1
+1-2
+2-3
